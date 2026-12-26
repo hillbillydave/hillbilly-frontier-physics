@@ -1,0 +1,17 @@
+{
+  "revision": "2.1",
+  "date": "2026-11-19",
+  "author_and_framework_developer": "David E. Blackwell",
+  "display_equations_unchanged": true,
+  "display_equation_count": 187,
+  "bibliography_unchanged": true,
+  "plural_author_voice_remaining": false,
+  "historical_sources_and_specific_source_credits_preserved": true,
+  "no_new_mathematical_or_observational_claims_introduced": true,
+  "base_manuscript_sha256": "b901542e327876bd9ef4defcc3b1c5ac0bb49a2db856b11dce8e3ea5e8c5dca3",
+  "revised_manuscript_sha256": "1be9e29cd8554e4aa42304367c9b2acc2c22eac77a47764c32a6d256abf9dfb7",
+  "research_rerun_record_date": "2026-11-18",
+  "current_revision_does_not_claim_new_research_test_runs": true,
+  "LaTeX_compiler_available": false,
+  "inherited_scientific_payload_files_byte_preserved": 240
+}

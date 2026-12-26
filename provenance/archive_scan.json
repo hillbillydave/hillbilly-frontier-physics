@@ -1,0 +1,464 @@
+[
+  {
+    "source": "co-scientist-outputs/candidate-c1-verification-v1/candidate_c1_reproducibility_v1.zip",
+    "sha256": "42160742a005b0270faf58506bdd37c6e5100a108ee72a5ce6a894a5a1da4840",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip",
+    "sha256": "453ed6c57ee5f973e2987f5f878fec0d4c4f4d11e5291483eee28b2ee83af371",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip",
+    "sha256": "efa2c93de9036536e84fe3275e1122f30832200c65e72786c5eb4dbd05214884",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip",
+    "sha256": "074d05745d52967f04167c5e626c79618bbd9e6da3a23dc5ea6283814f33db8d",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip",
+    "sha256": "4bd15245d2f600050bf76d3fa800edd31e6d33224fd41e2eec98772ac8e480cb",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip",
+    "sha256": "e404f0e3206e0706f09b39adc61c8701bda28a8a7583c1c5363e7dd6eb537f89",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip",
+    "sha256": "3f3f0ad2d004809beeef48f2ce08377b9cdca4b6b827f54128b845a0d71ddfa2",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip",
+    "sha256": "49ace8156fea4569e1535241053b5bf8cd3e310800a627801021337a56ab05e4",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip",
+    "sha256": "4155073440ce54bc417277b2e70a60dfa44a263d7720027aac9cbc86c0ab34c8",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip",
+    "sha256": "a9b2b5881060f7565439c7a39ad06fa89bd7a0f1da25c9b13334e49856432835",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip",
+    "sha256": "bfe13416a429d14999a3100d186ee144da41c183eb39f2eb028541b1ff08bbe2",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip",
+    "sha256": "6b244077d9b8c5d318d84d049c41219c72b4bfc2439252f8ce1f3b76299ab107",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip",
+    "sha256": "efa2c93de9036536e84fe3275e1122f30832200c65e72786c5eb4dbd05214884",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip",
+    "sha256": "074d05745d52967f04167c5e626c79618bbd9e6da3a23dc5ea6283814f33db8d",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip",
+    "sha256": "4bd15245d2f600050bf76d3fa800edd31e6d33224fd41e2eec98772ac8e480cb",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip",
+    "sha256": "e404f0e3206e0706f09b39adc61c8701bda28a8a7583c1c5363e7dd6eb537f89",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip",
+    "sha256": "3f3f0ad2d004809beeef48f2ce08377b9cdca4b6b827f54128b845a0d71ddfa2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip",
+    "sha256": "49ace8156fea4569e1535241053b5bf8cd3e310800a627801021337a56ab05e4",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip",
+    "sha256": "4155073440ce54bc417277b2e70a60dfa44a263d7720027aac9cbc86c0ab34c8",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip",
+    "sha256": "a9b2b5881060f7565439c7a39ad06fa89bd7a0f1da25c9b13334e49856432835",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip",
+    "sha256": "bfe13416a429d14999a3100d186ee144da41c183eb39f2eb028541b1ff08bbe2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip",
+    "sha256": "24688c25a7cea47df85d15d40b0e26370e969a86ee00f0bd30fa5871233bf475",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip",
+    "sha256": "efa2c93de9036536e84fe3275e1122f30832200c65e72786c5eb4dbd05214884",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip",
+    "sha256": "074d05745d52967f04167c5e626c79618bbd9e6da3a23dc5ea6283814f33db8d",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip",
+    "sha256": "4bd15245d2f600050bf76d3fa800edd31e6d33224fd41e2eec98772ac8e480cb",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip",
+    "sha256": "e404f0e3206e0706f09b39adc61c8701bda28a8a7583c1c5363e7dd6eb537f89",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip",
+    "sha256": "3f3f0ad2d004809beeef48f2ce08377b9cdca4b6b827f54128b845a0d71ddfa2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip",
+    "sha256": "49ace8156fea4569e1535241053b5bf8cd3e310800a627801021337a56ab05e4",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip",
+    "sha256": "4155073440ce54bc417277b2e70a60dfa44a263d7720027aac9cbc86c0ab34c8",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip",
+    "sha256": "a9b2b5881060f7565439c7a39ad06fa89bd7a0f1da25c9b13334e49856432835",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip",
+    "sha256": "bfe13416a429d14999a3100d186ee144da41c183eb39f2eb028541b1ff08bbe2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip",
+    "sha256": "2f8c3b2e0b5f3ffe5274661b49002a25a5a4d2c8657a38bb845f9fff7daf1ce1",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip",
+    "sha256": "efa2c93de9036536e84fe3275e1122f30832200c65e72786c5eb4dbd05214884",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip",
+    "sha256": "074d05745d52967f04167c5e626c79618bbd9e6da3a23dc5ea6283814f33db8d",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip",
+    "sha256": "4bd15245d2f600050bf76d3fa800edd31e6d33224fd41e2eec98772ac8e480cb",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip",
+    "sha256": "e404f0e3206e0706f09b39adc61c8701bda28a8a7583c1c5363e7dd6eb537f89",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip",
+    "sha256": "3f3f0ad2d004809beeef48f2ce08377b9cdca4b6b827f54128b845a0d71ddfa2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip",
+    "sha256": "49ace8156fea4569e1535241053b5bf8cd3e310800a627801021337a56ab05e4",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip",
+    "sha256": "4155073440ce54bc417277b2e70a60dfa44a263d7720027aac9cbc86c0ab34c8",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip",
+    "sha256": "a9b2b5881060f7565439c7a39ad06fa89bd7a0f1da25c9b13334e49856432835",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip",
+    "sha256": "bfe13416a429d14999a3100d186ee144da41c183eb39f2eb028541b1ff08bbe2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip",
+    "sha256": "e7c5d5f744d105079ee2e313d0ea768813704f8f326ddad40164b26d6fefa8b7",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip",
+    "sha256": "efa2c93de9036536e84fe3275e1122f30832200c65e72786c5eb4dbd05214884",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip",
+    "sha256": "074d05745d52967f04167c5e626c79618bbd9e6da3a23dc5ea6283814f33db8d",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip",
+    "sha256": "4bd15245d2f600050bf76d3fa800edd31e6d33224fd41e2eec98772ac8e480cb",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip",
+    "sha256": "e404f0e3206e0706f09b39adc61c8701bda28a8a7583c1c5363e7dd6eb537f89",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip",
+    "sha256": "3f3f0ad2d004809beeef48f2ce08377b9cdca4b6b827f54128b845a0d71ddfa2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip",
+    "sha256": "49ace8156fea4569e1535241053b5bf8cd3e310800a627801021337a56ab05e4",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip",
+    "sha256": "4155073440ce54bc417277b2e70a60dfa44a263d7720027aac9cbc86c0ab34c8",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip",
+    "sha256": "a9b2b5881060f7565439c7a39ad06fa89bd7a0f1da25c9b13334e49856432835",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip",
+    "sha256": "bfe13416a429d14999a3100d186ee144da41c183eb39f2eb028541b1ff08bbe2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip"
+  },
+  {
+    "source": "co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip",
+    "sha256": "efa2c93de9036536e84fe3275e1122f30832200c65e72786c5eb4dbd05214884",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/hillbilly-uncertainty/reproducibility_bundle.zip",
+    "sha256": "1fc860df52b31540f3d0782f33b76fa35e594f0cf46d9213d4c64b20e256e297",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/informational-oscillator-model/reproducible_model.zip",
+    "sha256": "074d05745d52967f04167c5e626c79618bbd9e6da3a23dc5ea6283814f33db8d",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/informational-oscillator-model/reproducible_model.zip"
+  },
+  {
+    "source": "co-scientist-outputs/odim-full-audit/odim_repair_package.zip",
+    "sha256": "4bd15245d2f600050bf76d3fa800edd31e6d33224fd41e2eec98772ac8e480cb",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/odim-full-audit/odim_repair_package.zip"
+  },
+  {
+    "source": "co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip",
+    "sha256": "e404f0e3206e0706f09b39adc61c8701bda28a8a7583c1c5363e7dd6eb537f89",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip",
+    "sha256": "3f3f0ad2d004809beeef48f2ce08377b9cdca4b6b827f54128b845a0d71ddfa2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip"
+  },
+  {
+    "source": "co-scientist-outputs/resonance-rival-models/simulation_bundle.zip",
+    "sha256": "49ace8156fea4569e1535241053b5bf8cd3e310800a627801021337a56ab05e4",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/resonance-rival-models/simulation_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip",
+    "sha256": "4155073440ce54bc417277b2e70a60dfa44a263d7720027aac9cbc86c0ab34c8",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip"
+  },
+  {
+    "source": "co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip",
+    "sha256": "a9b2b5881060f7565439c7a39ad06fa89bd7a0f1da25c9b13334e49856432835",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/v4.6-publication-readiness-audit/audit_evidence.zip",
+    "sha256": "c2417ceadc3645bb6772fa62a5e5a8201ba18d508599d75f92529ecd67da9017",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.6-publication-readiness-audit/verification_supplement_v4.6.zip",
+    "sha256": "cf7170e03c3b3d691fecde816df313e514ec523e89d57dddc4b710836c13edfd",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.7-supporting-materials/revision_evidence_v4.7.zip",
+    "sha256": "62e53fdffb958a768f3e7995591e54ae39b3a8876d61eb475c2296d5446c4378",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.7-supporting-materials/source_format_build_kit_v4.7.zip",
+    "sha256": "5a915a8b1933b822fd1bf22c0f043301caddd2efad4c36b3cb2c239fdeb65eaa",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.7-supporting-materials/verification_supplement_v4.7.zip",
+    "sha256": "e241025ede318de50fe5a30c827ae18b477958ddb92be4ce470a8d8302ee1068",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8-supporting-materials/revision_evidence_v4.8.zip",
+    "sha256": "f48e8b06451b040c436342fa1ed614485211a9d8b4e4df843ea88db244b4cfae",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8-supporting-materials/source_format_build_kit_v4.8.zip",
+    "sha256": "d1147d1703451f106ce3bc218aafc42497e0f95c745d6a35e872b0091b39382c",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8-supporting-materials/verification_supplement_v4.8.zip",
+    "sha256": "e2713f434f17430a8f2158776dd57b8d27649a3775705be2e4db23d72b7e212e",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/audit_evidence_v4.8.1.zip",
+    "sha256": "40f4f05727a7ee340b41ac03f13570ae30575145ddb78ca19e75b484ce13b639",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip",
+    "sha256": "dd468a7bbcf000e57216ec1ad7475b93251634a550c1ea59b35b0eb057b13a5b",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip!v4.8.1-deposit-candidate/source_format_build_kit_v4.8.1.zip",
+    "sha256": "4d2815133d80dfd18198c675abf65e35813f9c7d154aeb902bfdf4bd046d98ec",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip!v4.8.1-deposit-candidate/verification_supplement_v4.8.1.zip",
+    "sha256": "419d259783f4103ddf9ce093528583157b11bf36f9861ab91082727e5d2753f2",
+    "scan": "scanned",
+    "same_payload_as": ""
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/source_format_build_kit_v4.8.1.zip",
+    "sha256": "4d2815133d80dfd18198c675abf65e35813f9c7d154aeb902bfdf4bd046d98ec",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip!v4.8.1-deposit-candidate/source_format_build_kit_v4.8.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/verification_supplement_v4.8.1.zip",
+    "sha256": "419d259783f4103ddf9ce093528583157b11bf36f9861ab91082727e5d2753f2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip!v4.8.1-deposit-candidate/verification_supplement_v4.8.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate/source_format_build_kit_v4.8.1.zip",
+    "sha256": "4d2815133d80dfd18198c675abf65e35813f9c7d154aeb902bfdf4bd046d98ec",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip!v4.8.1-deposit-candidate/source_format_build_kit_v4.8.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate/verification_supplement_v4.8.1.zip",
+    "sha256": "419d259783f4103ddf9ce093528583157b11bf36f9861ab91082727e5d2753f2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip!v4.8.1-deposit-candidate/verification_supplement_v4.8.1.zip"
+  },
+  {
+    "source": "co-scientist-outputs/warp-bubble-audit/reproducibility.zip",
+    "sha256": "bfe13416a429d14999a3100d186ee144da41c183eb39f2eb028541b1ff08bbe2",
+    "scan": "identical_to_previously_scanned",
+    "same_payload_as": "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip!hillbilly_frontier_full_program/co-scientist-outputs/warp-bubble-audit/reproducibility.zip"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "path": "co-scientist-outputs/v4.8.1-supporting-materials/verification_supplement_v4.8.1.zip",
+    "sha256": "419d259783f4103ddf9ce093528583157b11bf36f9861ab91082727e5d2753f2",
+    "files": 24
+  },
+  {
+    "path": "co-scientist-outputs/v4.8.1-supporting-materials/source_format_build_kit_v4.8.1.zip",
+    "sha256": "4d2815133d80dfd18198c675abf65e35813f9c7d154aeb902bfdf4bd046d98ec",
+    "files": 13
+  }
+]

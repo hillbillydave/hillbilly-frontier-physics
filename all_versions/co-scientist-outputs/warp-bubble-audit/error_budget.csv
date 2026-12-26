@@ -1,0 +1,15 @@
+source,absolute_q,basis
+space_N64,0.0014185958973864654,Exact-time 7-point FD vs continuum
+time_appendix_512,0.0006986601873006371,Against exact-time N64 semidiscrete solution
+combined_appendix,0.0007199357100858284,Direct fine numerical minus continuum; not sum of bounds
+time_verlet_512,3.3279005425268515e-06,Against exact-time N64 semidiscrete solution
+combined_verlet,0.0014152679968439386,Direct fine numerical minus continuum; not sum of bounds
+time_midpoint_512,6.65588643916637e-06,Against exact-time N64 semidiscrete solution
+combined_midpoint,0.0014252517838256318,Direct fine numerical minus continuum; not sum of bounds
+input_speed_1pct,0.007092942308358385,"One-at-a-time +/-1% assumed scenario, not measured uncertainty"
+input_sigma_1pct,0.007091973640844462,"One-at-a-time +/-1% assumed scenario, not measured uncertainty"
+input_amp_1pct,2.7755575615628914e-17,"One-at-a-time +/-1% assumed scenario, not measured uncertainty"
+input_beta_1pct,7.125547472897065e-07,"One-at-a-time +/-1% assumed scenario, not measured uncertainty"
+continuum_series_96_vs_128,1.6653345369377348e-16,"Absolute Q difference, truncation check only"
+model_form_omitted_shift,,Unidentified: advection closure and units require specification; no physical benchmark
+physical_energy_scale,,Unidentified: no independently calibrated field-energy conversion

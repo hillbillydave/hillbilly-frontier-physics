@@ -1,0 +1,50 @@
+{
+  "format": "Descriptive staging metadata only; not a Zenodo API payload",
+  "title": "The Hillbilly Frontier Physics Framework: Unified Theorem Program Edition",
+  "version": "4.8.1",
+  "resource_type": "Research-program monograph / working paper",
+  "creators": [
+    {
+      "name": "Blackwell, David E.",
+      "orcid": "0009-0001-8447-9113",
+      "role": "Sole author and framework developer"
+    }
+  ],
+  "date": "2026-11-20",
+  "date_basis": "UTC",
+  "description": "Conditional mathematical program and finite verification, not a completed physical theory, registered protocol or held-out empirical validation.",
+  "funding": "Self-funded by the author; no external funding or financial support received.",
+  "license": {
+    "selected_instrument": "IBPUL-X.1",
+    "original_date": "2026-04-22",
+    "file": "LICENSE_IBPUL-X.1_original.pdf",
+    "custom_use_restricted": true,
+    "OSI_open_source_claim": false,
+    "repository_license_identifier": null,
+    "identifier_mapping_pending": true,
+    "third_party_clearance_complete": false
+  },
+  "historical_archive": {
+    "workspace_path": "/home/sprite/workspace/co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip",
+    "version": "3.0",
+    "role": "Historical full available research-code archive; not the current manuscript/supplement",
+    "included_in_candidate": false,
+    "file_size_bytes": 83265574,
+    "archive_contents_or_checks_not_rerun_here": true,
+    "public_DOI": null
+  },
+  "public_upload_performed": false,
+  "public_DOI": null,
+  "remaining_gates": [
+    "Author-approved public release",
+    "Custom license metadata and legal/third-party review",
+    "Remaining mathematical/visual/priority review",
+    "Repository metadata and actual deposit/retrieval testing"
+  ],
+  "empirical_status": {
+    "cohort_reserved_not_certified_untouched": true,
+    "investigator_declarations_pending": true,
+    "public_registration": false,
+    "confirmatory_results": false
+  }
+}

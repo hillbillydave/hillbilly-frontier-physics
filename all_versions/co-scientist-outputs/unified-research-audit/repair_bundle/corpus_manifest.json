@@ -1,0 +1,669 @@
+{
+  "created_utc": "2026-11-17T19:35:30.578337+00:00",
+  "scope": "29 profile records; targeted and prior-audit coverage, not complete full-corpus validation",
+  "entries": [
+    {
+      "id": "W01",
+      "profile_key": "academia-170685106",
+      "profile_title": "Three-Dimensional Simulation of Informational Warp-Bubble Dynamics: A Numerical Exploration of the ODIM-U / Beardsley Unified Framework",
+      "authors": [
+        "David E Blackwell",
+        "Ian Beardsley"
+      ],
+      "profile_doi": "10.5281/ZENODO.20028583",
+      "selected_source_doi": "10.5281/zenodo.20028584",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685106.pdf",
+      "source_pdf_sha256": "c5e4c01ae479efea1460431cf5d525ae6bf4166c700a461faf80387d34a0c915",
+      "pages": 31,
+      "coverage": "Prior detailed numerical audit; not reread page-by-page here.",
+      "decision": "Retain reference PDE; remove propulsion/physical-energy validation.",
+      "unified_sections": "7.3",
+      "retrieval_metadata": {
+        "key": "academia-170685106",
+        "record": "20028583",
+        "resolved_doi": "10.5281/zenodo.20028584",
+        "conceptdoi": "10.5281/zenodo.20028583",
+        "pdf_files": [
+          "warp.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685106.pdf",
+        "url": "https://zenodo.org/api/records/20028584/files/warp.pdf/content",
+        "sha256": "c5e4c01ae479efea1460431cf5d525ae6bf4166c700a461faf80387d34a0c915"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W02",
+      "profile_key": "academia-170685105",
+      "profile_title": "Informational Geometry, the 2π-Hz Resonance, and Warp-Drive Dynamics Without Exotic Matter",
+      "authors": [
+        "David E Blackwell",
+        "Ian Beardsley"
+      ],
+      "profile_doi": "10.5281/ZENODO.19864167",
+      "selected_source_doi": "10.5281/zenodo.19864167",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685105.pdf",
+      "source_pdf_sha256": "533dd7c5444811b6883ced969f9ec8900955b117ee6a28e3e4fe07cefd792b85",
+      "pages": 30,
+      "coverage": "Prior detailed equation audit and proposed corrected core reviewed here.",
+      "decision": "Retain dimensioned effective oscillator; frequency is matching, not a prediction.",
+      "unified_sections": "7.3",
+      "retrieval_metadata": {
+        "key": "academia-170685105",
+        "record": "19864167",
+        "resolved_doi": "10.5281/zenodo.19864167",
+        "conceptdoi": "10.5281/zenodo.19864166",
+        "pdf_files": [
+          "Informational Geometry, the 2pi-Hz Resonance, and Warp-Drive Dynamics Without Exotic Matter (1) (1).pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685105.pdf",
+        "url": "https://zenodo.org/api/records/19864167/files/Informational%20Geometry,%20the%202pi-Hz%20Resonance,%20and%20Warp-Drive%20Dynamics%20Without%20Exotic%20Matter%20(1)%20(1).pdf/content",
+        "sha256": "533dd7c5444811b6883ced969f9ec8900955b117ee6a28e3e4fe07cefd792b85"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W03",
+      "profile_key": "academia-170685104",
+      "profile_title": "The Hillbilly Frontier The Storm-Chaser's Guide to the Observer-Dependent Universe",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19531293",
+      "selected_source_doi": "10.5281/zenodo.19531294",
+      "source_path_at_audit": "co-scientist-outputs/hillbilly-equation-audit/source-paper.pdf",
+      "source_pdf_sha256": "9f388038512f0afd8afb45959069315a6c92f018f334a0c5f2185b34ee1661a1",
+      "pages": 53,
+      "coverage": "Prior 53-page equation audit and subsequent model-comparison report reviewed. Original title-matching version retained.",
+      "decision": "Correct chain rule, potential sign, slopes and identifiability; no common fit certified.",
+      "unified_sections": "4, 7.2",
+      "retrieval_metadata": {
+        "key": "academia-170685104",
+        "record": "19531293",
+        "resolved_doi": "10.5281/zenodo.21973023",
+        "conceptdoi": "10.5281/zenodo.19531293",
+        "pdf_files": [
+          "Hillbilly_Frontier_Physics_III.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685104.pdf",
+        "url": "https://zenodo.org/api/records/21973023/files/Hillbilly_Frontier_Physics_III.pdf/content",
+        "sha256": "4da5480d03cfcfa3635260fcffdd51e94c84116ecf4b014d29893cb529326b0f"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W04",
+      "profile_key": "academia-170685103",
+      "profile_title": "Observer‑Dependent Information Metrics and Emergent Time in CMS D⁰ Production Data",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19393461",
+      "selected_source_doi": "10.5281/zenodo.19393462",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685103.pdf",
+      "source_pdf_sha256": "5d23392cc3515459917829219d89b255da5b53e279aa63a1de4fe906272c0854",
+      "pages": 21,
+      "coverage": "Prior detailed full-paper/code/data audit and repair carried forward.",
+      "decision": "Retain corrected descriptive geometry and restored errors.",
+      "unified_sections": "7.1",
+      "retrieval_metadata": {
+        "key": "academia-170685103",
+        "record": "19393461",
+        "resolved_doi": "10.5281/zenodo.19393462",
+        "conceptdoi": "10.5281/zenodo.19393461",
+        "pdf_files": [
+          "time.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685103.pdf",
+        "url": "https://zenodo.org/api/records/19393462/files/time.pdf/content",
+        "sha256": "5d23392cc3515459917829219d89b255da5b53e279aa63a1de4fe906272c0854"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W05",
+      "profile_key": "academia-170685102",
+      "profile_title": "Holagraph Slabs: Engineering the Geometry of Empty Space (Hillbilly Storm Chasers Research Division)",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19261796",
+      "selected_source_doi": "10.5281/zenodo.19261796",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685102.pdf",
+      "source_pdf_sha256": "55f973e9935bab0ad1621ea22ae0d5e4fd327282100ae1231822e5781ee91a30",
+      "pages": 10,
+      "coverage": "All 10 text pages read here; scientific equations checked, not a full legal or hardware audit.",
+      "decision": "Retain optical field proposal; withdraw unsupported hand-load and visibility conclusions.",
+      "unified_sections": "7.5",
+      "retrieval_metadata": {
+        "key": "academia-170685102",
+        "record": "19261796",
+        "resolved_doi": "10.5281/zenodo.19261796",
+        "conceptdoi": "10.5281/zenodo.19261795",
+        "pdf_files": [
+          "Holograph_Slabs__Engineering_the_Geometry_of_Empty_Space.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685102.pdf",
+        "url": "https://zenodo.org/api/records/19261796/files/Holograph_Slabs__Engineering_the_Geometry_of_Empty_Space.pdf/content",
+        "sha256": "55f973e9935bab0ad1621ea22ae0d5e4fd327282100ae1231822e5781ee91a30"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W06",
+      "profile_key": "academia-170685101",
+      "profile_title": "Storm-Chaser Physics: The Blackwell Channel and the Emergence of Room-Temperature",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19227816",
+      "selected_source_doi": "10.5281/zenodo.19227817",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685101.pdf",
+      "source_pdf_sha256": "c0a414eebe916ebfad7386c54b4fdfd62fdac13f369415e80ca61824b4d43d9a",
+      "pages": 4,
+      "coverage": "Version resolves to the same publication as W16; full four-page equations and example inspected using W16.",
+      "decision": "Duplicate publication, not independent evidence.",
+      "unified_sections": "7.4",
+      "retrieval_metadata": {
+        "key": "academia-170685101",
+        "record": "19227816",
+        "resolved_doi": "10.5281/zenodo.19227817",
+        "conceptdoi": "10.5281/zenodo.19227816",
+        "pdf_files": [
+          "Blackwell_Channel_Superconductor.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685101.pdf",
+        "url": "https://zenodo.org/api/records/19227817/files/Blackwell_Channel_Superconductor.pdf/content",
+        "sha256": "c0a414eebe916ebfad7386c54b4fdfd62fdac13f369415e80ca61824b4d43d9a"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W07",
+      "profile_key": "academia-170685100",
+      "profile_title": "The Hillbilly TOE Foundry: A Projection‑Capacity Framework for Emergent Time and Observer‑Dependent Physics",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19117110",
+      "selected_source_doi": "10.5281/zenodo.19117110",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685100.pdf",
+      "source_pdf_sha256": "7c8d2cb872f38597628f1fb0686941408b1f11f60e7f48732c9aa13cc7ad4e90",
+      "pages": 20,
+      "coverage": "Targeted text review: pp.2–7, expansion normalization, projection identity and arrow argument. Remaining text/code not fully audited.",
+      "decision": "Keep historical formulation; no universal arrow or cross-domain consequence established.",
+      "unified_sections": "4, 7.7",
+      "retrieval_metadata": {
+        "key": "academia-170685100",
+        "record": "19117110",
+        "resolved_doi": "10.5281/zenodo.19117110",
+        "conceptdoi": "10.5281/zenodo.19117109",
+        "pdf_files": [
+          "The_Hillbilly_TOE_Foundry__A_Projection_Capacity_Framework_for_Emergent_Time__Boundary_Collapse__and_Observer_Dependent_Physics.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685100.pdf",
+        "url": "https://zenodo.org/api/records/19117110/files/The_Hillbilly_TOE_Foundry__A_Projection_Capacity_Framework_for_Emergent_Time__Boundary_Collapse__and_Observer_Dependent_Physics.pdf/content",
+        "sha256": "7c8d2cb872f38597628f1fb0686941408b1f11f60e7f48732c9aa13cc7ad4e90"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W08",
+      "profile_key": "academia-170685099",
+      "profile_title": "Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime and Its Application to Atmospheric Anomaly Prediction",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.18240755",
+      "selected_source_doi": "10.5281/zenodo.18240756",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685099.pdf",
+      "source_pdf_sha256": "27f0edc453b4cc544933b234ef4804a4e303e45f7149f60fb33aa0ac27615c6a",
+      "pages": 22,
+      "coverage": "Title/abstract and selected pp.5–10 theory/proxy/method passages reviewed. Not all 22 pages.",
+      "decision": "Treat as early theory/weather proposal; units, calibration and forecasts unverified.",
+      "unified_sections": "2, 7.6",
+      "retrieval_metadata": {
+        "key": "academia-170685099",
+        "record": "18240755",
+        "resolved_doi": "10.5281/zenodo.18240756",
+        "conceptdoi": "10.5281/zenodo.18240755",
+        "pdf_files": [
+          "math_2_5-2.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685099.pdf",
+        "url": "https://zenodo.org/api/records/18240756/files/math_2_5-2.pdf/content",
+        "sha256": "27f0edc453b4cc544933b234ef4804a4e303e45f7149f60fb33aa0ac27615c6a"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W09",
+      "profile_key": "academia-164793185",
+      "profile_title": "Blackwell Information Metric Unification ODIM U v3 0",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.18240974",
+      "selected_source_doi": "10.5281/ZENODO.18240974",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-164793185.pdf",
+      "source_pdf_sha256": "9c10545d794219eb69e1025415685e7e39b58149c76c05e4f2e0a2b28c9d69d9",
+      "pages": 18,
+      "coverage": "Title/abstract and selected theory/weather/source-code introduction passages, principally pp.1–8. Not all 18 pages.",
+      "decision": "Retain forecast question; gravitational clock/attention claims not established.",
+      "unified_sections": "2, 7.6",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-164793185.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W10",
+      "profile_key": "academia-164986777",
+      "profile_title": "The Ontological Decoherence-Information Metric Unified Framework Where Gravity, Time, and the Bent Shape of the World Rise from One Quiet Scalar of Quantum Estrangement",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.17930969",
+      "selected_source_doi": "10.5281/ZENODO.17930969",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-164986777.pdf",
+      "source_pdf_sha256": "aea5a62a124052d1d0562bf34b4e5210ff366214ba9745fca6662ef430691991",
+      "pages": 20,
+      "coverage": "Title/abstract and selected foundational/action/clock/stress sections, chiefly pp.1–11. Not all 20 pages or full action variations.",
+      "decision": "Correct sign/entropy issues; explicitly new minimal action is not original completion.",
+      "unified_sections": "2, 4, 5",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-164986777.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W11",
+      "profile_key": "academia-165081275",
+      "profile_title": "QSTF v1.0 The Quiet Scalar Time Framework Where Proper Time Rises from Estrangement and the Stillness Between Pulses",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.18973490",
+      "selected_source_doi": "10.5281/ZENODO.18973490",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165081275.pdf",
+      "source_pdf_sha256": "3ae8be603e6dbe8003e83d35a0b3c3cda0cca55b3063c07b09d2fc3f91619f2f",
+      "pages": 39,
+      "coverage": "Selected QSTF equations/safeguards pp.4–8; prior QSTF audit and real-data reports. Not all 39 pages.",
+      "decision": "Unify as residual-weighted duration; do not reproduce original claimed dilation.",
+      "unified_sections": "3",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165081275.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W12",
+      "profile_key": "academia-165166469",
+      "profile_title": "Observer-Dependent Proper-Time Dilation in Pulsar Timing Arrays v2.0",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19013019",
+      "selected_source_doi": "10.5281/ZENODO.19013019",
+      "source_path_at_audit": "uploads/The_Quiet_Scalar_Time_Frameworkv2.0.pdf",
+      "source_pdf_sha256": "fe67fea3e1a0aa01394a0daa876abd8eb444f3f7aa2516091525efa9210c21ae",
+      "pages": 35,
+      "coverage": "Selected uploaded v2 text pp.1–15 plus prior audit/revision and implementation reports. Profile and uploaded PDFs are not byte-identical.",
+      "decision": "Correct statistic, rank and geometry; no orphan discovery retained.",
+      "unified_sections": "3",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165166469.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W13",
+      "profile_key": "academia-165178547",
+      "profile_title": "THE OBSERVER-DEPENDENT INFORMATION METRIC (ODIM) Unifying Quiet Scalar Time, Information-Metric Structure, and Emergent Gravity",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19025713",
+      "selected_source_doi": "10.5281/ZENODO.19025713",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165178547.pdf",
+      "source_pdf_sha256": "e7f9187d2b32adcef03d02504d60237d9e5645a62c1b811a18b85b3666f27d61",
+      "pages": 21,
+      "coverage": "Selected metric, curvature, field-equation and symmetry sections pp.4–8. Not all 21 pages.",
+      "decision": "Require likelihood/operator definitions; do not equate channel loss with coordinate change.",
+      "unified_sections": "2",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165178547.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W14",
+      "profile_key": "academia-165236800",
+      "profile_title": "The Observer-Dependent Information Framework A Unified Overview of ODIM, QSTF, ODIM-U, and the Hillbilly TOE Foundry",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": null,
+      "selected_source_doi": null,
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165236800.pdf",
+      "source_pdf_sha256": "1d4ebccf366091709f3ee3d7d94e5324cd39c242e28b862b1e0967b579167a39",
+      "pages": 4,
+      "coverage": "All four text pages read here; synthesis assertions checked against available audits, not newly validated.",
+      "decision": "Replace repeated overview by common definitions and evidence boundary.",
+      "unified_sections": "1",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165236800.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W15",
+      "profile_key": "academia-165282101",
+      "profile_title": "Hillbilly TOE Foundry: A Projection-Capacity Framework for Emergent Time and Observer-Dependent Physics",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19198912",
+      "selected_source_doi": "10.5281/ZENODO.19198912",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165282101.pdf",
+      "source_pdf_sha256": "af0d278a7302751f4f98874116260b17e029d3e995291f0fd954f20b62ec427e",
+      "pages": 8,
+      "coverage": "All eight text pages read here, including appendices. Full field variation/cosmology/thermodynamics not supplied or certified.",
+      "decision": "Use ratio as postulate with correct lapse; remove automatic universal consequences.",
+      "unified_sections": "4, 7.7",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165282101.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W16",
+      "profile_key": "academia-165311166",
+      "profile_title": "Storm-Chaser Physics: The Blackwell Channel and the Emergence of Room-Temperature Superconductivity",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19227817",
+      "selected_source_doi": "10.5281/ZENODO.19227817",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165311166.pdf",
+      "source_pdf_sha256": "5dbcf6e96238300e757a27dc673f48908c99d91221626f3d7c9e5596166ac55c",
+      "pages": 4,
+      "coverage": "All four text pages read; mathematical/example pages also inspected as images. Forward/inverse equations recomputed.",
+      "decision": "Correct displayed example and inverse; material realization unvalidated.",
+      "unified_sections": "7.4",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165311166.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W17",
+      "profile_key": "academia-165331746",
+      "profile_title": "The Boundary Regime: A Geometric Reading of CMS D 0 UPC Data",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19244679",
+      "selected_source_doi": "10.5281/ZENODO.19244679",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165331746.pdf",
+      "source_pdf_sha256": "711308464ebcd9cfcdad73b6850dee1a3aa8b1a36e015e754cb9ea810d296879",
+      "pages": 23,
+      "coverage": "Selected definitions/kinematic sections pp.4–8. Figures, remaining results and original repository not fully audited.",
+      "decision": "Keep explicit feature construction; no independent intrinsic-curvature/causal inference.",
+      "unified_sections": "7.1",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165331746.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W18",
+      "profile_key": "academia-165403267",
+      "profile_title": "The Stress-Strain of Spacetime: 4pt]AComparativeAnalysisof OntologicalF ailureinObserver -DependentM etrics 4pt]AComparativeAnalysisof OntologicalF ailureinObserver -DependentM etrics",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19340277",
+      "selected_source_doi": "10.5281/ZENODO.19340277",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165403267.pdf",
+      "source_pdf_sha256": "286592544b214dbe225715a018d4fe8878d9167ad164f6b2f80479ff287be064",
+      "pages": 10,
+      "coverage": "Selected mathematical baseline and pipeline narrative pp.3–5. Remaining text and code not fully audited.",
+      "decision": "Treat as controlled analogy; no general Kerr infall or physical singularity certification.",
+      "unified_sections": "7.3",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165403267.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W19",
+      "profile_key": "academia-165472211",
+      "profile_title": "Observer-Dependent Information Metrics and Emergent Time in CMS D 0 Production Data",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19393462",
+      "selected_source_doi": "10.5281/ZENODO.19393462",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165472211.pdf",
+      "source_pdf_sha256": "b06e81d3c2f296d5ed41615e83cee8c9ef5a1f347315f2de60912e3dfd91f470",
+      "pages": 21,
+      "coverage": "Duplicate CMS version record; prior deep audit uses separately pinned title/version PDF. This local copy not independently reread.",
+      "decision": "Duplicate publication, not independent evidence.",
+      "unified_sections": "7.1",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165472211.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W20",
+      "profile_key": "academia-165574990",
+      "profile_title": "The Realization Principle Where Geometry, Time, and Physical Law Are Forged from Capacity and Expansion",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19476487",
+      "selected_source_doi": "10.5281/ZENODO.19476487",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165574990.pdf",
+      "source_pdf_sha256": "4356a499a50ca321c27958b656cfca7758e02e6d58cbb128d39370ab60d7df03",
+      "pages": 20,
+      "coverage": "Selected Foundry action/identity/hierarchy sections pp.3–7. Not all 20 pages.",
+      "decision": "Consolidate assumptions; constraints are not independent derivations.",
+      "unified_sections": "4",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165574990.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W21",
+      "profile_key": "academia-165611985",
+      "profile_title": "The Hybrid Capacity-Expansion Framework for Galactic Dynamics: A Unified Geometric Origin for Dark-Matter Phenomenology",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19503559",
+      "selected_source_doi": "10.5281/ZENODO.19503559",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165611985.pdf",
+      "source_pdf_sha256": "ab2c1cd16535eff6f58cb1190ee3aff08b3de92503d328d41c718fd615cd33f4",
+      "pages": 31,
+      "coverage": "Selected metric/potential/hybrid law pp.6–13 plus prior original-paper/repository comparison. Not all 31 pages.",
+      "decision": "Keep operational laws distinct; correct force sign and observable mapping before fitting.",
+      "unified_sections": "7.2",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165611985.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W22",
+      "profile_key": "academia-165877950",
+      "profile_title": "Quiet scalar vehicle bubble engine",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19701159",
+      "selected_source_doi": "10.5281/ZENODO.19701159",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165877950.pdf",
+      "source_pdf_sha256": "555700da45ab19b1779aec7c36f48b27458ab71f2d1030ef50385699d3a1f3fd",
+      "pages": 50,
+      "coverage": "Selected scalar control, collapse, thrust and kinematic sections pp.8–15. Not all 50 pages; source not executed.",
+      "decision": "Keep virtual control model; no physical thrust/antigravity validation.",
+      "unified_sections": "7.3",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165877950.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W23",
+      "profile_key": "academia-165954367",
+      "profile_title": "Information‑Bubble Peaceful‑Use License (IBPUL‑X.1)",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": null,
+      "selected_source_doi": null,
+      "source_path_at_audit": ".academia-profile/pdfs/academia-165954367.pdf",
+      "source_pdf_sha256": "ece1ccfe9064cde501091d69e9d63ad9b87a86b20a8a912c909ada946a1d2e29",
+      "pages": 23,
+      "coverage": "Selected license definitions and statutory/policy claims pp.1–5. Not all 23 pages; no legal review.",
+      "decision": "Preserve peaceful-use intent and source terms separately; no enforceability opinion.",
+      "unified_sections": "9",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-165954367.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W24",
+      "profile_key": "academia-166033945",
+      "profile_title": "Holagraph Slab v2.0: Wide-Footprint, Max-Stable Volumetric Light Bowl With Full 3D TIM Solidification and STL Export",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.19807411",
+      "selected_source_doi": "10.5281/ZENODO.19807411",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-166033945.pdf",
+      "source_pdf_sha256": "7c6f018991878f5246d90d4a50d676922c14239382fddaf948ca9ce9be203fba",
+      "pages": 21,
+      "coverage": "Title/abstract and selected field architecture/TIM sections pp.1–8. Not all 21 pages or original simulation code.",
+      "decision": "Separate incoherent intensity threshold geometry from matter/thermal solidification.",
+      "unified_sections": "7.5",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-166033945.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W25",
+      "profile_key": "academia-171623053",
+      "profile_title": "Hillbilly Frontier Physics II: Nonlinear Informational Dynamics and the Birth of the Schwarzschild Falloff -A Storm-Chaser's Guide to the Observer-Dependent Universe",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.21881077",
+      "selected_source_doi": "10.5281/ZENODO.21881077",
+      "source_path_at_audit": ".academia-profile/pdfs/academia-171623053.pdf",
+      "source_pdf_sha256": "8e0b2b982ab375fb49513a96692eec33c727f762af3c6136c710c0c7eb6158a4",
+      "pages": 20,
+      "coverage": "Selected Part II action, entropy, weak-field and nonlinear-equation text pp.1–9. Decisive pp.3,5 inspected as images. Later BVP material not fully audited.",
+      "decision": "Exact variation/normalization repaired; full nonlinear existence/stability unresolved.",
+      "unified_sections": "6.1",
+      "retrieval_metadata": null,
+      "profile_pdf_path": ".academia-profile/pdfs/academia-171623053.pdf",
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W26",
+      "profile_key": "academia-171923366",
+      "profile_title": "Hillbilly Frontier Physics III: Dynamic Informational Geometry and the Moving Storm A Storm-Chaser's Guide to Time-Dependent Observer Geometry",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.21973023",
+      "selected_source_doi": "10.5281/zenodo.21973023",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-171923366.pdf",
+      "source_pdf_sha256": "4da5480d03cfcfa3635260fcffdd51e94c84116ecf4b014d29893cb529326b0f",
+      "pages": 17,
+      "coverage": "All 17-page text read; pp.6,7,16 inspected as images and table layout; source appendix reconstructed. Other figures are not a full pixel/data audit.",
+      "decision": "Reproduce coefficients; correct discretization, flow metric, boundaries and final logging.",
+      "unified_sections": "6.2–6.3",
+      "retrieval_metadata": {
+        "key": "academia-171923366",
+        "record": "21973023",
+        "resolved_doi": "10.5281/zenodo.21973023",
+        "conceptdoi": "10.5281/zenodo.19531293",
+        "pdf_files": [
+          "Hillbilly_Frontier_Physics_III.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-171923366.pdf",
+        "url": "https://zenodo.org/api/records/21973023/files/Hillbilly_Frontier_Physics_III.pdf/content",
+        "sha256": "4da5480d03cfcfa3635260fcffdd51e94c84116ecf4b014d29893cb529326b0f"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W27",
+      "profile_key": "academia-170685082",
+      "profile_title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.18766134",
+      "selected_source_doi": "10.5281/zenodo.18766134",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-170685082.pdf",
+      "source_pdf_sha256": "9c10545d794219eb69e1025415685e7e39b58149c76c05e4f2e0a2b28c9d69d9",
+      "pages": 18,
+      "coverage": "Downloaded PDF is byte-identical to W09, although the profile calls this v1.2. Same selected coverage, not another independent audit.",
+      "decision": "Flag metadata mismatch; do not merge mathematical claims by version label alone.",
+      "unified_sections": "1, 7.6",
+      "retrieval_metadata": {
+        "key": "academia-170685082",
+        "record": "18766134",
+        "resolved_doi": "10.5281/zenodo.18766134",
+        "conceptdoi": "10.5281/zenodo.17930969",
+        "pdf_files": [
+          "Blackwell_Information_Metric_Unification.pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-170685082.pdf",
+        "url": "https://zenodo.org/api/records/18766134/files/Blackwell_Information_Metric_Unification.pdf/content",
+        "sha256": "9c10545d794219eb69e1025415685e7e39b58149c76c05e4f2e0a2b28c9d69d9"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    },
+    {
+      "id": "W28",
+      "profile_key": "academia-145997056",
+      "profile_title": "Math 2 5-",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": null,
+      "selected_source_doi": null,
+      "source_path_at_audit": "uploads/Math 2 5- (145997056).pdf",
+      "source_pdf_sha256": "47ff8245c8fdc1d5931974081053b3a1bcb28e6d3de952fa08640689e833f04c",
+      "pages": 22,
+      "coverage": "Downloaded title/abstract from tool; selected pp.5–10 reviewed. Likely content-relative of W08, not asserted byte-identical.",
+      "decision": "Treat as a possible duplicate/variant of early weather manuscript.",
+      "unified_sections": "1, 7.6",
+      "retrieval_metadata": null,
+      "doi_verification": "Associated identifier from profile; local PDF pinned by hash, DOI-version association not independently reverified here"
+    },
+    {
+      "id": "W29",
+      "profile_key": "academia-171612598",
+      "profile_title": "Hillbilly Frontier Physics and the Realized Solar Metric: A Capacity-Expansion Derivation of Mercury's Orbit",
+      "authors": [
+        "David E Blackwell"
+      ],
+      "profile_doi": "10.5281/ZENODO.21877361",
+      "selected_source_doi": "10.5281/zenodo.21877361",
+      "source_path_at_audit": "/tmp/odim-unification-sources/academia-171612598.pdf",
+      "source_pdf_sha256": "73e1fa75ab3008417913bc926883508db1e089ab8121f03c32181c419cd198b2",
+      "pages": 9,
+      "coverage": "Selected solar construction/orbit/conclusion pp.2–9 reviewed. No observational ephemeris refit.",
+      "decision": "Retain conditional GR orbit; target metric was imposed rather than independently predicted.",
+      "unified_sections": "7.2",
+      "retrieval_metadata": {
+        "key": "academia-171612598",
+        "record": "21877361",
+        "resolved_doi": "10.5281/zenodo.21877361",
+        "conceptdoi": "10.5281/zenodo.21877360",
+        "pdf_files": [
+          "orbit (1).pdf"
+        ],
+        "path": "/tmp/odim-unification-sources/academia-171612598.pdf",
+        "url": "https://zenodo.org/api/records/21877361/files/orbit%20(1).pdf/content",
+        "sha256": "73e1fa75ab3008417913bc926883508db1e089ab8121f03c32181c419cd198b2"
+      },
+      "doi_verification": "Resolved through Zenodo API or pinned earlier audit"
+    }
+  ],
+  "extra_source_note": "Uploaded QSTF v2 chosen for W12; profile copy retained as alternative. Temporary retrieved PDFs need their DOI/URL and SHA-256 for relocation. Originals not overwritten."
+}

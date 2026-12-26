@@ -1,0 +1,35 @@
+{
+  "name": "First many-state GKSL T3 classification",
+  "version": "1.0",
+  "scope": "Synthetic three-level member of the user's proposed family, plus general algebraic results; not a physical matter/bath derivation",
+  "reference_protocol": "Fixed bare H, K=beta_T H and sigma throughout each test",
+  "units": "hbar=k_B=1; all numerical energies and times are dimensionless fixture values",
+  "primary_fixture": {
+    "N": 3,
+    "energies": [0.0, 1.0, 2.0],
+    "beta_T": 1.0,
+    "gamma": 1.0,
+    "matter_diagonal_m": [0.0, 0.3, -0.2],
+    "g_J": 1.0,
+    "rates": "Gamma_mn = gamma*sigma_mm for all m,n, including m=n",
+    "diagonal_jumps": "Included as allowed dephasing operators; their inclusion makes the full generator an exact reset generator",
+    "full_generator": "-i[H_J,rho] + gamma*(sigma*Tr(rho)-rho)",
+    "thermal_status": "Detailed balance with bare H; fixed rates are not generally thermal with respect to driven H_J",
+    "initial_states": "Gibbs projection states with lambda in [0.001,0.1,0.4,0.8]",
+    "projection": "rho_star(lambda)=exp[-(1-lambda)K]/Z_lambda, matched to actual mean K",
+    "sample_time_window": [0.0, 8.0],
+    "sample_grid_points": 401,
+    "illustrative_relative_entropy_tolerance": 0.01,
+    "tolerance_status": "Illustrative mathematical benchmark threshold, not user-approved physical accuracy",
+    "rigorous_regime": "Uniform analytic relative-entropy bound for initial Gibbs states with 0<=lambda_i<1; the lambda_i=0.001 fixture is certified below the illustrative tolerance for all finite t>=0"
+  },
+  "secondary_fixture": {
+    "role": "Show that generic thermal population kinetics do not close mean K exactly",
+    "transition_conductances": "w_01=w_10=0.1, w_12=w_21=0.03; other conductances zero",
+    "rates": "Gamma_mn=w_mn/sigma_nn for m!=n; Gamma_nn=0",
+    "state_samples": "20 seeded full-rank synthetic density matrices",
+    "seed": 202611180551
+  },
+  "unadopted_correction_candidate": "Gamma_mn(J)=gamma*pi_m(J), pi(J)=exp[-beta_T H_J]/Z_J, would permit source excitation; only its algebraic response formula is given, not adopted as a physical law",
+  "excluded_claims": ["universal Gibbs-manifold invariance", "unconditional transverse entropy monotonicity", "all-state relative scalar dominance", "nonzero source response with fixed diagonal rates", "effective action", "Z_eff", "V_eff", "F(phi)R", "gravity or observational validation"]
+}

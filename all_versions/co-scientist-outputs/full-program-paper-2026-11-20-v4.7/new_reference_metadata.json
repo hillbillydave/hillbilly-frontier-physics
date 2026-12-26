@@ -1,0 +1,134 @@
+{
+  "10.4064/fm-3-1-133-181": {
+    "title": [
+      "Sur les op\u00e9rations dans les ensembles abstraits et leur application aux \u00e9quations int\u00e9grales"
+    ],
+    "author": [
+      {
+        "given": "Stefan",
+        "family": "Banach",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1922
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": null,
+    "page": "133-181",
+    "article-number": null,
+    "container-title": [
+      "Fundamenta Mathematicae"
+    ],
+    "URL": "https://doi.org/10.4064/fm-3-1-133-181"
+  },
+  "10.1063/1.2044667": {
+    "title": [
+      "Continuity bounds on the quantum relative entropy"
+    ],
+    "author": [
+      {
+        "given": "Koenraad M. R.",
+        "family": "Audenaert",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Imperial College London Blackett Laboratory, , Prince Consort Rd, London SW7 2BW, United Kingdom and Institute for Mathematical Sciences, , Exhibition Rd, London SW7 2BW, United Kingdom"
+          },
+          {
+            "name": "Imperial College London Blackett Laboratory, , Prince Consort Rd, London SW7 2BW, United Kingdom and Institute for Mathematical Sciences, , Exhibition Rd, London SW7 2BW, United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jens",
+        "family": "Eisert",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Imperial College London Blackett Laboratory, , Prince Consort Rd, London SW7 2BW, United Kingdom and Institute for Mathematical Sciences, , Exhibition Rd, London SW7 2BW, United Kingdom"
+          },
+          {
+            "name": "Imperial College London Blackett Laboratory, , Prince Consort Rd, London SW7 2BW, United Kingdom and Institute for Mathematical Sciences, , Exhibition Rd, London SW7 2BW, United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2005,
+          10,
+          1
+        ]
+      ]
+    },
+    "volume": "46",
+    "issue": "10",
+    "page": null,
+    "article-number": "102104",
+    "container-title": [
+      "Journal of Mathematical Physics"
+    ],
+    "URL": "https://doi.org/10.1063/1.2044667"
+  },
+  "10.1103/PhysRev.106.620": {
+    "title": [
+      "Information Theory and Statistical Mechanics"
+    ],
+    "author": [
+      {
+        "given": "E. T.",
+        "family": "Jaynes",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1957,
+          5,
+          15
+        ]
+      ]
+    },
+    "volume": "106",
+    "issue": "4",
+    "page": "620-630",
+    "article-number": null,
+    "container-title": [
+      "Physical Review"
+    ],
+    "URL": "https://doi.org/10.1103/physrev.106.620"
+  }
+}

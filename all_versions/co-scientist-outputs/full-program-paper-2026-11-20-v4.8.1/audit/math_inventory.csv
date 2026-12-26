@@ -1,0 +1,2256 @@
+math_AST_index,kind,tex
+1,DisplayMath,"
+p_O(y\mid\theta)=\int K_O(y\mid z)p(z\mid\theta)\,dz.
+"
+2,DisplayMath,"
+\mathsf I^{(O)}_{ab}(\theta)
+=\mathbb E_{p_O}[\partial_a\log p_O\,\partial_b\log p_O].
+"
+3,DisplayMath,"
+p_O=e+(1-2e)\theta,\qquad
+\mathsf I_O=\frac{(1-2e)^2}{p_O(1-p_O)}.
+"
+4,DisplayMath,"
+D(\rho\Vert\sigma)
+=\operatorname{Tr}[\rho(\log\rho-\log\sigma)].
+"
+5,DisplayMath,"
+G=J_F^{T}WJ_F.
+"
+6,DisplayMath,"
+\frac{d^2D}{du^2}
+=D_{\xi\xi}(\xi')^2+D_\xi\xi''.
+"
+7,DisplayMath,"
+\Sigma_F\simeq J_F\Sigma_UJ_F^T,\qquad
+\operatorname{Var}(\ell)\simeq(\nabla_U\ell)^T\Sigma_U\nabla_U\ell.
+"
+8,DisplayMath,"
+d_O^2=\Delta\theta^T\mathsf I_O\Delta\theta.
+"
+9,DisplayMath,"
+S_{\mathrm{geo}}=t_*\psi(d_O),\qquad t_*>0.
+"
+10,DisplayMath,"
+T_{Q,\mathrm{geo}}=\int_{\mathcal I}
+\frac{S_{\mathrm{ref}}}{\max(S_{\mathrm{geo}}(t),\epsilon)}
+B\!\left(\max(S_{\mathrm{geo}}(t),\epsilon)\right)dt,
+\qquad S_{\mathrm{geo}}(t)=t_*\psi(d_O(t)).
+"
+11,DisplayMath,"
+D=2\epsilon^2+\frac43\epsilon^4+O(\epsilon^6),\qquad
+\sqrt{2D}=2|\epsilon|+O(|\epsilon|^3).
+"
+12,DisplayMath,"
+\sigma=e^{-K}/Z,\quad A=K-\operatorname{Tr}(\sigma K)I,
+\quad v=\operatorname{Tr}(\sigma A^2)>0,
+\quad n=\frac{\sigma A}{\sqrt v}.
+"
+13,DisplayMath,"
+\phi=\frac{\operatorname{Tr}[(\rho-\sigma)A]}{\sqrt v}
+"
+14,InlineMath,J\mapsto\mathcal L_J
+15,InlineMath,J_0
+16,InlineMath,e^{t\mathcal L_J}
+17,InlineMath,t\ge0
+18,InlineMath,J
+19,DisplayMath,"
+\mathcal A:=\left.\partial_J\mathcal L_J\right|_{J_0}\ne0.
+"
+20,InlineMath,\tau
+21,InlineMath,O
+22,InlineMath,t_*>0
+23,DisplayMath,"
+\chi^{\mathrm{step}}_{OJ}(t)
+:=\left.\partial_J\operatorname{Tr}\left(Oe^{t\mathcal L_J}\tau\right)\right|_{J_0}
+\ne0,\qquad 0<t<t_*.
+"
+24,InlineMath,\mathcal L_J
+25,InlineMath,\mathcal A
+26,InlineMath,\mathcal A
+27,InlineMath,\mathcal A\ne0
+28,InlineMath,\tau
+29,InlineMath,X=\mathcal A\tau\ne0
+30,InlineMath,O=X
+31,DisplayMath,"
+\left.\partial_J e^{t\mathcal L_J}\tau\right|_{J_0}
+=\int_0^t e^{(t-s)\mathcal L_0}\mathcal A e^{s\mathcal L_0}\tau\,ds
+=tX+O(t^2),\qquad \mathcal L_0=\mathcal L_{J_0}.
+"
+32,DisplayMath,"
+\chi^{\mathrm{step}}_{OJ}(t)=t\operatorname{Tr}(X^2)+O(t^2).
+"
+33,InlineMath,\operatorname{Tr}(X^2)>0
+34,InlineMath,t
+35,InlineMath,\delta J(s)
+36,InlineMath,J_0
+37,DisplayMath,"
+\delta\langle O\rangle(t)
+=\int_0^t\chi_{OJ}(t,s)\delta J(s)\,ds,
+\qquad
+\chi_{OJ}(t,s)=\operatorname{Tr}\left[Oe^{(t-s)\mathcal L_0}\mathcal A\rho_0(s)\right],
+"
+38,InlineMath,\rho_0(s)=e^{s\mathcal L_0}\tau
+39,InlineMath,"\mathcal L_J\rho=-iJ[Z,\rho]"
+40,InlineMath,"Z=\operatorname{diag}(1,-1)"
+41,InlineMath,\rho(0)=I/2
+42,InlineMath,I/2
+43,InlineMath,J
+44,InlineMath,T_{\mu\nu}
+45,InlineMath,q_0=(1+e^{\theta_0})^{-1}
+46,InlineMath,s_0=\sqrt{q_0(1-q_0)}
+47,InlineMath,\phi=(q-q_0)/s_0
+48,DisplayMath,"
+\dot q=-\Gamma(q-q_J),\qquad
+\dot c=(iE_J-\Gamma/2-\gamma_d)c.
+"
+49,DisplayMath,"
+q_J=q_0-s_0^2g_JJ+O(J^2),\qquad
+\dot\phi+\Gamma\phi=-\Gamma s_0g_JJ+O(J^2).
+"
+50,InlineMath,g_J
+51,InlineMath,\xi
+52,DisplayMath,"
+\dot\xi=-\Gamma\xi+R(t),\qquad \Gamma>0,
+"
+53,InlineMath,R
+54,InlineMath,"[t_0,t]"
+55,DisplayMath,"
+|\xi(t)|\le e^{-\Gamma(t-t_0)}|\xi(t_0)|
++\int_{t_0}^t e^{-\Gamma(t-s)}|R(s)|\,ds,
+"
+56,DisplayMath,"
+\boxed{|\xi(t)|\le e^{-\Gamma(t-t_0)}|\xi(t_0)|
++\frac{1-e^{-\Gamma(t-t_0)}}{\Gamma}\|R\|_{L^\infty[t_0,t]}.}
+"
+57,InlineMath,e^{\Gamma(t-t_0)}
+58,InlineMath,1/\Gamma
+59,InlineMath,\dot\xi=-A(t)\xi+R(t)
+60,DisplayMath,"
+\|U(t,s)\|\le C_Ae^{-\gamma(t-s)},\qquad t\ge s,\quad C_A\ge1,\quad\gamma>0.
+"
+61,DisplayMath,"
+\|\xi(t)\|\le C_Ae^{-\gamma(t-t_0)}\|\xi(t_0)\|
++\frac{C_A}{\gamma}\left(1-e^{-\gamma(t-t_0)}\right)
+\|R\|_{L^\infty[t_0,t]}.
+"
+62,DisplayMath,"
+A_N=\begin{pmatrix}1&-N\\0&1\end{pmatrix},\qquad
+e^{-tA_N}=e^{-t}\begin{pmatrix}1&Nt\\0&1\end{pmatrix}.
+"
+63,InlineMath,N
+64,InlineMath,r=\|\xi\|_H
+65,DisplayMath,"
+D^+r\le-(\gamma-\varepsilon)r+\varepsilon|\phi|,
+\qquad 0\le\varepsilon<\gamma,
+"
+66,DisplayMath,"
+r(t)\le e^{-(\gamma-\varepsilon)(t-t_0)}r(t_0)
++\varepsilon\int_{t_0}^t e^{-(\gamma-\varepsilon)(t-s)}|\phi(s)|\,ds.
+"
+67,InlineMath,\xi=0
+68,DisplayMath,"
+\frac{r^2(t)}{\phi^2(t)}
+=\frac{r^2(t_0)}{\phi^2(t_0)}e^{(\Gamma-2\gamma_d)(t-t_0)}.
+"
+69,InlineMath,\gamma_d<\Gamma/2
+70,InlineMath,K
+71,DisplayMath,"
+\sigma=\frac{e^{-K}}{\operatorname{Tr}(e^{-K})},\qquad
+\mu_0=\operatorname{Tr}(\sigma K),\qquad
+v=\operatorname{Tr}[\sigma(K-\mu_0I)^2]>0.
+"
+72,InlineMath,\rho
+73,DisplayMath,"
+\phi=\frac{\operatorname{Tr}(\rho K)-\mu_0}{\sqrt v},\qquad
+\rho_*(\phi)=\arg\min_{\tau\ge0,\,\operatorname{Tr}\tau=1}
+\left\{D(\tau\Vert\sigma):\operatorname{Tr}(\tau K)=\mu_0+\sqrt v\,\phi\right\}.
+"
+74,InlineMath,K
+75,DisplayMath,"
+\rho_*(\phi)=\frac{e^{-(1-\lambda(\phi))K}}{Z_{\lambda(\phi)}}.
+"
+76,InlineMath,\lambda
+77,InlineMath,\operatorname{Var}_{\rho_*}(K)>0
+78,InlineMath,K
+79,DisplayMath,"
+D_{\mathrm{red}}(\phi)=D(\rho_*(\phi)\Vert\sigma),\qquad
+\Delta=D(\rho\Vert\rho_*(\phi))\ge0.
+"
+80,DisplayMath,"
+\boxed{D(\rho\Vert\sigma)=D_{\mathrm{red}}(\phi)+\Delta.}
+"
+81,DisplayMath,"
+\log\rho_*(\phi)-\log\sigma
+=\log(Z_0/Z_\lambda)I+\lambda K=aI+bK.
+"
+82,DisplayMath,"
+\operatorname{Tr}\{(\rho-\rho_*)[\log\rho_*-\log\sigma]\}
+=a\operatorname{Tr}(\rho-\rho_*)+b\operatorname{Tr}[K(\rho-\rho_*)]=0.
+"
+83,InlineMath,"K=\operatorname{diag}(0,1,2)"
+84,InlineMath,\sigma=\operatorname{diag}p=e^{-K}/\operatorname{Tr}(e^{-K})
+85,InlineMath,\mu=\sum_i p_i k_i
+86,InlineMath,v=\sum_i p_i(k_i-\mu)^2
+87,InlineMath,n_i=p_i(k_i-\mu)/\sqrt v
+88,DisplayMath,"
+e=\operatorname{diag}(1,-2,1)/C,\qquad C^2=1/p_0+4/p_1+1/p_2.
+"
+89,InlineMath,\rho=\operatorname{diag}p+\phi\operatorname{diag}n+\xi e
+90,DisplayMath,"
+\left.\partial_\xi D(\rho\Vert\sigma)\right|_{\xi=0}
+=-\frac{\phi^2}{vC}+O(\phi^3).
+"
+91,InlineMath,-\sum_i e_i(k_i-\mu)^2/(2v)=-1/(vC)
+92,InlineMath,\mathcal L_J
+93,InlineMath,J(t)
+94,InlineMath,K
+95,InlineMath,\sigma
+96,InlineMath,v
+97,DisplayMath,"
+B_J=\mathcal L_J^\dagger(K),\qquad
+f(\phi,J)=\frac{\operatorname{Tr}[\rho_*(\phi)B_J]}{\sqrt v},\qquad
+r_\phi=\frac{\operatorname{Tr}[(\rho-\rho_*)B_J]}{\sqrt v}.
+"
+98,DisplayMath,"
+\boxed{\dot\phi=f(\phi,J)+r_\phi.}
+"
+99,InlineMath,\phi
+100,InlineMath,\operatorname{Tr}(K\mathcal L_J\rho)=\operatorname{Tr}(\rho B_J)
+101,InlineMath,\rho_*
+102,InlineMath,J
+103,InlineMath,B_J
+104,DisplayMath,"
+C(J)=\frac{\sqrt2}{\sqrt v}\inf_{a_0,a_1\in\mathbb R}
+\|B_J-a_0I-a_1K\|_{\mathrm{op}}.
+"
+105,DisplayMath,"
+\boxed{|r_\phi|\le C(J)\sqrt\Delta.}
+"
+106,InlineMath,\delta\rho=\rho-\rho_*
+107,InlineMath,\operatorname{Tr}\delta\rho=\operatorname{Tr}(K\delta\rho)=0
+108,InlineMath,"a_0,a_1"
+109,DisplayMath,"
+|r_\phi|\le\frac{\|\delta\rho\|_1}{\sqrt v}
+\|B_J-a_0I-a_1K\|_{\mathrm{op}}.
+"
+110,InlineMath,\|\delta\rho\|_1\le\sqrt{2D(\rho\Vert\rho_*)}=\sqrt{2\Delta}
+111,InlineMath,J
+112,InlineMath,\Delta
+113,InlineMath,J
+114,DisplayMath,"
+\boxed{\mathcal L_J^\dagger(K)\in\operatorname{span}_{\mathbb R}\{I,K\}.}
+"
+115,InlineMath,B_J=a_0I+a_1K
+116,DisplayMath,"
+\dot\phi=a_1(J)\phi+\frac{a_0(J)+a_1(J)\mu_0}{\sqrt v}.
+"
+117,InlineMath,X
+118,InlineMath,\operatorname{Tr}X=\operatorname{Tr}(KX)=0
+119,InlineMath,\sigma
+120,InlineMath,\rho_\epsilon=\sigma+\epsilon X
+121,InlineMath,\epsilon
+122,InlineMath,\sigma
+123,InlineMath,\operatorname{Tr}(XB_J)=0
+124,InlineMath,X
+125,InlineMath,"\operatorname{span}_{\mathbb R}\{I,K\}"
+126,InlineMath,B_J
+127,InlineMath,"\dot\phi_{\mathrm{red}}=f(\phi_{\mathrm{red}},J)"
+128,InlineMath,f
+129,InlineMath,L_f\ge0
+130,DisplayMath,"
+\boxed{|\phi(t)-\phi_{\mathrm{red}}(t)|\le
+\int_{t_0}^{t}e^{L_f(t-s)}C(J(s))\sqrt{\Delta(s)}\,ds.}
+"
+131,InlineMath,e=\phi-\phi_{\mathrm{red}}
+132,InlineMath,D^+|e|\le L_f|e|+|r_\phi|
+133,InlineMath,e^{-L_f(t-t_0)}
+134,InlineMath,e^{L_f(t-t_0)}|e(t_0)|
+135,InlineMath,\Delta
+136,InlineMath,\rho_*(\phi)
+137,InlineMath,\Delta\le\delta_{\mathrm{rel}}D_{\mathrm{red}}
+138,DisplayMath,"
+\Delta(t)\le\delta_{\mathrm{rel}}D_{\mathrm{red}}(\phi(t))+\varepsilon_{\mathrm{abs}},
+\qquad\varepsilon_{\mathrm{abs}}>0,
+"
+139,InlineMath,\phi=0
+140,InlineMath,\Delta\le\varepsilon_{\mathrm{abs}}
+141,InlineMath,\Delta
+142,DisplayMath,"
+\boxed{\dot\Delta=\operatorname{Tr}\{\mathcal L_J[\rho](\log\rho-\log\rho_*)\}.}
+"
+143,InlineMath,\rho_\ast
+144,InlineMath,\rho_\ast
+145,InlineMath,\rho_\ast
+146,InlineMath,0.0010951
+147,InlineMath,-0.001\le J(t)\le0
+148,InlineMath,B^2a^2/(4\mu c)
+149,DisplayMath,"
+\Delta(t)\le\delta_{\mathrm{rel}}D_{\mathrm{red}}(\phi(t))+\varepsilon_{\mathrm{abs}},\qquad
+\varepsilon_{\mathrm{abs}}\ge0.
+"
+150,InlineMath,\varepsilon_{\mathrm{abs}}=0
+151,InlineMath,\phi=0
+152,InlineMath,\rho\ne\sigma
+153,InlineMath,K
+154,DisplayMath,"
+\mathcal E_p^\dagger(K)=(1-p)K+p\mu_0I,
+\qquad \phi_{n+1}=(1-p)\phi_n.
+"
+155,DisplayMath,"
+\left.\partial_J\frac{\operatorname{Tr}(\sigma_JK)-\mu_0}{\sqrt v}\right|_{J=0}
+=\frac{q\operatorname{Cov}_\sigma(K,M)}{\sqrt v}.
+"
+156,DisplayMath,"
+\delta\langle M\rangle=\operatorname{Tr}[(\rho-\sigma)M]
+=\operatorname{Tr}[(\rho_*-\sigma)M]+r_M,
+\qquad r_M=\operatorname{Tr}[(\rho-\rho_*)M].
+"
+157,DisplayMath,"
+|r_M|\le C_M\sqrt\Delta,\qquad
+C_M=\sqrt2\inf_{a,b\in\mathbb R}\|M-aI-bK\|_{\mathrm{op}}.
+"
+158,DisplayMath,"
+K=\beta_T H,\quad \sigma=e^{-K}/Z_0,\quad
+\mu_0=\operatorname{Tr}(\sigma K),\quad
+v=\operatorname{Tr}[\sigma(K-\mu_0I)^2]>0.
+"
+159,InlineMath,H_J
+160,InlineMath,g_J
+161,DisplayMath,"
+\pi_J=\frac{e^{-\beta_T H_J}}{Z_J},\qquad
+\Gamma_{mn}(J)=\gamma\pi_{J,m},\qquad\gamma>0.
+"
+162,DisplayMath,"
+\boxed{\dot\rho=-i[H_J,\rho]+\gamma(\pi_J\operatorname{Tr}\rho-\rho).}
+"
+163,InlineMath,H_J
+164,DisplayMath,"
+\boxed{B_J=\mathcal L_J^\dagger(K)=\gamma(\mu_J I-K).}
+"
+165,InlineMath,"L_{mn}=\sqrt{\gamma\pi_{J,m}}|m\rangle\langle n|"
+166,InlineMath,\gamma\pi_J\operatorname{Tr}\rho
+167,InlineMath,\sum_{mn}L_{mn}^\dagger L_{mn}=\gamma I
+168,InlineMath,"\mathcal L_J^\dagger(A)=i[H_J,A]+\gamma[\operatorname{Tr}(\pi_JA)I-A]"
+169,InlineMath,A=K
+170,DisplayMath,"
+\boxed{\dot\phi=-\gamma\phi+
+\frac\gamma{\sqrt v}(\mu_J-\mu_0),\qquad r_\phi=0.}
+"
+171,DisplayMath,"
+\phi(t)=e^{-\gamma(t-t_0)}\phi(t_0)
++\frac\gamma{\sqrt v}\int_{t_0}^t e^{-\gamma(t-s)}[\mu_{J(s)}-\mu_0]ds.
+"
+172,InlineMath,\sigma=\pi_0
+173,InlineMath,K=\beta_TH
+174,InlineMath,\beta_T>0
+175,InlineMath,\gamma>0
+176,InlineMath,g_J\ne0
+177,InlineMath,"H,M"
+178,InlineMath,\partial_J\pi_J|_0=-\beta_Tg_J\sigma[M-\langle M\rangle_\sigma I]
+179,InlineMath,K
+180,DisplayMath,"
+\mu_J=\mu_0-\beta_Tg_J\operatorname{Cov}_\sigma(K,M)J+O(J^2).
+"
+181,DisplayMath,"
+\boxed{\chi_{\phi J}(\omega)=
+-\frac{\gamma\beta_Tg_J\operatorname{Cov}_\sigma(K,M)}
+{\sqrt v(\gamma-i\omega)}.}
+"
+182,InlineMath,\beta_Tg_J
+183,InlineMath,\beta_T
+184,InlineMath,g_J
+185,InlineMath,\rho_\ast
+186,InlineMath,\|F''(u)\|_{\mathrm{HS}}\le B
+187,DisplayMath,"
+\rho(t)=\mathbb E_{W_t}F(u),\qquad
+\phi(t)=\mathbb E_{W_t}u.
+"
+188,DisplayMath,"
+\|\rho-F(\phi)\|_{\mathrm{HS}}
+\le\frac B2\operatorname{Var}_{W_t}(u)
+\le\frac B2\phi(a-\phi).
+"
+189,DisplayMath,"
+\Delta\le\frac1{2\mu}\|\rho-F(\phi)\|_{\mathrm{HS}}^2,
+\qquad D_{\mathrm{red}}(\phi)\ge\frac c2\phi^2.
+"
+190,DisplayMath,"
+\boxed{\frac\Delta{D_{\mathrm{red}}}
+\le\frac{B^2}{4\mu c}(a-\phi)^2
+\le\frac{B^2a^2}{4\mu c}.}
+"
+191,InlineMath,\beta_T
+192,InlineMath,g_J
+193,DisplayMath,"
+-0.001\le J(t)\le0,\qquad
+0\le\lambda_{\mathrm{initial}}\le0.001.
+"
+194,DisplayMath,"
+\mu=0.09003057317,\quad
+c=v=0.42440454469,\quad
+B=8/v+1\approx19.84993952.
+"
+195,DisplayMath,"
+\boxed{\Delta(t)\le0.0010951\,D_{\mathrm{red}}(\phi(t))}
+"
+196,InlineMath,\Delta/D_{\mathrm{red}}
+197,InlineMath,\Delta(t)\le\delta_{\mathrm{rel}}D_{\mathrm{red}}(\phi(t))+\varepsilon_{\mathrm{abs}}
+198,InlineMath,M
+199,InlineMath,M
+200,InlineMath,K
+201,InlineMath,M
+202,InlineMath,K=\beta_TH
+203,InlineMath,\sigma=\pi_0
+204,InlineMath,\beta_T>0
+205,InlineMath,g_J\ne0
+206,InlineMath,M
+207,DisplayMath,"
+C_{KM}=\operatorname{Cov}_\sigma(K,M),\quad
+V_M=\operatorname{Var}_\sigma(M)>0,\quad
+r_{KM}^2=\frac{C_{KM}^2}{vV_M}\in[0,1].
+"
+208,InlineMath,C_{KM}
+209,InlineMath,\pi_J
+210,DisplayMath,"
+\boxed{\lim_{J\to0,\,J\ne0}
+\frac{\Delta_{\mathrm{ss}}}{D_{\mathrm{red}}(\phi_{\mathrm{ss}})}
+=\frac{1-r_{KM}^2}{r_{KM}^2}.}
+"
+211,InlineMath,q=\beta_Tg_J
+212,InlineMath,J=0
+213,DisplayMath,"
+\pi_J=\sigma-qJ\sigma[M-\langle M\rangle_\sigma I]+O(J^2),\qquad
+\phi_{\mathrm{ss}}=-\frac{qC_{KM}}{\sqrt v}J+O(J^2).
+"
+214,DisplayMath,"
+D(\pi_J\Vert\sigma)=\frac{q^2}{2}V_MJ^2+O(J^3).
+"
+215,InlineMath,\pi_J=\sigma+JX+O(J^2)
+216,InlineMath,\sum_n X_n^2/\sigma_n
+217,InlineMath,X_n=-q\sigma_n(M_n-\langle M\rangle_\sigma)
+218,InlineMath,D_{\mathrm{red}}'(\phi)=\lambda(\phi)\sqrt v
+219,InlineMath,D_{\mathrm{red}}''(0)=1
+220,DisplayMath,"
+D_{\mathrm{red}}(\phi_{\mathrm{ss}})=\frac{q^2C_{KM}^2}{2v}J^2+O(J^3),\qquad
+\Delta_{\mathrm{ss}}=\frac{q^2}{2}\left(V_M-\frac{C_{KM}^2}{v}\right)J^2+O(J^3).
+"
+221,InlineMath,C_{KM}\ne0
+222,InlineMath,\delta>0
+223,DisplayMath,"
+r_{KM}^2\ge\frac1{1+\delta}.
+"
+224,InlineMath,J
+225,InlineMath,1/1.01\simeq0.990099
+226,InlineMath,0.95
+227,InlineMath,0.99
+228,InlineMath,C_{KM}=0
+229,InlineMath,J^2
+230,InlineMath,V_M=0
+231,InlineMath,"H=K=\operatorname{diag}(0,1,2)"
+232,InlineMath,"M=\operatorname{diag}(0,0.3,-0.2)"
+233,InlineMath,0.0200891
+234,InlineMath,48.77815
+235,InlineMath,\sigma
+236,InlineMath,K
+237,InlineMath,v=\operatorname{Var}_\sigma(K)>0
+238,InlineMath,X_c=X-\operatorname{Tr}(\sigma X)I
+239,DisplayMath,"
+\langle X,Y\rangle_\sigma
+=\operatorname{Cov}_\sigma(X,Y)
+=\frac12\operatorname{Tr}[\sigma(X_cY_c+Y_cX_c)],\qquad
+\operatorname{Var}_\sigma(X)=\operatorname{Tr}(\sigma X_c^2).
+"
+240,InlineMath,\sigma
+241,InlineMath,M
+242,InlineMath,\operatorname{Var}_\sigma(M)>0
+243,DisplayMath,"
+M=aK+M_\perp,\qquad
+a=\frac{\operatorname{Cov}_\sigma(K,M)}{v},\qquad
+\operatorname{Cov}_\sigma(K,M_\perp)=0.
+"
+244,InlineMath,M_\perp
+245,InlineMath,M_c
+246,InlineMath,K_c
+247,InlineMath,W=\operatorname{Var}_\sigma(M_\perp)
+248,DisplayMath,"
+\boxed{r_{KM}^2=\frac{a^2v}{a^2v+W}.}
+"
+249,DisplayMath,"
+\operatorname{Cov}_\sigma(K,M)=av,\qquad
+\operatorname{Var}_\sigma(M)=a^2v+2a\operatorname{Cov}_\sigma(K,M_\perp)+W=a^2v+W.
+"
+250,InlineMath,"r_{KM}^2=\operatorname{Cov}_\sigma(K,M)^2/[v\operatorname{Var}_\sigma(M)]"
+251,InlineMath,a=0
+252,InlineMath,W>0
+253,InlineMath,r_{KM}^2=0
+254,InlineMath,a=0=W
+255,InlineMath,a\ne0
+256,InlineMath,a\ne0
+257,DisplayMath,"
+\eta=\frac{W}{a^2v}\ge0.
+"
+258,DisplayMath,"
+\boxed{r_{KM}^2=\frac1{1+\eta},\qquad
+\frac{1-r_{KM}^2}{r_{KM}^2}=\eta.}
+"
+259,DisplayMath,"
+r_{KM}^2=1-\eta+\frac{\eta^2}{1+\eta}
+=1-\eta+O(\eta^2),\qquad \eta\to0.
+"
+260,InlineMath,\eta^2
+261,InlineMath,\varepsilon^2
+262,InlineMath,r_{KM}^2\ge1/(1+\varepsilon^2)
+263,InlineMath,a\ne0
+264,DisplayMath,"
+\boxed{M=aK+M_\perp,\qquad \operatorname{Cov}_\sigma(K,M_\perp)=0,}
+"
+265,DisplayMath,"
+\boxed{r_{KM}^2=\frac{a^2\operatorname{Var}_\sigma(K)}{a^2\operatorname{Var}_\sigma(K)+\operatorname{Var}_\sigma(M_\perp)},}
+"
+266,DisplayMath,"
+\boxed{\eta=\frac{\operatorname{Var}_\sigma(M_\perp)}{a^2\operatorname{Var}_\sigma(K)},\qquad r_{KM}^2=\frac1{1+\eta}.}
+"
+267,DisplayMath,"
+\boxed{Q_0(M):=\lim_{J\to0,\,J\ne0}\frac{\Delta_{\mathrm{ss}}(J)}{D_{\mathrm{red}}(\phi_{\mathrm{ss}}(J))}
+=\eta=\frac{1-r_{KM}^2}{r_{KM}^2}.}
+"
+268,InlineMath,J
+269,InlineMath,K
+270,InlineMath,W/\operatorname{Var}_\sigma(M)=\eta/(1+\eta)=1-r_{KM}^2
+271,InlineMath,\eta
+272,InlineMath,a\ne0
+273,InlineMath,Q_0(M)=\eta
+274,DisplayMath,"
+\boxed{Q_0(M)\le\bar\eta\quad\Longleftrightarrow\quad
+\eta\le\bar\eta\quad\Longleftrightarrow\quad
+r_{KM}^2\ge\frac1{1+\bar\eta},\qquad \bar\eta\ge0.}
+"
+275,InlineMath,Q_0=(1-r_{KM}^2)/r_{KM}^2
+276,InlineMath,\eta
+277,InlineMath,1/(1+\eta)
+278,InlineMath,\delta>0
+279,InlineMath,Q_0(M)\le\delta
+280,DisplayMath,"
+\boxed{Q_0(M)\le\delta\quad\Longleftrightarrow\quad
+\eta\le\delta\quad\Longleftrightarrow\quad
+r_{KM}^2\ge\frac1{1+\delta}.}
+"
+281,InlineMath,\bar\eta=\delta
+282,InlineMath,\delta=0.01
+283,InlineMath,100/101
+284,InlineMath,0.9900990099\ldots
+285,InlineMath,\delta=0.05
+286,InlineMath,20/21
+287,InlineMath,0.9523809524\ldots
+288,InlineMath,\delta=0.10
+289,InlineMath,10/11
+290,InlineMath,0.9090909091\ldots
+291,InlineMath,\eta<\delta
+292,InlineMath,J_*>0
+293,InlineMath,\Delta_{\mathrm{ss}}/D_{\mathrm{red}}<\delta
+294,InlineMath,0<|J|<J_*
+295,InlineMath,(\delta-\eta)/2
+296,InlineMath,\eta>\delta
+297,InlineMath,\eta=\delta
+298,InlineMath,J_*
+299,InlineMath,\mathcal M_i
+300,InlineMath,M_i
+301,InlineMath,a_i
+302,InlineMath,\eta_i
+303,InlineMath,\eta_i
+304,InlineMath,\epsilon\to0
+305,DisplayMath,"
+\eta_i(\epsilon)\to0
+"
+306,DisplayMath,"
+0<\liminf_{\epsilon\to0}\eta_i(\epsilon)
+\le\limsup_{\epsilon\to0}\eta_i(\epsilon)<\infty.
+"
+307,InlineMath,\eta_i=O(1)
+308,InlineMath,O(1)
+309,InlineMath,\eta_i
+310,InlineMath,M_i
+311,InlineMath,0.99<r_{KM}^2\le1
+312,InlineMath,1/99\simeq0.010101
+313,InlineMath,0.95<r_{KM}^2\le0.99
+314,InlineMath,1/99
+315,InlineMath,1/19\simeq0.052632
+316,InlineMath,0.80<r_{KM}^2\le0.95
+317,InlineMath,1/19
+318,InlineMath,1/4
+319,InlineMath,0.50\le r_{KM}^2\le0.80
+320,InlineMath,1/4
+321,InlineMath,1
+322,InlineMath,0<r_{KM}^2<0.50
+323,InlineMath,1
+324,InlineMath,0.99
+325,InlineMath,M=aI+bH
+326,InlineMath,b\ne0
+327,InlineMath,K=\beta_TH
+328,InlineMath,r_{KM}^2=1
+329,InlineMath,0.95<r_{KM}^2\le1
+330,InlineMath,1/19
+331,InlineMath,0.50<r_{KM}^2\le0.95
+332,InlineMath,1/19
+333,InlineMath,1
+334,InlineMath,0<r_{KM}^2\le0.50
+335,InlineMath,1
+336,InlineMath,1
+337,InlineMath,0.95
+338,InlineMath,0.50
+339,InlineMath,0/0
+340,InlineMath,H_J
+341,InlineMath,H
+342,InlineMath,\pi_J
+343,DisplayMath,"
+T_{\mu\nu}\xrightarrow{\mathcal C}O\xrightarrow{\Pi}M\in\operatorname{Herm}(\mathcal H).
+"
+344,InlineMath,\mathcal C
+345,InlineMath,O\in\mathcal V_{\mathrm{obs}}
+346,InlineMath,\Pi
+347,DisplayMath,"
+\Pi=\mathsf P_{\mathcal V}\circ\mathcal E,\qquad
+\mathcal E:\mathcal V_{\mathrm{obs}}\longrightarrow\operatorname{Herm}(\mathcal H),
+"
+348,InlineMath,\mathcal E
+349,InlineMath,\mathsf P_{\mathcal V}
+350,InlineMath,O
+351,InlineMath,\mathcal E
+352,InlineMath,T_{\mu\nu}
+353,InlineMath,O
+354,DisplayMath,"
+Q_\xi=\int_\Sigma T_{\mu\nu}\xi^\mu\,d\Sigma^\nu.
+"
+355,InlineMath,\xi
+356,DisplayMath,"
+Q_n=\int_V r^nT_{00}\,d^3x.
+"
+357,DisplayMath,"
+\overline T_{\mu\nu}=\frac1{V}\int_V T_{\mu\nu}\,dV.
+"
+358,InlineMath,V
+359,DisplayMath,"
+T_{\mu\nu}=\sum_{i=1}^{N}a_i f^{(i)}_{\mu\nu}+\mathcal R_{N,\mu\nu},\qquad
+O=(a_1,\ldots,a_N).
+"
+360,InlineMath,I
+361,InlineMath,\sigma
+362,InlineMath,K
+363,InlineMath,v=\operatorname{Var}_\sigma(K)>0
+364,InlineMath,M
+365,InlineMath,\operatorname{Var}_\sigma(M)=1
+366,DisplayMath,"
+\operatorname{Cov}_\sigma(K,M)^2\le v\operatorname{Var}_\sigma(M)=v,
+\qquad
+\max_M\operatorname{Cov}_\sigma(K,M)=\sqrt v.
+"
+367,DisplayMath,"
+\boxed{M=cI+\frac{K-\mu_0I}{\sqrt v},\qquad c\in\mathbb R.}
+"
+368,DisplayMath,"
+M=cI\mathbin{\pm}\frac{K-\mu_0I}{\sqrt v}.
+"
+369,InlineMath,M=aI+bK
+370,InlineMath,b\ne0
+371,InlineMath,|b|=1/\sqrt v
+372,InlineMath,K
+373,InlineMath,\sigma
+374,InlineMath,(K-\mu_0I)\sigma^{1/2}
+375,InlineMath,(M-\langle M\rangle_\sigma I)\sigma^{1/2}
+376,InlineMath,M\propto K
+377,InlineMath,(K-\mu_0I)/\sqrt v
+378,DisplayMath,"
+\mathcal B_{\mathrm{trial}}=\{I,K,K^2,\ldots,K^p\}.
+"
+379,InlineMath,"B_1,\ldots,B_r"
+380,DisplayMath,"
+\operatorname{Cov}_\sigma(B_i,B_j)=0\ (i\ne j),\qquad
+\operatorname{Var}_\sigma(B_i)>0.
+"
+381,InlineMath,B_0=I
+382,InlineMath,q
+383,InlineMath,K
+384,InlineMath,K
+385,InlineMath,q-1\le\dim\mathcal H-1
+386,InlineMath,X
+387,DisplayMath,"
+\mathsf P_{\mathcal V}(X)=\sum_{j=1}^{r}
+\frac{\operatorname{Cov}_\sigma(X,B_j)}{\operatorname{Var}_\sigma(B_j)}B_j.
+"
+388,InlineMath,\Pi(O)=\mathsf P_{\mathcal V}(\mathcal E(O))
+389,DisplayMath,"
+M_E=\Pi(O_E),\qquad M_T=\Pi(O_T),\qquad M_S=\Pi(O_S).
+"
+390,InlineMath,X
+391,InlineMath,M=\mathsf P_{\mathcal V}X
+392,InlineMath,K
+393,InlineMath,R=X-M
+394,DisplayMath,"
+\operatorname{Cov}_\sigma(K,X)=\operatorname{Cov}_\sigma(K,M),\qquad
+\operatorname{Var}_\sigma(X)=\operatorname{Var}_\sigma(M)+\operatorname{Var}_\sigma(R).
+"
+395,DisplayMath,"
+r_{KX}^2=r_{KM}^2\frac{\operatorname{Var}_\sigma(M)}{\operatorname{Var}_\sigma(X)}\le r_{KM}^2.
+"
+396,InlineMath,"a=\operatorname{Cov}_\sigma(K,X)/v"
+397,DisplayMath,"
+\eta_{\mathrm{raw}}=\eta_{\mathrm{projected}}+
+\frac{\operatorname{Var}_\sigma(R)}{a^2v}.
+"
+398,InlineMath,K
+399,InlineMath,M
+400,InlineMath,K
+401,InlineMath,K
+402,InlineMath,r^2=1
+403,DisplayMath,"
+f_{\mathrm{ret}}=\frac{\operatorname{Var}_\sigma(PM)}{\operatorname{Var}_\sigma(M)},
+\qquad f_{\mathrm{disc}}=1-f_{\mathrm{ret}},
+"
+404,DisplayMath,"
+K=\beta H_{\mathrm{info}},\qquad\sigma=e^{-K}/Z.
+"
+405,DisplayMath,"
+H_{\mathrm{info}}\approx U_N^\dagger H_{\mathrm{phys}}U_N.
+"
+406,InlineMath,M_A=H_{\mathrm{info}}
+407,InlineMath,K=\beta H_{\mathrm{info}}
+408,InlineMath,\beta
+409,InlineMath,r_{KM_A}^2=1
+410,InlineMath,\psi
+411,InlineMath,\phi
+412,InlineMath,"(-,+,+,+)"
+413,DisplayMath,"
+\mathcal L_m=-\frac12\eta^{\mu\nu}\partial_\mu\psi\partial_\nu\psi-\frac12m^2\psi^2.
+"
+414,DisplayMath,"
+T_{00}=\frac12\dot\psi^2+\frac12|\nabla\psi|^2+\frac12m^2\psi^2,\qquad
+O_E=\int_V w(x)T_{00}(x)\,d^3x.
+"
+415,InlineMath,M_B=\Pi(O_E)
+416,InlineMath,r^2(M_B)
+417,DisplayMath,"
+T=T^\mu{}_{\mu}=\dot\psi^2-|\nabla\psi|^2-2m^2\psi^2,
+\qquad O_T=\int_V w(x)T(x)\,d^3x,\qquad M_C=\Pi(O_T).
+"
+418,InlineMath,H_{\mathrm{info}}
+419,InlineMath,O_S
+420,DisplayMath,"
+O_D=(O_E,O_T,O_S),\qquad
+M_D=c_EM_E+c_TM_T+c_SM_S.
+"
+421,InlineMath,\hbar
+422,InlineMath,"H=\operatorname{diag}(1/2,3/2,5/2)"
+423,InlineMath,K=H
+424,InlineMath,\sigma=e^{-H}/Z
+425,InlineMath,A
+426,InlineMath,A_{02}=A_{20}=\sqrt2
+427,DisplayMath,"
+P=-\frac12A,\qquad T=-H+3P.
+"
+428,InlineMath,P
+429,InlineMath,K
+430,InlineMath,"(c_E,c_T,c_S)=(1,1/4,1/2)"
+431,InlineMath,c_E=c_T
+432,InlineMath,r^2(\sigma)
+433,InlineMath,K
+434,InlineMath,M
+435,InlineMath,K
+436,InlineMath,\sigma
+437,InlineMath,"\sigma=\Sigma(T_{\mu\nu},\rho,\ldots)"
+438,InlineMath,\mathfrak R
+439,DisplayMath,"
+R_\sigma=\sup_{\mathfrak R}\left|r^2(\sigma_1)-r^2(\sigma_2)\right|<\epsilon_\sigma.
+"
+440,InlineMath,r_i^2=c_i^2/(v_iw_i)
+441,InlineMath,|c_i|\le C_*
+442,InlineMath,v_i\ge v_*>0
+443,InlineMath,w_i\ge w_*>0
+444,DisplayMath,"
+|r_1^2-r_2^2|\le
+\frac{2C_*}{v_*w_*}|c_1-c_2|
++\frac{C_*^2}{v_*^2w_*}|v_1-v_2|
++\frac{C_*^2}{v_*w_*^2}|w_1-w_2|.
+"
+445,InlineMath,c^2/(vw)
+446,InlineMath,\mathfrak W
+447,DisplayMath,"
+r^2[w],\qquad
+R_w=\sup_{w_1,w_2\in\mathfrak W}|r^2[w_1]-r^2[w_2]|.
+"
+448,InlineMath,R_w<\epsilon_w
+449,InlineMath,w_2=\lambda w_1
+450,InlineMath,"K,M,\sigma"
+451,InlineMath,r^2(\mathcal L)
+452,InlineMath,R_{\mathcal L}
+453,InlineMath,"(K_{\mathcal L},M_{\mathcal L},\sigma_{\mathcal L})"
+454,DisplayMath,"
+R_{\mathcal L}=\sup_{\mathcal L_1,\mathcal L_2\in\mathfrak G}
+|r^2(K_{\mathcal L_1},M_{\mathcal L_1};\sigma_{\mathcal L_1})-
+r^2(K_{\mathcal L_2},M_{\mathcal L_2};\sigma_{\mathcal L_2})|.
+"
+455,InlineMath,B_{\mathcal L}=\mathcal L^\dagger(K)
+456,InlineMath,\mathfrak G
+457,InlineMath,\lambda\ne0
+458,DisplayMath,"
+r_{K,\lambda M}^2=r_{KM}^2.
+"
+459,InlineMath,K
+460,InlineMath,\lambda
+461,InlineMath,\lambda^2
+462,InlineMath,\lambda^2
+463,InlineMath,\lambda=0
+464,InlineMath,0/0
+465,InlineMath,M
+466,InlineMath,\phi
+467,InlineMath,\mathcal S
+468,InlineMath,\to
+469,InlineMath,\to
+470,InlineMath,\to
+471,InlineMath,\phi(t)
+472,InlineMath,0.018581808
+473,InlineMath,0.178289430
+474,InlineMath,0.742284800
+475,InlineMath,0.284102642
+476,InlineMath,"[H,K_{\mathrm{ref}}]=0"
+477,InlineMath,\lambda_m=\lambda_p
+478,InlineMath,\gamma_m=\gamma_p
+479,InlineMath,C^1
+480,InlineMath,\operatorname{Tr}K=0
+481,InlineMath,\sigma(K)=e^{-K}/\operatorname{Tr}(e^{-K})
+482,InlineMath,C^1
+483,InlineMath,v(K)=\operatorname{Var}_\sigma(K)>0
+484,InlineMath,w(K)=\operatorname{Var}_\sigma(M)>0
+485,InlineMath,"c(K)=\operatorname{Cov}_\sigma(K,M)"
+486,DisplayMath,"
+r^2(K)=\frac{c(K)^2}{v(K)w(K)},\qquad
+R_K=\sup_{K_1,K_2\in\mathcal K_{\mathrm{adm}}}
+|r^2(K_2)-r^2(K_1)|,\qquad
+L_K=\sup_{K\in C}\|Dr^2(K)\|.
+"
+487,InlineMath,L_K
+488,InlineMath,K_1+s(K_2-K_1)
+489,DisplayMath,"
+r^2(K_2)-r^2(K_1)=
+\int_0^1Dr^2(K_1+s(K_2-K_1))[K_2-K_1]ds.
+"
+490,DisplayMath,"
+R_K\le L_K\operatorname{diam}(\mathcal K_{\mathrm{adm}})
+\le L_K\delta_K
+\quad\text{if}\quad
+\operatorname{diam}(\mathcal K_{\mathrm{adm}})\le\delta_K.
+"
+491,InlineMath,C^1
+492,InlineMath,C^1
+493,InlineMath,v\ge v_0>0
+494,InlineMath,w\ge w_0>0
+495,InlineMath,"c_1,v_1,w_1"
+496,InlineMath,c^2\le vw
+497,DisplayMath,"
+L_K\le\frac{2c_1}{\sqrt{v_0w_0}}+
+\frac{v_1}{v_0}+\frac{w_1}{w_0}.
+"
+498,InlineMath,R_K<\epsilon
+499,InlineMath,R_K
+500,InlineMath,"\dot\phi=f(\phi,J)"
+501,InlineMath,S_{\mathrm{red}}[\phi;J]
+502,InlineMath,"L=A(\phi,t)\dot\phi-V(\phi,t)"
+503,InlineMath,\partial_t A+\partial_\phi V=0
+504,InlineMath,\dot\phi-f=0
+505,InlineMath,\hbar
+506,InlineMath,m\omega_0^2>\sum_k c_k^2/(m_k\omega_k^2)
+507,DisplayMath,"
+S_0[\phi]=\int_0^T\left[\frac m2\dot\phi^2-
+\frac k2\phi^2+J(t)\phi\right]dt
+"
+508,DisplayMath,"
+\int_{t_0}^t\mathcal K_\epsilon(t,s)\phi(s)\,ds.
+"
+509,DisplayMath,"
+\mathcal K_\epsilon(t,s)\rightharpoonup\Gamma(t)\delta(t-s),
+"
+510,InlineMath,\mathcal K
+511,InlineMath,K
+512,DisplayMath,"
+\left|\int_{t_0}^t\mathcal K_\epsilon(t,s)\phi(s)\,ds-\Gamma(t)\phi(t)\right|
+"
+513,InlineMath,K_D(u)=2\gamma\omega_ce^{-\omega_cu}
+514,InlineMath,u\ge0
+515,DisplayMath,"
+\left|\int_0^tK_D(u)f(t-u)\,du-2\gamma f(t)\right|
+\le\frac{2\gamma}{\omega_c}\|f'\|_{\infty,[0,t]}+2\gamma e^{-\omega_ct}|f(t)|.
+"
+516,InlineMath,\dot e+\alpha e=r
+517,InlineMath,\alpha>0
+518,DisplayMath,"
+|e(t)|\le\frac{1-e^{-\alpha t}}{\alpha}\|r\|_{\infty,[0,t]}.
+"
+519,InlineMath,C(u)=g^2e^{-\gamma_B u}
+520,InlineMath,\gamma_B>0
+521,InlineMath,|\dot x|\le L_x
+522,DisplayMath,"
+R(t)=\int_0^t C(u)[x(t-u)-x(t)]du,
+"
+523,DisplayMath,"
+|R(t)|\le g^2L_x\int_0^t ue^{-\gamma_Bu}du
+=\frac{g^2L_x}{\gamma_B^2}[1-(1+\gamma_Bt)e^{-\gamma_Bt}]
+\le\frac{g^2L_x}{\gamma_B^2}.
+"
+524,InlineMath,g=0.25
+525,InlineMath,\gamma_B=5
+526,InlineMath,x(t)=\sin(0.5t)
+527,InlineMath,L_x=0.5
+528,InlineMath,\epsilon_{\mathrm{mem}}=0.1
+529,InlineMath,|R(10)|=2.3238831435\times10^{-4}
+530,InlineMath,1.25\times10^{-3}
+531,InlineMath,"\int_0^t C(u)\,du"
+532,InlineMath,(g^2/\gamma_B)e^{-\gamma_B t}|x(t)|
+533,InlineMath,"m,\gamma,k>0"
+534,InlineMath,"J\in C^1([0,T])"
+535,InlineMath,\tau=m/\gamma
+536,InlineMath,a=k/\gamma
+537,InlineMath,b=J/\gamma
+538,DisplayMath,"
+\tau\ddot\phi+\dot\phi+a\phi=b(t),\qquad
+\dot\psi+a\psi=b(t),\qquad
+\phi(0)=\psi(0),\quad\dot\phi(0)=v_{\mathrm{in}}.
+"
+539,InlineMath,0<4a\tau<1
+540,InlineMath,d=\sqrt{1-4a\tau}
+541,InlineMath,w=v_{\mathrm{in}}-\dot\psi(0)
+542,InlineMath,"M_T=\sup_{[0,T]}|\ddot\psi|"
+543,InlineMath,d\ge d_0>0
+544,InlineMath,\tau/\tau_{\mathrm{obs}}
+545,DisplayMath,"
+\|\phi-\psi\|_{\infty,[0,T]}
+\le\tau\left(\frac{|w|}{d}+\frac{M_T}{a}\right),
+"
+546,DisplayMath,"
+|\dot\phi(t)-\dot\psi(t)|
+\le\frac{|w|}{d}e^{-t/(2\tau)}
++\frac{2\tau}{d}(a|w|+M_T).
+"
+547,InlineMath,e=\phi-\psi
+548,InlineMath,\tau\ddot e+\dot e+ae=-\tau\ddot\psi
+549,InlineMath,e(0)=0
+550,InlineMath,\dot e(0)=w
+551,DisplayMath,"
+\begin{aligned}
+g(t)&=\frac{e^{\lambda_st}-e^{\lambda_ft}}{d},\\
+\lambda_s&=-\frac{2a}{1+d},\qquad
+\lambda_f=-\frac{1+d}{2\tau},\\
+e(t)&=\tau w g(t)-\tau\int_0^tg(t-s)\ddot\psi(s)\,ds.
+\end{aligned}
+"
+552,InlineMath,g\ge0
+553,InlineMath,\sup g\le1/d
+554,InlineMath,\int_0^\infty g=1/a
+555,InlineMath,\int_0^\infty|g^\prime|=2\sup g\le2/d
+556,InlineMath,\tau|\lambda_s|\le2a\tau
+557,InlineMath,\tau|\lambda_f|\le1
+558,InlineMath,\exp(\lambda_ft)\le\exp(-t/(2\tau))
+559,InlineMath,g(0)=0
+560,InlineMath,\tau_{\mathrm{obs}}
+561,InlineMath,a\tau_{\mathrm{obs}}
+562,InlineMath,|w|\tau_{\mathrm{obs}}/\mathrm{amplitude}
+563,InlineMath,M_T\tau_{\mathrm{obs}}^2/\mathrm{amplitude}
+564,InlineMath,d\ge d_0>0
+565,InlineMath,\epsilon=\tau/\tau_{\mathrm{obs}}
+566,InlineMath,t\ge2\tau\log(1/\epsilon)
+567,InlineMath,w=O(\epsilon)
+568,DisplayMath,"
+\dot\phi=-\Gamma\phi+\frac{J}{\gamma}+O(\epsilon),
+\qquad \Gamma=\frac{k}{\gamma}.
+"
+569,InlineMath,a=1
+570,InlineMath,b=0
+571,InlineMath,\phi(0)=0
+572,InlineMath,v_{\mathrm{in}}=1/\tau
+573,InlineMath,e^{-t}
+574,InlineMath,\psi\equiv0
+575,InlineMath,w\ne0
+576,InlineMath,\rho
+577,InlineMath,\sigma
+578,InlineMath,K
+579,InlineMath,g_{\mu\nu}
+580,InlineMath,g_{\mu\nu}
+581,DisplayMath,"
+(\delta\rho,\ \delta\sigma,\ \delta K,\ \delta g_{\mu\nu}).
+"
+582,DisplayMath,"
+\sigma=\frac{e^{-K}}{\operatorname{Tr}(e^{-K})}.
+"
+583,DisplayMath,"
+\delta\sigma=-\Omega_\sigma\left(\delta K-\operatorname{Tr}(\sigma\delta K)I\right),\qquad
+\Omega_\sigma(B)=\int_0^1\sigma^sB\sigma^{1-s}\,ds.
+"
+584,InlineMath,K
+585,InlineMath,\sigma
+586,InlineMath,K
+587,InlineMath,"\langle\delta\lambda,\mathcal C\rangle"
+588,InlineMath,"\langle\lambda,\delta\mathcal C\rangle"
+589,InlineMath,K=-\ln\sigma
+590,InlineMath,-\sigma^{-1}\delta\sigma
+591,InlineMath,\sigma
+592,InlineMath,T_{\mu\nu}=-2(\sqrt{-g})^{-1}\delta S_{\mathrm{nongrav}}/\delta g^{\mu\nu}
+593,InlineMath,R/(2\kappa)
+594,InlineMath,G_{\mu\nu}=\kappa T_{\mu\nu}
+595,InlineMath,-\alpha D(\rho\Vert\sigma)
+596,InlineMath,T_{\mu\nu}^{\mathrm{info}}=-\alpha Dg_{\mu\nu}
+597,DisplayMath,"
+\mathcal E_{\mu\nu}=G_{\mu\nu}-8\pi G
+\bigl(T_{\mu\nu}+I_{\mu\nu}\bigr)=0,
+\qquad
+I_{\mu\nu}=A\left(\nabla_\mu F\nabla_\nu F-
+\frac12g_{\mu\nu}(\nabla F)^2\right)-g_{\mu\nu}V(F).
+"
+598,DisplayMath,"
+\nabla^\mu I_{\mu\nu}
+=\bigl(A\Box F-V'(F)\bigr)\nabla_\nu F.
+"
+599,DisplayMath,"
+\nabla^\mu T_{\mu\nu}=Q_\nu,\qquad
+\nabla^\mu I_{\mu\nu}=-Q_\nu,\qquad
+\nabla^\mu(T_{\mu\nu}+I_{\mu\nu})=0.
+"
+600,InlineMath,K=-\ln\sigma
+601,InlineMath,\rho
+602,InlineMath,\nabla^\mu T_{\mu\nu}=Q_\nu
+603,InlineMath,\dot\rho+3H(\rho+p)=-Q_0
+604,InlineMath,\sigma
+605,InlineMath,K
+606,InlineMath,\phi
+607,DisplayMath,"
+\dot\sigma=\mathcal F[\rho,g,T_{\mu\nu};\mathcal B,\mathcal R_{\mathrm{ref}}].
+"
+608,InlineMath,\sigma=e^{-K}/Z
+609,InlineMath,\dot K
+610,InlineMath,v>0
+611,InlineMath,A=K-\operatorname{Tr}(\sigma K)I
+612,InlineMath,v=\operatorname{Tr}(\sigma A^2)
+613,DisplayMath,"
+\dot\phi=
+\frac{\operatorname{Tr}[(\dot\rho-\dot\sigma)A]+
+\operatorname{Tr}[(\rho-\sigma)\dot K]}{\sqrt v}
+-\frac{\phi}{2v}\dot v.
+"
+614,InlineMath,\mathcal F
+615,InlineMath,"\int\sqrt{-g}\,\operatorname{Tr}(\Lambda_{\mathrm{ref}}\partial_t\sigma)"
+616,InlineMath,-(\sqrt{-g})^{-1}\partial_t(\sqrt{-g}\Lambda_{\mathrm{ref}})
+617,InlineMath,\alpha
+618,InlineMath,\alpha\ne0
+619,DisplayMath,"
+\int d^4x\sqrt{-g}\,F(\phi)\mathcal R,
+"
+620,InlineMath,F
+621,InlineMath,F
+622,InlineMath,F(\phi)\mathcal R
+623,InlineMath,R/(2\kappa)
+624,InlineMath,D(\rho\Vert\sigma)=0
+625,InlineMath,i
+626,DisplayMath,"
+M_i,\qquad r_i^2,\qquad
+\eta_i=\frac{1-r_i^2}{r_i^2}\quad(r_i^2>0).
+"
+627,InlineMath,r_i^2=0
+628,InlineMath,\eta_i
+629,DisplayMath,"
+Q_i^{\mathrm{pred}}=\mathcal G_{\theta,\mathrm{proxy}}
+(M_i,r_i^2,\eta_i;\text{pre-origin inputs}).
+"
+630,InlineMath,\mathcal G
+631,InlineMath,r_{ik}
+632,InlineMath,n_i\ge2
+633,DisplayMath,"
+\overline r_i=\frac1{n_i}\sum_{k=1}^{n_i}r_{ik},\qquad
+Q_i^{\mathrm{obs}}=\frac1{n_i}\sum_{k=1}^{n_i}(r_{ik}-\overline r_i)^2.
+"
+634,InlineMath,n_i
+635,InlineMath,\Delta/D_{\mathrm{red}}
+636,DisplayMath,"
+e_i=Q_i^{\mathrm{obs}}-Q_i^{\mathrm{pred}}.
+"
+637,DisplayMath,"
+\chi^2=e^\top V^{-1}e.
+"
+638,InlineMath,V=\operatorname{diag}(s_i^2)
+639,DisplayMath,"
+\chi^2=\sum_i e_i^2/s_i^2.
+"
+640,InlineMath,s_i
+641,InlineMath,\sigma
+642,InlineMath,\chi^2
+643,InlineMath,Q^{\mathrm{pred}}
+644,InlineMath,Q^{\mathrm{obs}}
+645,DisplayMath,"
+\chi^2\le c_\chi,\qquad
+\rho_S\ge c_\rho,\qquad
+\text{independent preregistered replication passes}.
+"
+646,InlineMath,\mathcal S
+647,InlineMath,\mathcal S
+648,DisplayMath,"
+H_0:\theta=\frac{\sigma_{\mathrm{held}}^2}{\sigma_{\mathrm{train}}^2}=1,
+\qquad Q_V=\frac{V_{\mathrm{held}}}{V_{\mathrm{train}}}.
+"
+649,DisplayMath,"
+\frac{s_{\mathrm{held}}^2}{s_{\mathrm{train}}^2}
+\sim F_{m-1,n-1},\qquad
+\mathbb E\left[\frac{s_{\mathrm{held}}^2}{s_{\mathrm{train}}^2}\right]
+=\frac{n-1}{n-3}\quad(n>3).
+"
+650,DisplayMath,"
+Q_V\sim\frac{n(m-1)}{m(n-1)}F_{m-1,n-1},\qquad
+\mathbb E[Q_V]=\frac{n(m-1)}{m(n-3)}\quad(n>3).
+"
+651,DisplayMath,"
+\boxed{T_{\mu\nu}\longrightarrow M\longrightarrow\phi.}
+"
+652,InlineMath,\sigma=e^{-K}/Z
+653,DisplayMath,"
+K=\beta H_{\mathrm{info}},\qquad
+H_{\mathrm{info}}\approx H_{\mathrm{phys}}.
+"
+654,InlineMath,"K=F(T_{\mu\nu},\rho)"
+655,DisplayMath,"
+T_{\mu\nu}\xrightarrow{\mathcal C}O
+\xrightarrow{\mathcal R}\widehat O
+\xrightarrow{\Pi}M.
+"
+656,DisplayMath,"
+f_{\mathrm{retained}}=
+\frac{\operatorname{Var}_\sigma(M_{\mathrm{proj}})}
+{\operatorname{Var}_\sigma(M_{\mathrm{full}})}.
+"
+657,DisplayMath,"
+R_\Pi(\Pi_1,\Pi_2)=|r^2(\Pi_1)-r^2(\Pi_2)|,
+\qquad
+R_{\mathfrak P}=\sup_{\Pi_1,\Pi_2\in\mathfrak P}R_\Pi(\Pi_1,\Pi_2).
+"
+658,InlineMath,\epsilon_\Pi
+659,InlineMath,R_P
+660,InlineMath,N_{\min}
+661,DisplayMath,"
+r_{KM}^2(N),\qquad \Delta(N),\qquad D_{\mathrm{red}}(N),
+\qquad N\ge N_{\min}.
+"
+662,InlineMath,\Delta/D_{\mathrm{red}}
+663,InlineMath,"\int w(x)\,d^3x=1"
+664,DisplayMath,"
+r_{KM}^2[w],\qquad
+R_w=\sup_{w_1,w_2\in\mathfrak W}|r^2[w_1]-r^2[w_2]|.
+"
+665,InlineMath,R_w<\epsilon_w
+666,DisplayMath,"
+\mathcal L(\rho)=-i[H,\rho]
++\gamma(\pi\operatorname{Tr}\rho-\rho),\qquad
+\gamma\ge0,\quad\pi\ge0,\quad\operatorname{Tr}\pi=1,
+"
+667,DisplayMath,"
+R_{\mathcal L}=\sup_{\mathcal L_1,\mathcal L_2\in\mathfrak G}
+|r^2(\mathcal L_1)-r^2(\mathcal L_2)|.
+"
+668,InlineMath,C(\tau)=g^2e^{-\gamma_B\tau}
+669,InlineMath,\gamma_B>0
+670,DisplayMath,"
+R(t)=\int_0^t C(\tau)[x(t-\tau)-x(t)]d\tau.
+"
+671,InlineMath,|\dot x|\le L_x
+672,DisplayMath,"
+\sup_{0\le t\le T}|R(t)|\le\frac{g^2L_x}{\gamma_B^2}.
+"
+673,InlineMath,\epsilon_R
+674,InlineMath,\epsilon_R
+675,InlineMath,\epsilon_\Pi
+676,InlineMath,"(\rho,\sigma,K,g_{\mu\nu})"
+677,DisplayMath,"
+\mathcal S\longrightarrow Q_{\mathrm{pred}}.
+"
+678,DisplayMath,"
+T_{\mu\nu}\longrightarrow K\longrightarrow M
+\longrightarrow r_{KM}^2\longrightarrow\frac{\Delta}{D_{\mathrm{red}}}
+\longrightarrow\phi.
+"
+679,InlineMath,\Delta/D_{\mathrm{red}}
+680,InlineMath,D_{\mathrm{red}}=0
+681,DisplayMath,"
+(T_{\mu\nu},\rho,\text{probe/bath},\text{boundary and reference protocol})
+\longrightarrow (K,\sigma,M,\mathcal L_J),
+"
+682,DisplayMath,"
+(K,\sigma,M)\longrightarrow r_{KM}^2,
+\qquad
+(\rho_0,J,\mathcal L_J,K,\text{reference evolution})\longrightarrow\phi(t).
+"
+683,InlineMath,\hbar=k_B=c=1
+684,InlineMath,\beta_T
+685,DisplayMath,"
+H_0=E_0P_1,\qquad P_1=|1\rangle\langle1|,\qquad
+K_0=\theta_0P_1,\qquad \theta_0=\beta_TE_0>0,
+"
+686,DisplayMath,"
+\sigma_0=\operatorname{diag}(p_0,q_0),\qquad
+q_0=\frac1{1+e^{\theta_0}},\quad p_0=1-q_0,\quad s_0=\sqrt{p_0q_0}.
+"
+687,InlineMath,\beta_T
+688,DisplayMath,"
+\rho_{00}=1-q,\quad\rho_{11}=q,\quad\rho_{01}=\overline{\rho_{10}}=c,\qquad
+0<q<1,\quad |c|^2<q(1-q).
+"
+689,DisplayMath,"
+A_0=\theta_0\operatorname{diag}(-q_0,p_0),\qquad
+v_0=\operatorname{Tr}(\sigma_0 A_0^2)=\theta_0^2p_0q_0.
+"
+690,DisplayMath,"
+\boxed{\phi=\frac{\operatorname{Tr}[(\rho-\sigma_0)A_0]}{\sqrt{v_0}}
+=\frac{q-q_0}{s_0}.}
+"
+691,DisplayMath,"
+-\sqrt{q_0/p_0}<\phi<\sqrt{p_0/q_0},\qquad q=q_0+s_0\phi.
+"
+692,DisplayMath,"
+\ell_0=\frac{\log p_0-\log q_0}{p_0-q_0}
+=\frac{\theta_0}{\tanh(\theta_0/2)}>0.
+"
+693,DisplayMath,"
+g_{\sigma_0}(X,X)=\frac{(\delta q)^2}{p_0q_0}+2\ell_0|\delta c|^2.
+"
+694,DisplayMath,"
+D(\rho\Vert\sigma_0)=\frac12(\phi^2+\xi_1^2+\xi_2^2)+O(\|\rho-\sigma_0\|^3).
+"
+695,DisplayMath,"
+D(\rho\Vert\sigma_0)=r_+\log r_++r_-\log r_-
+-(1-q)\log p_0-q\log q_0.
+"
+696,DisplayMath,"
+D_{\mathrm{diag}}(\phi)
+=(p_0-s_0\phi)\log\left(1-\frac{s_0\phi}{p_0}\right)
++(q_0+s_0\phi)\log\left(1+\frac{s_0\phi}{q_0}\right),
+"
+697,DisplayMath,"
+D_{\mathrm{diag}}=\frac12\phi^2
++\frac{q_0-p_0}{6s_0}\phi^3
++\frac{p_0^3+q_0^3}{12p_0q_0}\phi^4+O(\phi^5).
+"
+698,DisplayMath,"
+L_{ii}=1/r_i,\qquad L_{ij}=\frac{\log r_i-\log r_j}{r_i-r_j}\quad(r_i\ne r_j)
+"
+699,DisplayMath,"
+g_{\phi\phi}(\phi)=\frac{p_0q_0}{(q_0+s_0\phi)(p_0-s_0\phi)}.
+"
+700,InlineMath,\beta_T
+701,DisplayMath,"
+D(\rho\Vert\sigma_0)=\beta_T[\mathcal F_0(\rho)-\mathcal F_0(\sigma_0)].
+"
+702,InlineMath,\beta_T
+703,DisplayMath,"
+\delta\sigma=-\Omega_\sigma\left(\delta K-\operatorname{Tr}(\sigma\delta K)I\right),\qquad
+\Omega_\sigma(B)=\int_0^1\sigma^sB\sigma^{1-s}ds.
+"
+704,DisplayMath,"
+\boxed{\delta\phi=\frac{\delta q}{s_0}
++\left[s_0+\frac12(p_0-q_0)\phi\right]\delta\theta_0.}
+"
+705,DisplayMath,"
+\delta D=\operatorname{Tr}[\delta\rho(\log\rho-\log\sigma_0)]
++(q-q_0)\delta\theta_0.
+"
+706,DisplayMath,"
+\delta\phi=\frac{\operatorname{Tr}[(\delta\rho-\delta\sigma)A]
++\operatorname{Tr}[(\rho-\sigma)\delta K]}{\sqrt v}
+-\frac{\phi}{2v}\delta v,
+"
+707,DisplayMath,"
+\delta v=\operatorname{Tr}(\delta\sigma A^2)
++\operatorname{Tr}[\sigma(A\delta K+\delta K A)].
+"
+708,DisplayMath,"
+\frac{\delta\phi(x)}{\delta g^{ab}(y)}
+=\frac1{s_0}\frac{\delta q(x)}{\delta g^{ab}(y)}
++\left[s_0+\frac12(p_0-q_0)\phi\right]
+\frac{\delta\theta_0(x)}{\delta g^{ab}(y)}
+"
+709,InlineMath,T_{ab}
+710,InlineMath,U^a
+711,DisplayMath,"
+J(s)=\frac{\Delta T_{ab}(s)U^aU^b}{\Lambda^4},\qquad
+\theta_J(s)=\theta_0+g_JJ(s),\qquad E_J=\theta_J/\beta_T.
+"
+712,InlineMath,g_J
+713,InlineMath,\theta_J
+714,InlineMath,H_J
+715,DisplayMath,"
+q_J=\frac1{1+e^{\theta_J}},\quad
+\Gamma_\uparrow=\Gamma q_J,\quad
+\Gamma_\downarrow=\Gamma(1-q_J),\quad
+\Gamma>0,\quad\gamma_d\ge0.
+"
+716,DisplayMath,"
+\frac{d\rho}{ds}=-i[H_J,\rho]
++\Gamma_\downarrow\mathcal D[|0\rangle\langle1|]\rho
++\Gamma_\uparrow\mathcal D[|1\rangle\langle0|]\rho
++\frac{\gamma_d}{2}(\sigma_z\rho\sigma_z-\rho),
+"
+717,DisplayMath,"
+\frac{dq}{ds}=-\Gamma(q-q_J),\qquad
+\frac{dc}{ds}=\left(iE_J-\frac\Gamma2-\gamma_d\right)c.
+"
+718,DisplayMath,"
+q(s)=e^{-\Gamma(s-s_i)}q(s_i)
++\Gamma\int_{s_i}^s e^{-\Gamma(s-v)}q_J(v)\,dv,
+"
+719,DisplayMath,"
+c(s)=c(s_i)\exp\left[i\int_{s_i}^s E_J(v)dv
+-\left(\frac\Gamma2+\gamma_d\right)(s-s_i)\right].
+"
+720,DisplayMath,"
+\xi_1^2(s)+\xi_2^2(s)
+=e^{-(\Gamma+2\gamma_d)(s-s_i)}
+[\xi_1^2(s_i)+\xi_2^2(s_i)].
+"
+721,DisplayMath,"
+\lambda(1-d^2)+q_J(1-q_J)(1-\lambda)^2\ge0.
+"
+722,DisplayMath,"
+q_J=q_0-s_0^2g_JJ+O(J^2),
+"
+723,DisplayMath,"
+\boxed{\frac{d\phi}{ds}+\Gamma\phi
+=-\Gamma s_0g_JJ+O(J^2).}
+"
+724,InlineMath,g_J
+725,InlineMath,T_{ab}
+726,InlineMath,U^a
+727,DisplayMath,"
+\chi_{\phi J}(\omega)=-\frac{\Gamma s_0g_J}{\Gamma-i\omega}.
+"
+728,InlineMath,g_J
+729,InlineMath,U^a
+730,DisplayMath,"
+\phi_{\mathrm{ss}}=\frac{q_J-q_0}{s_0}
+=-s_0g_JJ+O(J^2).
+"
+731,InlineMath,\theta_J
+732,DisplayMath,"
+\phi_{\mathrm{inst}}=\frac{q-q_J}{\sqrt{q_J(1-q_J)}}.
+"
+733,InlineMath,\phi_{\mathrm{inst}}
+734,DisplayMath,"
+\phi_{\mathrm{inst}}=\phi_{\mathrm{fixed}}+s_0g_JJ,
+\qquad
+\frac{d\phi_{\mathrm{inst}}}{ds}+\Gamma\phi_{\mathrm{inst}}
+=s_0g_J\frac{dJ}{ds}.
+"
+735,DisplayMath,"
+\delta J=\Lambda^{-4}\left[U^aU^b\delta\Delta T_{ab}
++2\Delta T_{ab}U^a\delta U^b\right]
+"
+736,InlineMath,T_{ab}
+737,DisplayMath,"
+\frac{d}{ds}\langle H_J\rangle
+=E_J\frac{dq}{ds}+q\frac{dE_J}{ds}.
+"
+738,InlineMath,T_{ab}
+739,DisplayMath,"
+D_{\mathrm{diag}}=\frac12\phi^2-\frac{\sqrt3}{9}\phi^3
++\frac7{36}\phi^4+O(\phi^5).
+"
+740,InlineMath,D_{\mathrm{diag}}(\phi)
+741,DisplayMath,"
+\dot\xi=A(s)\xi+R(\phi,\xi,J,s),
+"
+742,DisplayMath,"
+\frac12[HA(s)+A(s)^TH]\preceq-\gamma H,
+\qquad \gamma>0,
+"
+743,DisplayMath,"
+\|R\|_H\le\varepsilon(|\phi|+r),\qquad 0\le\varepsilon<\gamma.
+"
+744,DisplayMath,"
+\boxed{
+ r(s)\le e^{-\alpha(s-s_i)}r(s_i)
+ +\varepsilon\int_{s_i}^s e^{-\alpha(s-v)}|\phi(v)|\,dv.
+}
+"
+745,DisplayMath,"
+r(s)\le e^{-\alpha(s-s_i)}r(s_i)
++\frac{\varepsilon M}{\alpha}[1-e^{-\alpha(s-s_i)}],
+\qquad
+\limsup r\le\frac{\varepsilon M}{\gamma-\varepsilon}.
+"
+746,DisplayMath,"
+\frac12\frac{d}{ds}r^2
+\le-\gamma r^2+r\|R\|_H
+\le-(\gamma-\varepsilon)r^2+\varepsilon|\phi|r.
+"
+747,DisplayMath,"
+R(\phi,0,J,s)=0
+"
+748,DisplayMath,"
+\dot\xi=-\gamma\xi+\varepsilon a\sin s.
+"
+749,DisplayMath,"
+\xi_{\mathrm{per}}(s)=\frac{\varepsilon a}{\gamma^2+1}
+(\gamma\sin s-\cos s).
+"
+750,DisplayMath,"
+|\phi(s)-\phi_{\mathrm{red}}(s)|
+\le L_\xi\int_{s_i}^s e^{L_\phi(s-v)}r(v)\,dv
+"
+751,DisplayMath,"
+D(\phi,\xi)=\frac12\phi^2+\frac12r^2+\mathcal R_3,
+\qquad |\mathcal R_3|\le C(|\phi|+r)^3.
+"
+752,DisplayMath,"
+\boxed{\left|D-\frac12\phi^2\right|
+\le\frac12\delta^2+C(|\phi|+\delta)^3.}
+"
+753,InlineMath,D_{\mathrm{red}}(\phi)
+754,DisplayMath,"
+\dot\phi=-\Gamma\phi+\frac{\Gamma}{s_0}(q_J-q_0),
+"
+755,DisplayMath,"
+\kappa_\perp=\Gamma/2+\gamma_d.
+"
+756,DisplayMath,"
+r^2(s)=e^{-(\Gamma+2\gamma_d)(s-s_i)}r^2(s_i).
+"
+757,InlineMath,D_{\mathrm{diag}}(\phi)
+758,DisplayMath,"
+0\le D(q,c)-D(q,0)
+\le L_*|c|^2=\frac{L_*}{2\ell_0}r^2,
+\qquad L_*=\frac{2\operatorname{artanh}R_*}{R_*}.
+"
+759,DisplayMath,"
+\phi(s)=\phi_i e^{-\Gamma(s-s_i)},\qquad
+\frac{r^2(s)}{\phi^2(s)}
+=\frac{r_i^2}{\phi_i^2}e^{(\Gamma-2\gamma_d)(s-s_i)}.
+"
+760,InlineMath,c_i
+761,DisplayMath,"
+\dot\phi=-a\phi+b\xi+J(s),\qquad
+\dot\xi=-\gamma\xi+c\phi.
+"
+762,DisplayMath,"
+\dot\phi=-a\phi+bc\int_{s_i}^s e^{-\gamma(s-v)}\phi(v)dv
++J(s)+b e^{-\gamma(s-s_i)}\xi_i.
+"
+763,DisplayMath,"
+\int_0^\infty e^{-\gamma u}\phi(s-u)du
+=\frac\phi\gamma-\frac{\dot\phi}{\gamma^2}
++\frac{\ddot\phi}{\gamma^3}-\cdots.
+"
+764,DisplayMath,"
+\langle\zeta(s)\zeta(s')\rangle
+=\frac{b^2D_b}{\gamma}e^{-\gamma|s-s'|}.
+"
+765,DisplayMath,"
+-\frac12Z_{\mathrm{eff}}(\phi)g^{ab}\partial_a\phi\partial_b\phi,
+"
+766,DisplayMath,"
+R_{ab}=\partial_c\Gamma^c_{ab}-\partial_b\Gamma^c_{ac}
++\Gamma^c_{cd}\Gamma^d_{ab}-\Gamma^c_{bd}\Gamma^d_{ac}.
+"
+767,DisplayMath,"
+\mathcal L_0=\frac{R}{16\pi G_b}
++\alpha X-V(\phi)+\beta\phi R
++\gamma R^{ab}\nabla_a\phi\nabla_b\phi
++\lambda_1g^{ab}\mathcal F^{\mathrm{cl}}_{ab}
++\lambda_2g^{ab}\mathcal F^{\mathrm{q}}_{ab},
+\qquad X=g^{ab}\nabla_a\phi\nabla_b\phi.
+"
+768,DisplayMath,"
+F(\phi)=\frac{1}{8\pi G_b}+2\beta\phi,
+\qquad Z=-2\alpha.
+"
+769,DisplayMath,"
+S_m[g,\psi],\qquad
+T_{ab}=-\frac{2}{\sqrt{-g}}\frac{\delta S_m}{\delta g^{ab}}.
+"
+770,DisplayMath,"
+\mathcal E_\phi
+=-2\alpha\Box\phi-V'(\phi)+\beta R
+-2\gamma\nabla_a(R^{ab}\nabla_b\phi)=0.
+"
+771,DisplayMath,"
+Z\Box\phi-V'+\frac12F'R
+-2\gamma\nabla_a(R^{ab}\nabla_b\phi)=0.
+"
+772,DisplayMath,"
+\delta\int d^4x\sqrt{-g}\,I
+=\int d^4x\sqrt{-g}\,Q_{ab}\,\delta g^{ab}
+"
+773,DisplayMath,"
+Q_{ab}=-\frac12g_{ab}I
++R_{ca}v_bv^c+R_{cb}v_av^c
++\frac12\Box P_{ab}
++\frac12g_{ab}\nabla_c\nabla_d P^{cd}
+-\nabla_c\nabla_{(a}P_{b)}{}^c.
+"
+774,DisplayMath,"
+ds^2=-e^{2A(x)}dt^2+e^{2B(x)}dx^2+e^{2C(x)}(dy^2+dz^2),\qquad\phi=\phi(x),
+"
+775,DisplayMath,"
+2\nabla^aQ_{ab}+\mathcal E^{(\gamma=1)}_\phi\nabla_b\phi=0.
+"
+776,DisplayMath,"
+\mathcal T^{F}_{ab}
+=-2\sum_{i=1}^2\lambda_i
+\left(\mathcal F^i_{ab}-\frac12g_{ab}g^{cd}\mathcal F^i_{cd}\right).
+"
+777,DisplayMath,"
+FG_{ab}+(g_{ab}\Box-\nabla_a\nabla_b)F
+=T_{ab}+Z\left(v_av_b-\frac12g_{ab}X\right)
+-g_{ab}V-2\gamma Q_{ab}+\mathcal T^{F}_{ab}.
+"
+778,DisplayMath,"
+V(\phi_0)=0,\qquad V'(\phi_0)=0,\qquad F_0=F(\phi_0)>0.
+"
+779,DisplayMath,"
+F_0G^{(1)}_{ab}+F_1(\eta_{ab}\Box-\partial_a\partial_b)\varphi=T_{ab},
+"
+780,DisplayMath,"
+Z_0\Box\varphi-V_2\varphi+\frac12F_1R^{(1)}=0.
+"
+781,DisplayMath,"
+D\Box\varphi-V_2\varphi=\frac{F_1}{2F_0}T,
+\qquad D=Z_0+\frac{3F_1^2}{2F_0}.
+"
+782,DisplayMath,"
+F_0>0,\qquad D>0,\qquad \mu^2=\frac{V_2}{D}\ge0.
+"
+783,DisplayMath,"
+D=-2\alpha+\frac{6\beta^2}{F_0}.
+"
+784,DisplayMath,"
+M=\int d^3x\,\rho.
+"
+785,DisplayMath,"
+(\nabla^2-\mu^2)\varphi=-\frac{F_1}{2F_0D}\rho.
+"
+786,DisplayMath,"
+\varphi(\mathbf x)=\frac{F_1}{8\pi F_0D}
+\int d^3x'\,\frac{\rho(\mathbf x')e^{-\mu|\mathbf x-\mathbf x'|}}{|\mathbf x-\mathbf x'|}.
+"
+787,DisplayMath,"
+\varphi(r)=\frac{F_1M}{8\pi F_0D}\frac{e^{-\mu r}}r.
+"
+788,DisplayMath,"
+ds^2=-(1+2\Phi)dt^2+(1-2\Psi)d\mathbf x^2.
+"
+789,DisplayMath,"
+2F_0\nabla^2\Psi-F_1\nabla^2\varphi=\rho,
+\qquad \Psi-\Phi=\frac{F_1}{F_0}\varphi.
+"
+790,DisplayMath,"
+\Phi(r)=-\frac{G_0M}{r}\left(1+a_s e^{-\mu r}\right),
+\qquad
+\Psi(r)=-\frac{G_0M}{r}\left(1-a_s e^{-\mu r}\right),
+"
+791,DisplayMath,"
+G_0=\frac1{8\pi F_0},\qquad
+a_s=\frac{F_1^2}{2F_0D}.
+"
+792,InlineMath,T_{ab}
+793,DisplayMath,"
+M_\mu=4\pi\int_0^R dr'\,r'^2\rho(r')
+\frac{\sinh(\mu r')}{\mu r'}.
+"
+794,DisplayMath,"
+M_\mu=3M\frac{\mu R\cosh(\mu R)-\sinh(\mu R)}{(\mu R)^3}
+\longrightarrow M\quad(\mu R\to0).
+"
+795,DisplayMath,"
+a_r=-\frac{G_0M}{r^2}\left[1+a_s(1+\mu r)e^{-\mu r}\right].
+"
+796,DisplayMath,"
+\gamma_{\mathrm{PPN}}=\frac{1-a_s}{1+a_s}.
+"
+797,DisplayMath,"
+\frac{\delta S_{\mathrm{composite}}}{\delta q}
+=\left.\frac{\delta S_{\mathrm{parent}}}{\delta q}\right|_\phi
++\int d^4y\,\frac{\delta S_{\mathrm{parent}}}{\delta\phi(y)}
+\frac{\delta D(y)}{\delta q},
+"
+798,DisplayMath,"
+S_{\mathrm{parent}}+\int d^4x\sqrt{-g}\,\chi[\phi-D(\rho\Vert\sigma)].
+"
+799,DisplayMath,"
+\delta D=\operatorname{Tr}\{\delta\rho(\log\rho-\log\sigma+I)\}
+-\operatorname{Tr}\{\rho\,\mathcal L_\sigma(\delta\sigma)\},
+"
+800,DisplayMath,"
+\mathcal L_\sigma(X)=\int_0^\infty ds\,(\sigma+sI)^{-1}X(\sigma+sI)^{-1}.
+"
+801,DisplayMath,"
+D(p_0+\epsilon a\Vert p_0+\epsilon b)
+=\frac{\epsilon^2(a-b)^2}{2p_0(1-p_0)}+O(\epsilon^3).
+"
+802,DisplayMath,"
+H_{11}=1+2\gamma,\quad H_{12}=H_{21}=-2\gamma,\quad H_{22}=-1+2\gamma.
+"
+803,InlineMath,\beta_T
+804,InlineMath,\beta_T
+805,DisplayMath,"
+\rho_*(\phi)=\frac{e^{-(1-\lambda(\phi))K}}{Z_\lambda},\qquad
+\operatorname{Tr}(\rho_*K)=\mu_0+\sqrt v\phi.
+"
+806,DisplayMath,"
+D(\rho\Vert\sigma)=D_{\mathrm{red}}(\phi)+\Delta,
+\quad D_{\mathrm{red}}=D(\rho_*\Vert\sigma),\quad
+\Delta=D(\rho\Vert\rho_*).
+"
+807,InlineMath,H_J
+808,DisplayMath,"
+\dot p=Qp,\qquad
+Q_{mn}=\Gamma_{mn}\ (m\ne n),\quad
+Q_{nn}=-\sum_{m\ne n}\Gamma_{mn}.
+"
+809,DisplayMath,"
+\phi[J](t)=\phi[0](t),\qquad
+\frac{\delta\phi(t)}{\delta J(s)}=0
+"
+810,InlineMath,\beta_T
+811,InlineMath,H_J
+812,DisplayMath,"
+\frac{\Gamma_{mn}(J)}{\Gamma_{nm}(J)}
+=e^{-\beta_T[(E_m-E_n)+g_JJ(m_m-m_n)]}.
+"
+813,InlineMath,\rho_\ast
+814,DisplayMath,"
+b=Q^Tk,\qquad
+f(\phi)=\frac{b\cdot p_*(\phi)}{\sqrt v}.
+"
+815,DisplayMath,"
+\boxed{Qp_*(\phi)=\partial_\phi p_*(\phi)f(\phi)}
+"
+816,DisplayMath,"
+\dot\phi=f(\phi)+r_\phi,\qquad
+r_\phi=\frac{b\cdot[p-p_*(\phi)]}{\sqrt v}.
+"
+817,DisplayMath,"
+\boxed{|r_\phi|\le
+\frac{\sqrt2}{\sqrt v}\|b-a_0\mathbf1-a_1k\|_\infty\sqrt\Delta.}
+"
+818,DisplayMath,"
+\boxed{Q^Tk\in\operatorname{span}\{\mathbf1,k\}.}
+"
+819,InlineMath,\beta_T
+820,DisplayMath,"
+\pi=(0.665240956,\ 0.244728471,\ 0.090030573),
+\quad \mu_0=0.424789617,
+\quad v=0.424404545.
+"
+821,DisplayMath,"
+\Gamma_{mn}=\gamma\pi_m\quad(m,n=0,\ldots,N-1).
+"
+822,DisplayMath,"
+\mathcal L_{\mathrm{bath}}[\rho]=\gamma[\sigma\operatorname{Tr}\rho-\rho].
+"
+823,DisplayMath,"
+\rho(t)=\sigma+z\,U_J(t)[\rho(0)-\sigma]U_J(t)^\dagger,
+\qquad z=e^{-\gamma t}.
+"
+824,InlineMath,H_J
+825,DisplayMath,"
+p_0(t)p_2(t)-p_1(t)^2
+=z(1-z)ac(r-u)^2>0
+"
+826,DisplayMath,"
+Q^Tk=-\gamma(k-\mu_0\mathbf1).
+"
+827,DisplayMath,"
+\boxed{\dot\phi=-\gamma\phi,\quad f=-\gamma\phi,\quad r_\phi=0}
+"
+828,InlineMath,\rho_\ast
+829,DisplayMath,"
+\|\partial_\phi^2p_*(\phi)\|_2\le B,\qquad
+\lambda_{\min}(\rho),\lambda_{\min}(\rho_*)\ge\mu>0,
+\qquad D_{\mathrm{red}}''\ge c>0.
+"
+830,DisplayMath,"
+\|p(t)-p_*(z\phi_i)\|_2
+\le\frac B2\phi_i^2z(1-z).
+"
+831,DisplayMath,"
+\Delta\le\frac1{2\mu}\|p-p_*\|_2^2,
+\qquad D_{\mathrm{red}}(z\phi_i)\ge\frac c2z^2\phi_i^2.
+"
+832,DisplayMath,"
+\boxed{\frac\Delta{D_{\mathrm{red}}}
+\le\frac{B^2\phi_i^2}{4\mu c}(1-z)^2
+\le\frac{B^2\phi_i^2}{4\mu c}.}
+"
+833,DisplayMath,"
+\mu=\pi_2,\qquad c=v,\qquad B=8/v+1.
+"
+834,DisplayMath,"
+p_{*,n}''=v p_{*,n}
+\left[\frac{a_n^2}{w^2}-\frac1w-\frac{a_n\kappa_3}{w^3}\right].
+"
+835,DisplayMath,"
+\frac\Delta{D_{\mathrm{red}}}\le0.0010951<0.01.
+"
+836,InlineMath,\Delta/D_{\mathrm{red}}
+837,DisplayMath,"
+\pi_J=\frac{e^{-\beta_T H_J}}{Z_J},\qquad
+\Gamma_{mn}(J)=\gamma\pi_{J,m}.
+"
+838,DisplayMath,"
+\dot\phi=-\gamma\phi+
+\frac\gamma{\sqrt v}[\operatorname{Tr}(\pi_JK)-\mu_0].
+"
+839,DisplayMath,"
+\chi_{\phi J}(\omega)=
+-\frac{\gamma\beta_Tg_J\operatorname{Cov}_\sigma(K,M)}
+{\sqrt v(\gamma-i\omega)}.
+"
+840,InlineMath,H_J
+841,DisplayMath,"
+S_i=\frac{\sum_j w_{ij}|R_j|}{\sum_j w_{ij}},\qquad
+w_{ij}=\frac12\left[1+\cos\left(\frac{\pi(t_j-t_i)}{h}\right)\right]
+"
+842,DisplayMath,"
+B(S_*)=1+\frac{a}{1+\exp[(S_*-S_q)/w]},\qquad
+f_Q=\frac{S_{\mathrm{ref}}}{S_*}B(S_*),
+"
+843,DisplayMath,"
+T_Q=\int_{\mathcal I}f_Q(t)\,dt,\qquad
+R_Q=\frac{T_Q}{s},\qquad s=t_{\mathrm{end}}-t_{\mathrm{start}}>0.
+"
+844,DisplayMath,"
+(G_Q)_{11}=1+u^2,\quad (G_Q)_{12}=(G_Q)_{21}=R_Q u,\quad (G_Q)_{22}=1+R_Q^2.
+"
+845,DisplayMath,"
+K_Q=-\frac{1}{(1+R_Q^2+u^2)^2}.
+"
+846,DisplayMath,"
+\lambda-\lambda_0=\int_{\phi_0}^{\phi}\frac{d\varphi}{a_\phi(\varphi)},
+\qquad
+\partial_\lambda=a_\phi\partial_\phi,
+"
+847,DisplayMath,"
+\partial_\lambda^2D
+=a_\phi^2D_{\phi\phi}+a_\phi a_\phi'D_\phi.
+"
+848,InlineMath,1.8705076748\times10^{-14}
+849,InlineMath,10^{-11}
+850,DisplayMath,"
+\mathcal S_{\mathrm{II}}=4\pi\int r^2
+\left[\frac12(\Pi')^2-\frac12(E')^2+\frac12(M')^2
+-V+\gamma(f')^2\right]dr,\qquad f=\Pi/E.
+"
+851,InlineMath,E\ne0
+852,DisplayMath,"
+(r^2\Pi')'+r^2V_\Pi+\frac{2\gamma}{E}Q=0,
+"
+853,DisplayMath,"
+-(r^2E')'+r^2V_E-\frac{2\gamma\Pi}{E^2}Q=0,
+\qquad (r^2M')'+r^2V_M=0.
+"
+854,DisplayMath,"
+\mathcal E=\int_0^R r^2\left[
+\frac\lambda2(f-1)^2+\frac\beta2(f-O)^2
++\frac{\kappa_f}{2}(f')^2+\frac{\kappa_E}{2}(E')^2
++\frac\eta2(E-1)^2\right]dr.
+"
+855,DisplayMath,"
+f_t=-\lambda(f-1)-\beta(f-O)+\kappa_f\Delta_r f,
+\qquad
+E_t=-\eta(E-1)+\kappa_E\Delta_r E,
+"
+856,DisplayMath,"
+(M+\Delta t H)f^{n+1}=Mf^n+\Delta t b.
+"
+857,DisplayMath,"
+E_h(f^{n+1})-E_h(f^n)
+=-\frac{d^TMd}{\Delta t}-\frac12d^THd\le0.
+"
+858,DisplayMath,"
+M\dot f=-Hf+b,\qquad H=\kappa_fK+(\lambda+\beta)M.
+"
+859,DisplayMath,"
+S_{r,\mathrm{static}}=-4\pi\int dt\int dr\,NAr^2
+\left[\frac{\kappa_f}{2A^2}(f')^2
++\frac{\kappa_E}{2A^2}(E')^2+V_r\right].
+"
+860,DisplayMath,"
+\left.\frac{d\mathcal E}{dt}\right|_{O}
+=-\beta\int r^2(f-O)\partial_t O\,dr.
+"
+861,InlineMath,M
+862,DisplayMath,"
+V_r=\frac\lambda2(f-1)^2+\frac\beta2(f-O)^2+\frac\eta2(E-1)^2,
+"
+863,DisplayMath,"
+S_r=\int d^4x\sqrt{-g}\left[-\frac{\kappa_f}{2}g^{\mu\nu}\partial_\mu f\partial_\nu f
+-\frac{\kappa_E}{2}g^{\mu\nu}\partial_\mu E\partial_\nu E-V_r\right].
+"
+864,DisplayMath,"
+L_O[\gamma]=\int\sqrt{\dot\gamma^T G_O(\gamma)\dot\gamma}\,ds.
+"
+865,DisplayMath,"
+S_{\mathrm{osc}}=\int d\tau\left[
+\frac m2\dot q^2+\frac J2\dot b^2
+-\frac k2q^2-\frac{J\Omega_b^2}{2}b^2-\chi qb\right].
+"
+866,DisplayMath,"
+A_B=0.38828,\quad C_{\mathrm{eff}}=3.30114677,
+"
+867,DisplayMath,"
+T_c=299.351871\ \mathrm K,\qquad
+J_c=2.9461485\times10^7\ \mathrm{A\,m^{-2}}.
+"
+868,DisplayMath,"
+C_{\mathrm{eff}}=
+\frac{J_c+1.71\times10^6 L}{6.075\times10^6+9.5\times10^6 A_B}
+"
+869,DisplayMath,"
+ds^2=-N^2c^2dt^2+h_{ij}(dx^i+\beta^i dt)(dx^j+\beta^j dt).
+"
+870,DisplayMath,"
+\left(\frac{d\tau_{\mathrm{phys}}}{dt}\right)^2
+=N^2-\frac{h_{ij}(v^i+\beta^i)(v^j+\beta^j)}{c^2}.
+"
+871,DisplayMath,"
+f=\Pi_O/E>0,\qquad N_O^2=\mathcal N_O(f),\qquad
+\mathcal N_O:(0,\infty)\to(0,\infty),\quad
+\mathcal N_O(1)=1,\quad\mathcal N'_O>0.
+"
+872,DisplayMath,"
+S_{\mathrm{eff}}=\int d^4x\sqrt{-g}
+\left[\frac{M_{\mathrm{Pl}}^2}{2}\mathcal R
+-\frac12 Z(\phi)(\nabla\phi)^2-V(\phi)\right]+S_m,
+\qquad Z(\phi)>0.
+"
+873,DisplayMath,"
+Z\Box\phi+\frac12 Z'(\nabla\phi)^2-V'=0,
+"
+874,DisplayMath,"
+T^{\phi}_{\mu\nu}
+=Z\partial_\mu\phi\partial_\nu\phi
+-g_{\mu\nu}\left[\frac12 Z(\nabla\phi)^2+V\right].
+"
+875,InlineMath,D(\rho\Vert\sigma)
+876,InlineMath,\hbar=1
+877,InlineMath,Z_m=Z\otimes I
+878,InlineMath,Z_p=I\otimes Z
+879,DisplayMath,"
+H=H_m+H_p+gZ_mZ_p,\qquad H_m=Z_m,\quad H_p=0.6Z_p,\quad g=0.25.
+"
+880,DisplayMath,"
+\sigma_{\mathrm{ref}}(\beta_{\mathrm{ref}})
+=\frac{e^{-\beta_{\mathrm{ref}}(Z_m+0.6Z_p)}}{\operatorname{Tr}e^{-\beta_{\mathrm{ref}}(Z_m+0.6Z_p)}},
+\qquad K_{\mathrm{ref}}=-\ln\sigma_{\mathrm{ref}}.
+"
+881,InlineMath,K_{\mathrm{ref}}=\beta_{\mathrm{ref}}(Z_m+0.6Z_p)+cI
+882,InlineMath,H
+883,InlineMath,g
+884,InlineMath,\beta_{\mathrm{ref}}=0.9
+885,InlineMath,\sigma_{\mathrm{ref}}
+886,InlineMath,K_{\mathrm{ref}}
+887,InlineMath,\omega_j
+888,DisplayMath,"
+L_{j,\downarrow}=\sqrt{\gamma_j(1+n_j)}\,\sigma_-^{(j)},\qquad
+L_{j,\uparrow}=\sqrt{\gamma_jn_j}\,\sigma_+^{(j)},\qquad
+n_j=(e^{\beta_B\omega_j}-1)^{-1}.
+"
+889,InlineMath,\sigma_- = \begin{pmatrix}0&0\\1&0\end{pmatrix}
+890,InlineMath,H_j=+\omega_jZ/2
+891,DisplayMath,"
+\mathcal L^\dagger(A)=i[H,A]
++\sum_\ell\left(L_\ell^\dagger A L_\ell
+-\frac12\{L_\ell^\dagger L_\ell,A\}\right).
+"
+892,InlineMath,\beta_B=1.1
+893,InlineMath,\gamma_m=0
+894,InlineMath,\gamma_p=0.30
+895,DisplayMath,"
+M_1=0.6Z_p+0.4Z_mZ_p.
+"
+896,InlineMath,\beta_B=0.9
+897,InlineMath,\gamma_m=0.20
+898,InlineMath,\gamma_p=0.30
+899,DisplayMath,"
+M_2=0.7Z_m+0.3Z_mZ_p.
+"
+900,InlineMath,\omega_m=2.0
+901,InlineMath,\omega_p=1.2
+902,InlineMath,Z_mZ_p
+903,InlineMath,\hbar
+904,InlineMath,\Delta A=A-\operatorname{Tr}(\sigma A)I
+905,DisplayMath,"
+r_{KM}^2=\frac{\operatorname{Cov}_\sigma(K,M)^2}
+{\operatorname{Var}_\sigma(K)\operatorname{Var}_\sigma(M)},\qquad
+\eta=\frac{1-r_{KM}^2}{r_{KM}^2}.
+"
+906,InlineMath,"X=\operatorname{Cov}_\sigma(K,M)\Delta K/\operatorname{Var}_\sigma(K)"
+907,DisplayMath,"
+V_{\parallel}=\frac{\operatorname{Cov}_\sigma(K,M)^2}{\operatorname{Var}_\sigma(K)},\qquad
+V_\perp=\operatorname{Var}_\sigma(M)-V_{\parallel},\qquad
+\frac{V_\perp}{\operatorname{Var}_\sigma(M)}=1-r_{KM}^2.
+"
+908,InlineMath,r_{KX}^2=1
+909,InlineMath,\eta=V_\perp/V_{\parallel}
+910,InlineMath,\tau_s>0
+911,DisplayMath,"
+\overline M(\tau_s)=\frac1{\tau_s}\int_0^\infty e^{-t/\tau_s}e^{t\mathcal L^\dagger}(M)\,dt
+=(\mathcal I-\tau_s\mathcal L^\dagger)^{-1}(M).
+"
+912,InlineMath,\mathcal I
+913,InlineMath,\tau_s=0
+914,DisplayMath,"
+\varepsilon_{\mathrm{cl}}=
+\frac{\|\mathcal L^\dagger K_{\mathrm{ref}}-
+\Pi^{F}_{\operatorname{span}_{\mathbb R}\{I,K_{\mathrm{ref}}\}}
+\mathcal L^\dagger K_{\mathrm{ref}}\|_F}
+{\|\mathcal L^\dagger K_{\mathrm{ref}}\|_F}.
+"
+915,InlineMath,0.742284800
+916,InlineMath,0.284102642
+917,DisplayMath,"
+\lambda_j=\gamma_j(1+2n_j)=\gamma_j\coth(\beta_B\omega_j/2).
+"
+918,DisplayMath,"
+\mathcal L^\dagger K_{\mathrm{ref}}
+=-\beta_{\mathrm{ref}}\left[a\lambda_mZ_m+b\lambda_pZ_p
++(a\gamma_m+b\gamma_p)I\right],\qquad a=1,\ b=0.6.
+"
+919,InlineMath,\beta_{\mathrm{ref}}>0
+920,InlineMath,"a,b\ne0"
+921,InlineMath,"I,Z_m,Z_p"
+922,DisplayMath,"
+\mathcal L^\dagger K_{\mathrm{ref}}\in\operatorname{span}_{\mathbb R}\{I,K_{\mathrm{ref}}\}
+\quad\Longleftrightarrow\quad \lambda_m=\lambda_p.
+"
+923,InlineMath,"(a,b)"
+924,InlineMath,I
+925,InlineMath,\gamma_j
+926,InlineMath,\gamma_j
+927,InlineMath,\lambda_j
+928,InlineMath,"a,b"
+929,InlineMath,"[H,K_{\mathrm{ref}}]=0"
+930,InlineMath,g
+931,InlineMath,\beta_{\mathrm{ref}}
+932,InlineMath,K_{\mathrm{ref}}
+933,InlineMath,0.018581808
+934,InlineMath,0.178289430
+935,DisplayMath,"
+H_{\mathrm{tot}}=\frac{p^2}{2m}+V_S(q)
++\sum_k\left(\frac{p_k^2}{2m_k}+\frac12m_k\omega_k^2x_k^2\right)-qB,
+\qquad B=\sum_kc_kx_k,
+"
+936,InlineMath,"m,m_k,\omega_k,\beta>0"
+937,InlineMath,c_k
+938,InlineMath,\rho_S(0)\otimes e^{-\beta H_B}/Z_B
+939,InlineMath,"[0,T]"
+940,InlineMath,q_c=(q^++q^-)/2
+941,InlineMath,q_q=q^+-q^-
+942,DisplayMath,"
+\mathcal F[q^+,q^-]=\exp\!\left(\frac{i}{\hbar}S_{\mathrm{IF}}[q_c,q_q]\right),
+"
+943,DisplayMath,"
+S_{\mathrm{IF}}=
+\int_0^Tdt\int_0^t ds\,q_q(t)\mu_{\mathrm{ret}}(t-s)q_c(s)
++\frac{i}{2\hbar}\int_0^Tdt\int_0^Tds\,q_q(t)\nu(t-s)q_q(s),
+"
+944,DisplayMath,"
+\mu_{\mathrm{ret}}(\tau)=\Theta(\tau)\sum_k\frac{c_k^2}{m_k\omega_k}\sin(\omega_k\tau),\qquad
+\nu(\tau)=\frac12\langle\{B_{\mathrm{free}}(\tau),B_{\mathrm{free}}(0)\}\rangle_B
+=\sum_k\frac{\hbar c_k^2}{2m_k\omega_k}\coth(\beta\hbar\omega_k/2)\cos(\omega_k\tau).
+"
+945,InlineMath,c_k
+946,InlineMath,\exp[-\int q_q\nu q_q/(2\hbar^2)]
+947,InlineMath,\nu
+948,DisplayMath,"
+B(t)=B_{\mathrm{free}}(t)+\int_0^t\mu_{\mathrm{ret}}(t-s)q(s)\,ds,
+\qquad
+m\ddot q+V_S'(q)-\mu_{\mathrm{ret}}*q=B_{\mathrm{free}}.
+"
+949,InlineMath,S_{\mathrm{IF}}^{\mathrm{ret}}
+950,InlineMath,H_{\mathrm{int}}=-qB
+951,InlineMath,\tau=3\pi/(2\omega_k)
+952,InlineMath,-c_k^2/(m_k\omega_k)<0
+953,InlineMath,c_k\ne0
+954,DisplayMath,"
+\kappa_B(\tau)=\sum_k\frac{c_k^2}{m_k\omega_k^2}\cos(\omega_k\tau),\qquad
+\mu_{\mathrm{ret}}(\tau)=-\kappa_B'(\tau)\quad(\tau>0).
+"
+955,DisplayMath,"
+\mu_{\mathrm{ret}}*q
+=\kappa_B(0)q(t)-\kappa_B(t)q(0)
+-\int_0^t\kappa_B(t-s)\dot q(s)\,ds.
+"
+956,InlineMath,V_S=m\omega_0^2q^2/2
+957,DisplayMath,"
+V_{\mathrm{tot}}=
+\frac12\sum_km_k\omega_k^2\left(x_k-\frac{c_kq}{m_k\omega_k^2}\right)^2
++\frac12\left(m\omega_0^2-\sum_k\frac{c_k^2}{m_k\omega_k^2}\right)q^2.
+"
+958,InlineMath,m\omega_0^2>\sum_k c_k^2/(m_k\omega_k^2)
+959,InlineMath,q
+960,InlineMath,\gamma\ge0
+961,InlineMath,\omega_c>0
+962,InlineMath,t\ge0
+963,InlineMath,"f\in C^1([0,t])"
+964,InlineMath,K_D(u)=2\gamma\omega_c e^{-\omega_c u}
+965,InlineMath,u\ge0
+966,DisplayMath,"
+\int_0^tK_D(u)\,du=2\gamma(1-e^{-\omega_ct}),\qquad
+\int_0^\infty u\omega_ce^{-\omega_cu}\,du=\omega_c^{-1}.
+"
+967,DisplayMath,"
+\int_0^tK_D(u)f(t-u)\,du-2\gamma f(t)
+=\int_0^tK_D(u)[f(t-u)-f(t)]\,du-2\gamma e^{-\omega_ct}f(t).
+"
+968,InlineMath,"|f(t-u)-f(t)|\le u\|f'\|_{\infty,[0,t]}"
+969,DisplayMath,"
+\left|\int_0^tK_D(u)f(t-u)\,du-2\gamma f(t)\right|
+\le\frac{2\gamma}{\omega_c}\|f'\|_{\infty,[0,t]}
++2\gamma e^{-\omega_ct}|f(t)|.
+"
+970,InlineMath,\omega_c
+971,InlineMath,f=\dot q
+972,InlineMath,\dot y+\alpha y=s_{\mathrm{loc}}+r
+973,InlineMath,\alpha>0
+974,InlineMath,\dot{\widetilde y}+\alpha\widetilde y=s_{\mathrm{loc}}
+975,DisplayMath,"
+e(t)=y(t)-\widetilde y(t)=\int_0^te^{-\alpha(t-s)}r(s)\,ds,\qquad
+|e(t)|\le\frac{1-e^{-\alpha t}}{\alpha}\|r\|_{\infty,[0,t]}.
+"
+976,InlineMath,t
+977,InlineMath,t
+978,InlineMath,\alpha\downarrow0
+979,InlineMath,\|r\|_\infty/\alpha
+980,DisplayMath,"
+\mathcal A_0=\int d^4x\sqrt{-g}\left[
+\frac{R}{2\kappa}-\alpha\operatorname{Tr}\rho(\ln\rho+K)
++\mathcal L_{\mathrm{MPB}}(\rho,g)\right].
+"
+981,InlineMath,"\rho,\sigma"
+982,InlineMath,\alpha
+983,InlineMath,\operatorname{Tr}\rho=\operatorname{Tr}\sigma=1
+984,InlineMath,K+\ln\sigma=0
+985,InlineMath,\partial_t\sigma-\mathcal L_{\mathrm{ref}}[g](\sigma)=0
+986,InlineMath,"\langle\delta\lambda,\mathcal C\rangle"
+987,InlineMath,"\langle\lambda,\delta\mathcal C\rangle"
+988,DisplayMath,"
+\delta K=-D\ln(\sigma)[\delta\sigma]
+=-\int_0^\infty(\sigma+sI)^{-1}\delta\sigma(\sigma+sI)^{-1}\,ds.
+"
+989,InlineMath,-\sigma^{-1}\delta\sigma
+990,InlineMath,K
+991,InlineMath,\delta K
+992,InlineMath,\Lambda_{\mathrm{mod}}=\alpha\rho
+993,InlineMath,\rho
+994,InlineMath,\sigma
+995,DisplayMath,"
+-\alpha(\ln\rho+I+K)
++\frac{\delta\mathcal L_{\mathrm{MPB}}}{\delta\rho}+\lambda_\rho I=0.
+"
+996,InlineMath,\alpha\ne0
+997,InlineMath,\rho
+998,InlineMath,\rho
+999,DisplayMath,"
+\alpha D\ln(\sigma)[\rho]+\lambda_\sigma I
+-\frac1{\sqrt{-g}}\partial_t(\sqrt{-g}\Lambda_{\mathrm{ref}})
+-\mathcal L_{\mathrm{ref}}^\dagger[g](\Lambda_{\mathrm{ref}})=0,
+"
+1000,InlineMath,\partial_t
+1001,InlineMath,\operatorname{Tr}\sigma
+1002,InlineMath,K=-\ln\sigma
+1003,InlineMath,\dot K=-D\ln(\sigma)[\dot\sigma]
+1004,InlineMath,"(-,+,+,+)"
+1005,DisplayMath,"
+T_{\mu\nu}=-\frac2{\sqrt{-g}}\frac{\delta S_{\mathrm{nongrav}}}{\delta g^{\mu\nu}}.
+"
+1006,InlineMath,R/(2\kappa)
+1007,InlineMath,G_{\mu\nu}=\kappa T_{\mu\nu}
+1008,InlineMath,D=\operatorname{Tr}\rho(\ln\rho-\ln\sigma)
+1009,InlineMath,\delta\sqrt{-g}=-\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}/2
+1010,DisplayMath,"
+T_{\mu\nu}^{\mathrm{info}}=-\alpha Dg_{\mu\nu}.
+"
+1011,InlineMath,\delta_\xi g^{\mu\nu}=-(\nabla^\mu\xi^\nu+\nabla^\nu\xi^\mu)
+1012,InlineMath,\xi
+1013,InlineMath,\nabla^\mu T_{\mu\nu}^{\mathrm{tot}}=0
+1014,InlineMath,\nabla^\mu T_{\mu\nu}^{\mathrm{sub}}=Q_\nu
+1015,InlineMath,Q_\nu\ne0
+1016,DisplayMath,"
+\dot\rho+3H(\rho+p)=-Q_0.
+"
+1017,InlineMath,Q=-Q_0
+1018,InlineMath,G_{\mu\nu}=\kappa(T_{\mu\nu}^{\mathrm{MPB}}+T_{\mu\nu}^{\mathrm{info+ref}})
+1019,InlineMath,g_{\mu\nu}=g_{\mu\nu}^{\mathrm{GR}}+\epsilon h_{\mu\nu}+\cdots
+1020,InlineMath,\nabla^2\Phi=4\pi G_N\rho_m+\mathcal R_{\mathrm{src}}
+1021,InlineMath,\Phi=\Psi
+1022,InlineMath,D=0
+1023,InlineMath,\rho=\sigma
+1024,InlineMath,n
+1025,InlineMath,O_i
+1026,InlineMath,c_i
+1027,DisplayMath,"
+\overline\Omega=\{\omega\ge0:\operatorname{Tr}\omega=1,\quad
+\operatorname{Tr}(\omega O_i)=c_i\},\qquad
+\Omega=\overline\Omega\cap\{\omega>0\}.
+"
+1028,InlineMath,\sigma_\ast
+1029,DisplayMath,"
+-\log\sigma_*=aI+\sum_i\lambda_iO_i.
+"
+1030,InlineMath,K_{\mathrm{can}}
+1031,InlineMath,\sigma_\ast
+1032,InlineMath,K_{\mathrm{can}}
+1033,InlineMath,O_i
+1034,InlineMath,\omega_0
+1035,InlineMath,\omega_t
+1036,InlineMath,\omega_0
+1037,InlineMath,\omega_0
+1038,InlineMath,\omega_t
+1039,InlineMath,\omega_0
+1040,InlineMath,\omega_0
+1041,InlineMath,O_i
+1042,InlineMath,\sigma_\ast
+1043,InlineMath,O_i
+1044,InlineMath,\sigma_\ast
+1045,InlineMath,F_P
+1046,InlineMath,\sigma_\ast
+1047,InlineMath,\sigma_\ast
+1048,InlineMath,c_i
+1049,InlineMath,O_i
+1050,InlineMath,\sigma_\ast
+1051,InlineMath,\sigma_\ast
+1052,InlineMath,\sigma_\ast
+1053,InlineMath,\rho_0
+1054,DisplayMath,"
+G_{\rho_0}(K)=F_P(T,U(\rho_0,K,T)).
+"
+1055,InlineMath,D_K
+1056,InlineMath,G(D_K)\subseteq D_K
+1057,InlineMath,F_P
+1058,InlineMath,q=cb<1
+1059,InlineMath,D_K
+1060,InlineMath,\|G(K_1)-G(K_2)\|\le cb\|K_1-K_2\|
+1061,InlineMath,K_{n+1}=G(K_n)
+1062,InlineMath,q^n\|K_0-K_\ast\|
+1063,InlineMath,q^n\|K_1-K_0\|/(1-q)
+1064,DisplayMath,"
+F_P(\rho)=\operatorname{Tr}(\rho Z)Z,\qquad
+U(\rho,kZ)=\frac{I+\tanh(2k)Z}{2}.
+"
+1065,InlineMath,F_P
+1066,InlineMath,L_U
+1067,InlineMath,L_F
+1068,InlineMath,L_U
+1069,InlineMath,"K_\ast=F_P(T,U(\rho_0,K_\ast,T))"
+1070,InlineMath,"U(\rho_\ast,K_\ast,T)=\rho_\ast"
+1071,InlineMath,"\rho_\ast=U(\rho_0,K_\ast,T)"
+1072,InlineMath,D_\rho
+1073,InlineMath,\rho\ge mI
+1074,InlineMath,m>0
+1075,InlineMath,"H(\rho)=U(\rho,F_P(T,\rho),T)"
+1076,DisplayMath,"
+\|U(\rho_1,K_1,T)-U(\rho_2,K_2,T)\|
+\le a\|\rho_1-\rho_2\|+b\|K_1-K_2\|,
+\qquad
+\|F_P(T,\rho_1)-F_P(T,\rho_2)\|\le c\|\rho_1-\rho_2\|.
+"
+1077,InlineMath,a+bc<1
+1078,InlineMath,H(D_\rho)\subseteq D_\rho
+1079,InlineMath,\rho_\ast
+1080,InlineMath,"K_\ast=F_P(T,\rho_\ast)"
+1081,InlineMath,a+bc
+1082,InlineMath,F_P
+1083,InlineMath,F_P
+1084,InlineMath,G_\theta
+1085,InlineMath,G_\theta
+1086,DisplayMath,"
+\|G_{\theta'}(K)-G_\theta(K)\|
+\le L_T\|T'-T\|+L_p\|p'-p\|.
+"
+1087,DisplayMath,"
+\|K_*(\theta')-K_*(\theta)\|
+\le\frac{L_T\|T'-T\|+L_p\|p'-p\|}{1-q}.
+"
+1088,InlineMath,G_\theta
+1089,InlineMath,K_\ast
+1090,InlineMath,C^1
+1091,InlineMath,D_KG
+1092,InlineMath,C^1
+1093,DisplayMath,"
+D_\theta K_*=(I-D_KG)^{-1}D_\theta G.
+"
+1094,InlineMath,D_KG
+1095,InlineMath,C_r
+1096,DisplayMath,"
+|r^2(K',M)-r^2(K,M)|\le C_r\|K'-K\|.
+"
+1097,InlineMath,K_1
+1098,InlineMath,K_2
+1099,InlineMath,K_1
+1100,InlineMath,K_2
+1101,InlineMath,s_{\min}
+1102,DisplayMath,"
+|\eta'-\eta|=\frac{|s'-s|}{ss'}\le\frac{|s'-s|}{s_{\min}^2}.
+"
+1103,InlineMath,D_{\mathrm{red}}=0
+1104,InlineMath,R_K<\epsilon
+1105,DisplayMath,"
+\dot\sigma=-\int_0^1\sigma^s
+\left(\dot K-\operatorname{Tr}(\sigma\dot K)I\right)
+\sigma^{1-s}\,ds.
+"
+1106,InlineMath,F_P
+1107,DisplayMath,"
+\dot K=D_TF_P[\dot T]+D_\rho F_P[\dot\rho]
++D_gF_P[\dot g]+\partial_tF_P,
+"
+1108,InlineMath,F_P
+1109,DisplayMath,"
+\dot K=-\alpha_KE,\qquad
+\dot E=-\alpha_KE-\frac{d}{dt}F_P(T,\rho,g).
+"
+1110,InlineMath,\alpha_K
+1111,InlineMath,\alpha_K
+1112,InlineMath,F_0
+1113,InlineMath,F_0
+1114,InlineMath,\alpha_K
+1115,InlineMath,F_0
+1116,InlineMath,F_0
+1117,InlineMath,F_P
+1118,InlineMath,F_P
+1119,InlineMath,\alpha_K
+1120,DisplayMath,"
+\dot\rho=-i[H,\rho]+\gamma(\sigma(K)-\rho),\qquad
+\dot K=-\alpha_K(K-F_P),\qquad
+\dot q=f_q,\qquad\dot m=f_m.
+"
+1121,InlineMath,F_P
+1122,DisplayMath,"
+\rho(t)=e^{-\Gamma(t)}V(t,0)\rho(0)V(t,0)^\dagger
++\int_0^t e^{-[\Gamma(t)-\Gamma(s)]}\gamma(s)
+V(t,s)\sigma(s)V(t,s)^\dagger ds.
+"
+1123,DisplayMath,"
+\lambda_{\min}(\rho(t))\ge e^{-\Gamma(t)}\lambda_{\min}(\rho(0))>0.
+"
+1124,InlineMath,F_P
+1125,InlineMath,F_P
+1126,InlineMath,F_P
+1127,InlineMath,F_P
+1128,InlineMath,\rho_\ast
+1129,DisplayMath,"
+D(\rho(t)\Vert\sigma(t))=
+D(\rho_*(t)\Vert\sigma(t))+D(\rho(t)\Vert\rho_*(t)).
+"
+1130,InlineMath,\rho_\ast
+1131,DisplayMath,"
+\dot\phi=\frac{\operatorname{Tr}(\dot\rho K)+\operatorname{Tr}(\rho\dot K)-\dot\mu_0}{\sqrt v}
+-\frac{\phi\dot v}{2v},\qquad
+\mu_0=\operatorname{Tr}(\sigma K).
+"
+1132,DisplayMath,"
+S=S_{\mathrm{info}}+
+\int dV_g\,\operatorname{Tr}[\Lambda(K-F_P(T,\rho,g))]
++\frac{1}{2\kappa}\int dV_g\,R+S_{\mathrm{int}}.
+"

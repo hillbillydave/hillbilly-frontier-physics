@@ -1,0 +1,117 @@
+{
+  "created": "2026-02-25T05:02:35.311054+00:00",
+  "modified": "2026-04-24T17:20:15.528350+00:00",
+  "id": 18766134,
+  "conceptrecid": "17930969",
+  "doi": "10.5281/zenodo.18766134",
+  "conceptdoi": "10.5281/zenodo.17930969",
+  "doi_url": "https://doi.org/10.5281/zenodo.18766134",
+  "metadata": {
+    "title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025",
+    "doi": "10.5281/zenodo.18766134",
+    "publication_date": "2025-02-20",
+    "description": "<p>This preprint presents the Blackwell Information-Metric Unification (ODIM-U v1.2), a conceptual theoretical framework synthesizing entropic gravity approaches (Verlinde 2010; Jacobson 1995) with recent quantum information-based models of gravity (Bianconi 2025). The model proposes that spacetime curvature and gravitational dynamics emerge from the minimization of quantum relative entropy between a quantum field state (&rho;) and an effective classical reference state (&sigma;), governed by a Symmetry Information Constraint enforcing monotonic decrease of informational distinguishability.</p>\n<p>Key features include:</p>\n<ul>\n<li>Emergence of the local gravitational potential (&Psi; &lt; 0) from informational mismatch.</li>\n<li>Derivation of observed time differentials (&Delta;t) from gravitationally modulated decoherence rates, recovering standard general relativistic time dilation in weak-field limits.</li>\n<li>A modified Einstein field equation augmented by an informational stress-energy tensor sourced by relative entropy gradients.</li>\n<li>Introduction of an observer-dependent contextual efficiency factor (&beta;_meas) modeling measurement apparatus coherence in a covariant, relational manner.</li>\n<li>Two falsifiable predictions: gravitationally modified decoherence rates in entangled systems and subtle propagation timing anomalies in low-density interstellar media (e.g., detectable in pulsar/FRB observations).</li>\n</ul>\n<p>The framework is exploratory and invites empirical testing through precision timing, interference, and astronomical observations. Illustrated with conceptual diagrams of entropic gravity actions and emergent phenomena.</p>\n<p><strong>Keywords:</strong> entropic gravity, quantum relative entropy, emergent spacetime, decoherence, gravitational time dilation, quantum information gravity, observer effects, modified Einstein equations</p>\n<p><strong>Type:</strong> Preprint <strong>License:</strong> Creative Commons Attribution 4.0 International (CC BY 4.0) &ndash; recommended for maximum openness.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": "none",
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17930969"
+          }
+        }
+      ]
+    }
+  },
+  "title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025",
+  "links": {
+    "self": "https://zenodo.org/api/records/18766134",
+    "self_html": "https://zenodo.org/records/18766134",
+    "preview_html": "https://zenodo.org/records/18766134?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.18766134",
+    "self_doi": "https://doi.org/10.5281/zenodo.18766134",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18766134",
+    "reserve_doi": "https://zenodo.org/api/records/18766134/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/17930969",
+    "parent_html": "https://zenodo.org/records/17930969",
+    "parent_doi": "https://doi.org/10.5281/zenodo.17930969",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17930969",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18766134/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18766134/sequence/default",
+    "files": "https://zenodo.org/api/records/18766134/files",
+    "media_files": "https://zenodo.org/api/records/18766134/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:18766134:Blackwell_Information_Metric_Unification.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:18766134:Blackwell_Information_Metric_Unification.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:18766134:Blackwell_Information_Metric_Unification.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:18766134:Blackwell_Information_Metric_Unification.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:18766134:Blackwell_Information_Metric_Unification.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:18766134:Blackwell_Information_Metric_Unification.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/18766134/versions/latest",
+    "latest_html": "https://zenodo.org/records/18766134/latest",
+    "versions": "https://zenodo.org/api/records/18766134/versions",
+    "draft": "https://zenodo.org/api/records/18766134/draft",
+    "access_links": "https://zenodo.org/api/records/18766134/access/links",
+    "access_grants": "https://zenodo.org/api/records/18766134/access/grants",
+    "access_users": "https://zenodo.org/api/records/18766134/access/users",
+    "access_request": "https://zenodo.org/api/records/18766134/access/request",
+    "access": "https://zenodo.org/api/records/18766134/access",
+    "communities": "https://zenodo.org/api/records/18766134/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/18766134/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/18766134/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/18766134/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/18766134/quota-increase",
+    "requests": "https://zenodo.org/api/records/18766134/requests"
+  },
+  "updated": "2026-04-24T17:20:15.528350+00:00",
+  "recid": "18766134",
+  "revision": 4,
+  "files": [
+    {
+      "id": "f751c0ac-c014-497a-9b4c-bb793bde546c",
+      "key": "Blackwell_Information_Metric_Unification.pdf",
+      "size": 178952,
+      "checksum": "md5:a011fb84cd399da68581414e7125a1cc",
+      "links": {
+        "self": "https://zenodo.org/api/records/18766134/files/Blackwell_Information_Metric_Unification.pdf/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1491450"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 423,
+    "unique_downloads": 294,
+    "views": 562,
+    "unique_views": 445,
+    "version_downloads": 75,
+    "version_unique_downloads": 67,
+    "version_unique_views": 67,
+    "version_views": 74
+  },
+  "state": "done",
+  "submitted": true
+}

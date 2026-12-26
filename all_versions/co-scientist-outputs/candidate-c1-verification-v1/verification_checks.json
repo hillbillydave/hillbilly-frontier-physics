@@ -1,0 +1,754 @@
+{
+  "check_count": 185,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "exact oscillator energy compression",
+      "passed": true
+    },
+    {
+      "name": "canonical trace identity -H+3P",
+      "passed": true
+    },
+    {
+      "name": "squaring truncated fields is not exact compression",
+      "passed": true
+    },
+    {
+      "name": "exact oscillator energy compression",
+      "passed": true
+    },
+    {
+      "name": "canonical trace identity -H+3P",
+      "passed": true
+    },
+    {
+      "name": "squaring truncated fields is not exact compression",
+      "passed": true
+    },
+    {
+      "name": "quadratic compression independent of larger auxiliary cutoff",
+      "passed": true
+    },
+    {
+      "name": "homogeneous channel Gram rank exactly 2",
+      "passed": true
+    },
+    {
+      "name": "reference positive normalized",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "zero cancellation corrected coefficients produce zero",
+      "passed": true
+    },
+    {
+      "name": "written positive-three coefficients produce 6P not zero",
+      "passed": true
+    },
+    {
+      "name": "off-diagonal raw-zero alignment is not zero variance",
+      "passed": true
+    },
+    {
+      "name": "Gibbs log identity",
+      "passed": true
+    },
+    {
+      "name": "all supplied profiles have amplitude sum 3",
+      "passed": true
+    },
+    {
+      "name": "synthetic channels Hermitian",
+      "passed": true
+    },
+    {
+      "name": "synthetic channel Gram rank 3",
+      "passed": true
+    },
+    {
+      "name": "centered diagonal projection Gram rank 2",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "normalized-amplitude channel rescaling leaves r2 unchanged",
+      "passed": true
+    },
+    {
+      "name": "projected three-channel Gram rank at most 2",
+      "passed": true
+    },
+    {
+      "name": "all supplied profiles have amplitude sum 3",
+      "passed": true
+    },
+    {
+      "name": "synthetic channels Hermitian",
+      "passed": true
+    },
+    {
+      "name": "synthetic channel Gram rank 3",
+      "passed": true
+    },
+    {
+      "name": "centered diagonal projection Gram rank 2",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "normalized-amplitude channel rescaling leaves r2 unchanged",
+      "passed": true
+    },
+    {
+      "name": "projected three-channel Gram rank at most 2",
+      "passed": true
+    },
+    {
+      "name": "all supplied profiles have amplitude sum 3",
+      "passed": true
+    },
+    {
+      "name": "synthetic channels Hermitian",
+      "passed": true
+    },
+    {
+      "name": "synthetic channel Gram rank 3",
+      "passed": true
+    },
+    {
+      "name": "centered diagonal projection Gram rank 2",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "projection residual orthogonal to both fixed basis vectors",
+      "passed": true
+    },
+    {
+      "name": "covariance variance split",
+      "passed": true
+    },
+    {
+      "name": "alignment split",
+      "passed": true
+    },
+    {
+      "name": "raw score in [0,1]",
+      "passed": true
+    },
+    {
+      "name": "projection identity raw=retention*projected",
+      "passed": true
+    },
+    {
+      "name": "geometric eta identity",
+      "passed": true
+    },
+    {
+      "name": "normalized-amplitude channel rescaling leaves r2 unchanged",
+      "passed": true
+    },
+    {
+      "name": "projected three-channel Gram rank at most 2",
+      "passed": true
+    },
+    {
+      "name": "acceleration supremum envelope monotonic first interval",
+      "passed": true
+    },
+    {
+      "name": "numerical acceleration max agrees with analytic envelope bound",
+      "passed": true
+    },
+    {
+      "name": "derivative norm is not acceleration norm",
+      "passed": true
+    },
+    {
+      "name": "numerical extremum root bracket refinement stable",
+      "passed": true
+    },
+    {
+      "name": "exact initial position",
+      "passed": true
+    },
+    {
+      "name": "exact derivative mismatch at t=0",
+      "passed": true
+    },
+    {
+      "name": "analytic trajectories satisfy their supplied differential equations",
+      "passed": true
+    },
+    {
+      "name": "position maximum obeys theorem with acceleration norm",
+      "passed": true
+    },
+    {
+      "name": "pointwise derivative bound on check grid",
+      "passed": true
+    },
+    {
+      "name": "independent DOP853 integration agrees with exact solutions",
+      "passed": true
+    },
+    {
+      "name": "numerical extremum root bracket refinement stable",
+      "passed": true
+    },
+    {
+      "name": "exact initial position",
+      "passed": true
+    },
+    {
+      "name": "exact derivative mismatch at t=0",
+      "passed": true
+    },
+    {
+      "name": "analytic trajectories satisfy their supplied differential equations",
+      "passed": true
+    },
+    {
+      "name": "position maximum obeys theorem with acceleration norm",
+      "passed": true
+    },
+    {
+      "name": "pointwise derivative bound on check grid",
+      "passed": true
+    },
+    {
+      "name": "independent DOP853 integration agrees with exact solutions",
+      "passed": true
+    }
+  ],
+  "scope": "Finite deterministic checks plus specified analytic arguments; not global formal certification.",
+  "environment": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "platform": "Linux-6.12.118-fly-x86_64-with-glibc2.43"
+  },
+  "recorded_at_utc": "2026-11-20T05:03:05+00:00"
+}

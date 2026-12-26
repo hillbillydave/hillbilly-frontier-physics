@@ -1,0 +1,22 @@
+{
+  "scope": "Local software release only; not a scientific preregistration",
+  "commit": "4f65315751ddb766eeafb07d32cf70b532703452",
+  "tree": "ff657db3984c5bfd93ef85366e35d211e3087521",
+  "git_clean": true,
+  "source_files_sha256": {
+    ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+    "README.md": "3d2501fe329d5e987926a04c815d79410f59711f3fbaa009cd307878962d1de1",
+    "legacy_reproduction.json": "1886d7c8945a2d7e509cfd35853996b61d6ce82c52e071c69b6e475e30b1bbd1",
+    "qstf_cli.py": "a6f485bd3416fbc1d2e2b15726d260e25de5a935f05334ffcfd46da1ad5b567d",
+    "qstf_core.py": "3785dcfa280ddd84ce113255682400ce2737e113d7a28ce6a2a0cdbe82f23467",
+    "qstf_io.py": "4297d45fa7b5ad965bb3dab0f432d45bf482651222e2995adaf4968d41002d73",
+    "qstf_pipeline.py": "1f121cf3dfc704e89ac0388c146f37c52387e313fcff1fe34f7e9de0d27b1717",
+    "requirements.txt": "983665a6331eda07ab1f4b23ef92d66f4b024c27b360ee0e7420511ef3b28c64",
+    "test_qstf.py": "d36f9ebed777a10cfeb089654695992f50a15d995e3a1811ab446237de75d502"
+  },
+  "git_bundle_sha256": "465952c814a50d5f0840820f487970e3449ff46fb56d6bb6832d5f0093a1a347",
+  "commit_author": "Academia Co-scientist <co-scientist@local.invalid>",
+  "commit_time": "2026-11-17T20:42:59Z",
+  "empirical_test_run": false,
+  "scientific_preregistration_frozen": false
+}

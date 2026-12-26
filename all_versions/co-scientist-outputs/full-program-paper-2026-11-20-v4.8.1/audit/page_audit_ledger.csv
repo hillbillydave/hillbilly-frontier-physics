@@ -1,0 +1,387 @@
+edition,PDF_page,width_pt,height_pt,text_glyph_count,vector_curve_count,image_count,objects_outside_MediaBox,replacement_or_square_glyph_candidates,sparse_text_candidate,mechanical_geometry_screen,visual_review,visual_notes,math_proof_review
+4.8,1,612,792,3455,0,0,0,0,False,complete,reviewed,Title/date and abstract; dense scope contract.,not_certified
+4.8,2,612,792,1792,0,0,0,0,False,complete,pending,,not_certified
+4.8,3,612,792,2065,0,0,0,0,False,complete,pending,,not_certified
+4.8,4,612,792,426,0,0,0,0,False,complete,pending,,not_certified
+4.8,5,612,792,3468,0,0,0,0,False,complete,pending,,not_certified
+4.8,6,612,792,3026,0,0,0,0,False,complete,pending,,not_certified
+4.8,7,612,792,2878,0,0,0,0,False,complete,pending,,not_certified
+4.8,8,612,792,2084,0,0,0,0,False,complete,pending,,not_certified
+4.8,9,612,792,2958,0,0,0,0,False,complete,pending,,not_certified
+4.8,10,612,792,2350,177,0,0,0,False,complete,pending,,not_certified
+4.8,11,612,792,2580,97,0,0,0,False,complete,pending,,not_certified
+4.8,12,612,792,3100,163,0,0,0,False,complete,pending,,not_certified
+4.8,13,612,792,2518,72,0,0,0,False,complete,pending,,not_certified
+4.8,14,612,792,2854,93,0,0,0,False,complete,reviewed,T1 quantifiers and source-detectability displays inspected.,not_certified
+4.8,15,612,792,2532,277,0,0,0,False,complete,pending,,not_certified
+4.8,16,612,792,2443,230,0,0,0,False,complete,pending,,not_certified
+4.8,17,612,792,2080,343,0,0,0,False,complete,pending,,not_certified
+4.8,18,612,792,2477,240,0,0,0,False,complete,pending,,not_certified
+4.8,19,612,792,2313,459,0,0,0,False,complete,pending,,not_certified
+4.8,20,612,792,2219,314,0,0,0,False,complete,reviewed,Residual/Pinsker bound displays inspected; not a full proof audit.,not_certified
+4.8,21,612,792,2698,296,0,0,0,False,complete,pending,,not_certified
+4.8,22,612,792,2907,139,0,0,0,False,complete,pending,,not_certified
+4.8,23,612,792,2727,117,0,0,0,False,complete,pending,,not_certified
+4.8,24,612,792,2864,191,0,0,0,False,complete,pending,,not_certified
+4.8,25,612,792,2624,149,0,0,0,False,complete,pending,,not_certified
+4.8,26,612,792,2175,312,0,0,0,False,complete,pending,,not_certified
+4.8,27,612,792,3202,6,0,0,0,False,complete,pending,,not_certified
+4.8,28,612,792,2016,330,0,0,0,False,complete,pending,,not_certified
+4.8,29,612,792,3141,81,0,0,0,False,complete,pending,,not_certified
+4.8,30,612,792,425,0,0,0,0,False,complete,pending,,not_certified
+4.8,31,612,792,3281,4,0,0,0,False,complete,pending,,not_certified
+4.8,32,612,792,2678,200,0,0,0,False,complete,pending,,not_certified
+4.8,33,612,792,2560,332,0,0,0,False,complete,pending,,not_certified
+4.8,34,612,792,2240,330,0,0,0,False,complete,pending,,not_certified
+4.8,35,612,792,1993,283,0,0,0,False,complete,pending,,not_certified
+4.8,36,612,792,2482,219,0,0,0,False,complete,pending,,not_certified
+4.8,37,612,792,3061,191,0,0,0,False,complete,pending,,not_certified
+4.8,38,612,792,2336,270,0,0,0,False,complete,pending,,not_certified
+4.8,39,612,792,3050,91,0,0,0,False,complete,pending,,not_certified
+4.8,40,612,792,2638,87,0,0,0,False,complete,pending,,not_certified
+4.8,41,612,792,2553,216,0,0,0,False,complete,pending,,not_certified
+4.8,42,612,792,2245,407,0,0,0,False,complete,pending,,not_certified
+4.8,43,612,792,3169,45,0,0,0,False,complete,reviewed,Confirmed literal f_ret/tau_ret/r_KM exponent formatting.,not_certified
+4.8,44,612,792,2712,213,0,0,0,False,complete,pending,,not_certified
+4.8,45,612,792,2919,151,0,0,0,False,complete,pending,,not_certified
+4.8,46,612,792,2564,233,0,0,0,False,complete,pending,,not_certified
+4.8,47,612,792,2977,130,0,0,0,False,complete,pending,,not_certified
+4.8,48,612,792,2069,0,0,0,0,False,complete,pending,,not_certified
+4.8,49,612,792,2665,1,0,0,0,False,complete,pending,,not_certified
+4.8,50,612,792,3854,115,0,0,0,False,complete,pending,,not_certified
+4.8,51,612,792,3204,283,0,0,0,False,complete,reviewed,Reference-sensitivity bound displays inspected.,not_certified
+4.8,52,612,792,1509,69,0,0,0,False,complete,pending,,not_certified
+4.8,53,612,792,3508,79,0,0,0,False,complete,pending,,not_certified
+4.8,54,612,792,3589,61,0,0,0,False,complete,pending,,not_certified
+4.8,55,612,792,3131,44,0,0,0,False,complete,pending,,not_certified
+4.8,56,612,792,2471,318,0,0,0,False,complete,pending,,not_certified
+4.8,57,612,792,2160,531,0,0,0,False,complete,reviewed,Overdamped reduction displays inspected.,not_certified
+4.8,58,612,792,1398,296,0,0,0,False,complete,pending,,not_certified
+4.8,59,612,792,2802,116,0,0,0,False,complete,pending,,not_certified
+4.8,60,612,792,3831,119,0,0,0,False,complete,pending,,not_certified
+4.8,61,612,792,3579,93,0,0,1,False,complete,reviewed,Square-glyph flag is the intended d’Alembertian; not a missing-glyph finding.,not_certified
+4.8,62,612,792,3727,44,0,0,0,False,complete,pending,,not_certified
+4.8,63,612,792,3810,44,0,0,0,False,complete,pending,,not_certified
+4.8,64,612,792,3038,122,0,0,0,False,complete,pending,,not_certified
+4.8,65,612,792,1653,49,0,0,0,False,complete,pending,,not_certified
+4.8,66,612,792,3269,27,0,0,0,False,complete,pending,,not_certified
+4.8,67,612,792,3547,7,0,0,0,False,complete,pending,,not_certified
+4.8,68,612,792,3574,14,0,0,0,False,complete,pending,,not_certified
+4.8,69,612,792,500,0,0,0,0,False,complete,pending,,not_certified
+4.8,70,612,792,3323,0,0,0,0,False,complete,pending,,not_certified
+4.8,71,612,792,3570,0,0,0,0,False,complete,pending,,not_certified
+4.8,72,612,792,3385,116,0,0,0,False,complete,pending,,not_certified
+4.8,73,612,792,3327,111,0,0,0,False,complete,pending,,not_certified
+4.8,74,612,792,3154,162,0,0,0,False,complete,pending,,not_certified
+4.8,75,612,792,3501,0,0,0,0,False,complete,reviewed,Execution/held-out gates remain explicitly open.,not_certified
+4.8,76,612,792,2964,177,0,0,0,False,complete,pending,,not_certified
+4.8,77,612,792,3662,0,0,0,0,False,complete,pending,,not_certified
+4.8,78,612,792,2399,0,0,0,0,False,complete,pending,,not_certified
+4.8,79,612,792,2537,0,0,0,0,False,complete,pending,,not_certified
+4.8,80,612,792,3224,0,0,0,0,False,complete,pending,,not_certified
+4.8,81,612,792,3439,10,0,0,0,False,complete,pending,,not_certified
+4.8,82,612,792,3267,51,0,0,0,False,complete,pending,,not_certified
+4.8,83,612,792,3307,64,0,0,0,False,complete,pending,,not_certified
+4.8,84,612,792,3328,112,0,0,0,False,complete,pending,,not_certified
+4.8,85,612,792,2999,141,0,0,0,False,complete,pending,,not_certified
+4.8,86,612,792,3252,118,0,0,0,False,complete,pending,,not_certified
+4.8,87,612,792,3544,13,0,0,0,False,complete,pending,,not_certified
+4.8,88,612,792,3774,0,0,0,0,False,complete,reviewed,Empirical declarations distinguished from COI in correction.,not_certified
+4.8,89,612,792,3276,195,0,0,0,False,complete,reviewed,Obligation arrows and unproved composition labels inspected.,not_certified
+4.8,90,612,792,3810,0,0,0,0,False,complete,reviewed,Funding/COI and potential benefits visible.,not_certified
+4.8,91,612,792,4168,0,0,0,0,False,complete,reviewed,Licensing/scope declarations legible.,not_certified
+4.8,92,612,792,3009,206,0,0,0,False,complete,pending,,not_certified
+4.8,93,612,792,2151,303,0,0,0,False,complete,pending,,not_certified
+4.8,94,612,792,2160,380,0,0,0,False,complete,pending,,not_certified
+4.8,95,612,792,2250,334,0,0,0,False,complete,pending,,not_certified
+4.8,96,612,792,2029,398,0,0,0,False,complete,pending,,not_certified
+4.8,97,612,792,2235,165,0,0,0,False,complete,reviewed,Thermal susceptibility displays inspected.,not_certified
+4.8,98,612,792,2776,187,0,0,0,False,complete,pending,,not_certified
+4.8,99,612,792,2854,53,0,0,0,False,complete,pending,,not_certified
+4.8,100,612,792,3330,16,0,0,0,False,complete,pending,,not_certified
+4.8,101,612,792,2398,199,0,0,0,False,complete,pending,,not_certified
+4.8,102,612,792,2569,114,0,0,0,False,complete,pending,,not_certified
+4.8,103,612,792,2805,135,0,0,0,False,complete,pending,,not_certified
+4.8,104,612,792,2646,150,0,0,0,False,complete,pending,,not_certified
+4.8,105,612,792,2926,70,0,0,0,False,complete,pending,,not_certified
+4.8,106,612,792,2833,177,0,0,0,False,complete,reviewed,Memory/noise counterexample displays inspected.,not_certified
+4.8,107,612,792,2862,34,0,0,0,False,complete,pending,,not_certified
+4.8,108,612,792,3375,0,0,0,0,False,complete,pending,,not_certified
+4.8,109,612,792,2747,233,0,0,0,False,complete,pending,,not_certified
+4.8,110,612,792,2394,289,0,0,0,False,complete,pending,,not_certified
+4.8,111,612,792,2884,208,0,0,0,False,complete,pending,,not_certified
+4.8,112,612,792,1823,230,0,0,0,False,complete,reviewed,Conditional weak-field/Yukawa displays inspected.,not_certified
+4.8,113,612,792,1970,268,0,0,0,False,complete,pending,,not_certified
+4.8,114,612,792,2631,171,0,0,0,False,complete,pending,,not_certified
+4.8,115,612,792,2980,146,0,0,0,False,complete,pending,,not_certified
+4.8,116,612,792,2808,0,0,0,0,False,complete,pending,,not_certified
+4.8,117,612,792,3064,35,0,0,0,False,complete,pending,,not_certified
+4.8,118,612,792,3214,53,0,0,0,False,complete,pending,,not_certified
+4.8,119,612,792,2293,233,0,0,0,False,complete,pending,,not_certified
+4.8,120,612,792,1860,335,0,0,0,False,complete,pending,,not_certified
+4.8,121,612,792,2891,90,0,0,0,False,complete,pending,,not_certified
+4.8,122,612,792,2391,232,0,0,0,False,complete,pending,,not_certified
+4.8,123,612,792,2435,78,0,0,0,False,complete,pending,,not_certified
+4.8,124,612,792,2589,99,0,0,0,False,complete,reviewed,Mixed plain-text subscripts in E.7; displayed equations legible.,not_certified
+4.8,125,612,792,2894,0,0,0,0,False,complete,pending,,not_certified
+4.8,126,612,792,2508,167,0,0,0,False,complete,pending,,not_certified
+4.8,127,612,792,2549,170,0,0,0,False,complete,pending,,not_certified
+4.8,128,612,792,2623,34,0,0,0,False,complete,reviewed,Development-results table inspected; scientific values not newly reanalysed.,not_certified
+4.8,129,612,792,2770,84,0,0,0,False,complete,pending,,not_certified
+4.8,130,612,792,2351,153,0,0,0,False,complete,reviewed,G.2 inline kappa_f/kappa_E/Delta_r are literal text; numbered labels separate from equations.,not_certified
+4.8,131,612,792,2582,92,0,0,0,False,complete,pending,,not_certified
+4.8,132,612,792,2310,177,0,0,0,False,complete,pending,,not_certified
+4.8,133,612,792,3304,25,0,0,0,False,complete,pending,,not_certified
+4.8,134,612,792,2465,194,0,0,0,False,complete,pending,,not_certified
+4.8,135,612,792,3554,0,0,0,0,False,complete,pending,,not_certified
+4.8,136,612,792,3518,0,0,0,0,False,complete,reviewed,Appendix I explicit documentary/eligibility limits.,not_certified
+4.8,137,612,792,2759,0,0,0,0,False,complete,reviewed,Reservation table visible; no confirmatory result claimed.,not_certified
+4.8,138,612,792,3438,0,0,0,0,False,complete,reviewed,Pending investigator status inspected.,not_certified
+4.8,139,612,792,3598,0,0,0,0,False,complete,pending,,not_certified
+4.8,140,612,792,3605,0,0,0,0,False,complete,pending,,not_certified
+4.8,141,612,792,2623,0,0,0,0,False,complete,reviewed,Stale version 4.7 confirmed; table and archive distinction inspected.,not_certified
+4.8,142,612,792,3248,0,0,0,0,False,complete,pending,,not_certified
+4.8,143,612,792,3491,0,0,0,0,False,complete,pending,,not_certified
+4.8,144,612,792,1705,297,0,0,0,False,complete,pending,,not_certified
+4.8,145,612,792,3990,10,0,0,0,False,complete,pending,,not_certified
+4.8,146,612,792,3777,0,0,0,0,False,complete,pending,,not_certified
+4.8,147,612,792,2176,486,0,0,0,False,complete,pending,,not_certified
+4.8,148,612,792,2701,299,0,0,0,False,complete,pending,,not_certified
+4.8,149,612,792,2131,228,0,0,0,False,complete,pending,,not_certified
+4.8,150,612,792,2641,466,0,0,0,False,complete,pending,,not_certified
+4.8,151,612,792,2226,439,0,0,0,False,complete,pending,,not_certified
+4.8,152,612,792,2862,425,0,0,0,False,complete,pending,,not_certified
+4.8,153,612,792,2446,392,0,0,0,False,complete,pending,,not_certified
+4.8,154,612,792,3615,149,0,0,0,False,complete,pending,,not_certified
+4.8,155,612,792,3621,1,0,0,0,False,complete,pending,,not_certified
+4.8,156,612,792,2307,0,0,0,0,False,complete,pending,,not_certified
+4.8,157,612,792,2840,0,0,0,0,False,complete,pending,,not_certified
+4.8,158,612,792,3188,0,0,0,0,False,complete,pending,,not_certified
+4.8,159,612,792,3297,134,0,0,0,False,complete,reviewed,O.1 plain-text exponential/trace formulas contrasted with display math.,not_certified
+4.8,160,612,792,3214,268,0,0,0,False,complete,pending,,not_certified
+4.8,161,612,792,3022,333,0,0,0,False,complete,pending,,not_certified
+4.8,162,612,792,2525,222,0,0,0,False,complete,reviewed,Gibbs differentiation/chain-rule displays inspected; mixed inline styles.,not_certified
+4.8,163,612,792,3642,92,0,0,0,False,complete,reviewed,O.4 literal e^(...) expressions confirmed; O.5 display legible.,not_certified
+4.8,164,612,792,2815,130,0,0,0,False,complete,pending,,not_certified
+4.8,165,612,792,2799,169,0,0,0,False,complete,pending,,not_certified
+4.8,166,612,792,3607,0,0,0,0,False,complete,pending,,not_certified
+4.8,167,612,792,3487,0,0,0,0,False,complete,pending,,not_certified
+4.8,168,612,792,3672,0,0,0,0,False,complete,pending,,not_certified
+4.8,169,612,792,3660,0,0,0,0,False,complete,reviewed,Reference/licensing notice inspected.,not_certified
+4.8,170,612,792,268,0,0,0,0,False,complete,pending,,not_certified
+4.8,171,612,792,1155,0,0,0,0,False,complete,reviewed,Original license title/first page inspected.,not_certified
+4.8,172,612,792,1716,0,0,0,0,False,complete,pending,,not_certified
+4.8,173,612,792,1563,0,0,0,0,False,complete,pending,,not_certified
+4.8,174,612,792,1830,0,0,0,0,False,complete,pending,,not_certified
+4.8,175,612,792,1429,0,0,0,0,False,complete,pending,,not_certified
+4.8,176,612,792,1722,0,0,0,0,False,complete,pending,,not_certified
+4.8,177,612,792,1737,0,0,0,0,False,complete,pending,,not_certified
+4.8,178,612,792,1802,0,0,0,0,False,complete,pending,,not_certified
+4.8,179,612,792,1606,0,0,0,0,False,complete,pending,,not_certified
+4.8,180,612,792,1616,0,0,0,0,False,complete,pending,,not_certified
+4.8,181,612,792,1749,0,0,0,0,False,complete,pending,,not_certified
+4.8,182,612,792,1597,0,0,0,0,False,complete,pending,,not_certified
+4.8,183,612,792,1813,0,0,0,0,False,complete,pending,,not_certified
+4.8,184,612,792,1645,0,0,0,0,False,complete,pending,,not_certified
+4.8,185,612,792,1552,0,0,0,0,False,complete,pending,,not_certified
+4.8,186,612,792,1684,0,0,0,0,False,complete,pending,,not_certified
+4.8,187,612,792,1872,0,0,0,0,False,complete,pending,,not_certified
+4.8,188,612,792,1908,0,0,0,0,False,complete,pending,,not_certified
+4.8,189,612,792,1622,0,0,0,0,False,complete,pending,,not_certified
+4.8,190,612,792,1655,0,0,0,0,False,complete,pending,,not_certified
+4.8,191,612,792,1604,0,0,0,0,False,complete,pending,,not_certified
+4.8,192,612,792,1073,0,0,0,0,False,complete,pending,,not_certified
+4.8,193,612,792,104,0,0,0,0,True,complete,reviewed,Original license final page has repeated header only; preserved unchanged.,not_certified
+4.8.1,1,612,792,3465,0,0,0,0,False,complete,reviewed,Final title explicitly states UTC and v4.8.1.,not_certified
+4.8.1,2,612,792,1794,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,3,612,792,2067,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,4,612,792,428,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,5,612,792,3470,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,6,612,792,3028,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,7,612,792,2880,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,8,612,792,2086,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,9,612,792,2960,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,10,612,792,2352,177,0,0,0,False,complete,pending,,not_certified
+4.8.1,11,612,792,2582,97,0,0,0,False,complete,pending,,not_certified
+4.8.1,12,612,792,3102,163,0,0,0,False,complete,pending,,not_certified
+4.8.1,13,612,792,2520,72,0,0,0,False,complete,pending,,not_certified
+4.8.1,14,612,792,2856,93,0,0,0,False,complete,pending,,not_certified
+4.8.1,15,612,792,2534,277,0,0,0,False,complete,pending,,not_certified
+4.8.1,16,612,792,2445,230,0,0,0,False,complete,pending,,not_certified
+4.8.1,17,612,792,2082,343,0,0,0,False,complete,pending,,not_certified
+4.8.1,18,612,792,2479,240,0,0,0,False,complete,pending,,not_certified
+4.8.1,19,612,792,2315,459,0,0,0,False,complete,pending,,not_certified
+4.8.1,20,612,792,2221,314,0,0,0,False,complete,pending,,not_certified
+4.8.1,21,612,792,2700,296,0,0,0,False,complete,pending,,not_certified
+4.8.1,22,612,792,2431,139,0,0,0,False,complete,pending,,not_certified
+4.8.1,23,612,792,2645,47,0,0,0,False,complete,pending,,not_certified
+4.8.1,24,612,792,2848,261,0,0,0,False,complete,pending,,not_certified
+4.8.1,25,612,792,2677,124,0,0,0,False,complete,pending,,not_certified
+4.8.1,26,612,792,2276,292,0,0,0,False,complete,pending,,not_certified
+4.8.1,27,612,792,2917,51,0,0,0,False,complete,pending,,not_certified
+4.8.1,28,612,792,2488,244,0,0,0,False,complete,pending,,not_certified
+4.8.1,29,612,792,2880,132,0,0,0,False,complete,pending,,not_certified
+4.8.1,30,612,792,893,35,0,0,0,False,complete,pending,,not_certified
+4.8.1,31,612,792,3283,4,0,0,0,False,complete,pending,,not_certified
+4.8.1,32,612,792,2680,200,0,0,0,False,complete,pending,,not_certified
+4.8.1,33,612,792,2562,332,0,0,0,False,complete,pending,,not_certified
+4.8.1,34,612,792,2242,330,0,0,0,False,complete,pending,,not_certified
+4.8.1,35,612,792,1995,283,0,0,0,False,complete,pending,,not_certified
+4.8.1,36,612,792,2393,135,0,0,0,False,complete,pending,,not_certified
+4.8.1,37,612,792,2871,275,0,0,0,False,complete,pending,,not_certified
+4.8.1,38,612,792,2075,248,0,0,0,False,complete,pending,,not_certified
+4.8.1,39,612,792,3344,93,0,0,0,False,complete,pending,,not_certified
+4.8.1,40,612,792,2167,107,0,0,0,False,complete,pending,,not_certified
+4.8.1,41,612,792,2783,189,0,0,0,False,complete,pending,,not_certified
+4.8.1,42,612,792,2267,389,0,0,0,False,complete,pending,,not_certified
+4.8.1,43,612,792,3056,90,0,0,0,False,complete,pending,,not_certified
+4.8.1,44,612,792,2650,210,0,0,0,False,complete,pending,,not_certified
+4.8.1,45,612,792,2719,148,0,0,0,False,complete,pending,,not_certified
+4.8.1,46,612,792,2979,186,0,0,0,False,complete,pending,,not_certified
+4.8.1,47,612,792,2932,183,0,0,0,False,complete,pending,,not_certified
+4.8.1,48,612,792,2217,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,49,612,792,2613,1,0,0,0,False,complete,pending,,not_certified
+4.8.1,50,612,792,3729,115,0,0,0,False,complete,pending,,not_certified
+4.8.1,51,612,792,3382,226,0,0,0,False,complete,pending,,not_certified
+4.8.1,52,612,792,1781,126,0,0,0,False,complete,pending,,not_certified
+4.8.1,53,612,792,3510,79,0,0,0,False,complete,pending,,not_certified
+4.8.1,54,612,792,3591,61,0,0,0,False,complete,pending,,not_certified
+4.8.1,55,612,792,3133,44,0,0,0,False,complete,pending,,not_certified
+4.8.1,56,612,792,2473,318,0,0,0,False,complete,pending,,not_certified
+4.8.1,57,612,792,2162,531,0,0,0,False,complete,pending,,not_certified
+4.8.1,58,612,792,1400,296,0,0,0,False,complete,pending,,not_certified
+4.8.1,59,612,792,2804,116,0,0,0,False,complete,pending,,not_certified
+4.8.1,60,612,792,3833,119,0,0,0,False,complete,pending,,not_certified
+4.8.1,61,612,792,3581,93,0,0,1,False,complete,reviewed,Square glyph confirmed as intended d’Alembertian.,not_certified
+4.8.1,62,612,792,3729,44,0,0,0,False,complete,pending,,not_certified
+4.8.1,63,612,792,3812,44,0,0,0,False,complete,pending,,not_certified
+4.8.1,64,612,792,3040,122,0,0,0,False,complete,pending,,not_certified
+4.8.1,65,612,792,1655,49,0,0,0,False,complete,pending,,not_certified
+4.8.1,66,612,792,3271,27,0,0,0,False,complete,pending,,not_certified
+4.8.1,67,612,792,3549,7,0,0,0,False,complete,pending,,not_certified
+4.8.1,68,612,792,3576,14,0,0,0,False,complete,pending,,not_certified
+4.8.1,69,612,792,502,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,70,612,792,3325,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,71,612,792,3572,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,72,612,792,3387,116,0,0,0,False,complete,pending,,not_certified
+4.8.1,73,612,792,3329,111,0,0,0,False,complete,pending,,not_certified
+4.8.1,74,612,792,3156,162,0,0,0,False,complete,pending,,not_certified
+4.8.1,75,612,792,3503,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,76,612,792,2966,177,0,0,0,False,complete,pending,,not_certified
+4.8.1,77,612,792,3664,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,78,612,792,2401,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,79,612,792,2539,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,80,612,792,3226,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,81,612,792,3441,10,0,0,0,False,complete,pending,,not_certified
+4.8.1,82,612,792,3269,51,0,0,0,False,complete,pending,,not_certified
+4.8.1,83,612,792,3309,64,0,0,0,False,complete,pending,,not_certified
+4.8.1,84,612,792,3330,112,0,0,0,False,complete,pending,,not_certified
+4.8.1,85,612,792,3001,141,0,0,0,False,complete,pending,,not_certified
+4.8.1,86,612,792,3254,118,0,0,0,False,complete,pending,,not_certified
+4.8.1,87,612,792,3546,13,0,0,0,False,complete,pending,,not_certified
+4.8.1,88,612,792,3938,0,0,0,0,False,complete,reviewed,Empirical declarations distinguished from funding/COI.,not_certified
+4.8.1,89,612,792,3278,195,0,0,0,False,complete,pending,,not_certified
+4.8.1,90,612,792,3812,0,0,0,0,False,complete,reviewed,Confirmed author declarations preserved.,not_certified
+4.8.1,91,612,792,4172,0,0,0,0,False,complete,reviewed,Current licensing and software statements inspected.,not_certified
+4.8.1,92,612,792,3011,206,0,0,0,False,complete,pending,,not_certified
+4.8.1,93,612,792,2153,303,0,0,0,False,complete,pending,,not_certified
+4.8.1,94,612,792,2162,380,0,0,0,False,complete,pending,,not_certified
+4.8.1,95,612,792,2252,334,0,0,0,False,complete,pending,,not_certified
+4.8.1,96,612,792,2031,398,0,0,0,False,complete,pending,,not_certified
+4.8.1,97,612,792,2237,165,0,0,0,False,complete,pending,,not_certified
+4.8.1,98,612,792,2778,187,0,0,0,False,complete,pending,,not_certified
+4.8.1,99,612,792,2856,53,0,0,0,False,complete,pending,,not_certified
+4.8.1,100,612,792,3332,16,0,0,0,False,complete,pending,,not_certified
+4.8.1,101,612,792,2400,199,0,0,0,False,complete,pending,,not_certified
+4.8.1,102,612,792,2571,114,0,0,0,False,complete,pending,,not_certified
+4.8.1,103,612,792,2807,135,0,0,0,False,complete,pending,,not_certified
+4.8.1,104,612,792,2648,150,0,0,0,False,complete,pending,,not_certified
+4.8.1,105,612,792,2928,70,0,0,0,False,complete,pending,,not_certified
+4.8.1,106,612,792,2835,177,0,0,0,False,complete,pending,,not_certified
+4.8.1,107,612,792,2864,34,0,0,0,False,complete,pending,,not_certified
+4.8.1,108,612,792,3377,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,109,612,792,2749,233,0,0,0,False,complete,pending,,not_certified
+4.8.1,110,612,792,2396,289,0,0,0,False,complete,pending,,not_certified
+4.8.1,111,612,792,2886,208,0,0,0,False,complete,pending,,not_certified
+4.8.1,112,612,792,1825,230,0,0,0,False,complete,pending,,not_certified
+4.8.1,113,612,792,1972,268,0,0,0,False,complete,pending,,not_certified
+4.8.1,114,612,792,2633,171,0,0,0,False,complete,pending,,not_certified
+4.8.1,115,612,792,2982,146,0,0,0,False,complete,pending,,not_certified
+4.8.1,116,612,792,2810,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,117,612,792,3066,35,0,0,0,False,complete,pending,,not_certified
+4.8.1,118,612,792,3216,53,0,0,0,False,complete,pending,,not_certified
+4.8.1,119,612,792,2295,233,0,0,0,False,complete,pending,,not_certified
+4.8.1,120,612,792,1862,335,0,0,0,False,complete,pending,,not_certified
+4.8.1,121,612,792,2893,90,0,0,0,False,complete,pending,,not_certified
+4.8.1,122,612,792,2393,232,0,0,0,False,complete,pending,,not_certified
+4.8.1,123,612,792,2437,78,0,0,0,False,complete,pending,,not_certified
+4.8.1,124,612,792,2591,99,0,0,0,False,complete,pending,,not_certified
+4.8.1,125,612,792,2896,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,126,612,792,2510,167,0,0,0,False,complete,pending,,not_certified
+4.8.1,127,612,792,2551,170,0,0,0,False,complete,pending,,not_certified
+4.8.1,128,612,792,2625,34,0,0,0,False,complete,pending,,not_certified
+4.8.1,129,612,792,2772,60,0,0,0,False,complete,reviewed,Equation (16) moved with its label; equation (15) legible.,not_certified
+4.8.1,130,612,792,2124,177,0,0,0,False,complete,reviewed,Equation (16) and label now together; short table not stranded.,not_certified
+4.8.1,131,612,792,2359,92,0,0,0,False,complete,reviewed,Four-row terminal-diagnostic table kept together; G.3 notation remains mixed.,not_certified
+4.8.1,132,612,792,2329,177,0,0,0,False,complete,pending,,not_certified
+4.8.1,133,612,792,3097,25,0,0,0,False,complete,pending,,not_certified
+4.8.1,134,612,792,2638,144,0,0,0,False,complete,pending,,not_certified
+4.8.1,135,612,792,3337,50,0,0,0,False,complete,pending,,not_certified
+4.8.1,136,612,792,3503,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,137,612,792,2993,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,138,612,792,3229,0,0,0,0,False,complete,reviewed,Reservation table continuation and access/eligibility history inspected.,not_certified
+4.8.1,139,612,792,3573,0,0,0,0,False,complete,reviewed,Pending investigator action clearly distinguished from author declarations.,not_certified
+4.8.1,140,612,792,4066,0,0,0,0,False,complete,reviewed,Historical archive and current candidate distinction begins here.,not_certified
+4.8.1,141,612,792,2872,0,0,0,0,False,complete,reviewed,Corrected current-version statement and archive relation inspected.,not_certified
+4.8.1,142,612,792,3000,0,0,0,0,False,complete,reviewed,Conditional/open status summary table inspected.,not_certified
+4.8.1,143,612,792,3353,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,144,612,792,2765,165,0,0,0,False,complete,pending,,not_certified
+4.8.1,145,612,792,2862,142,0,0,0,False,complete,pending,,not_certified
+4.8.1,146,612,792,3722,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,147,612,792,2525,410,0,0,0,False,complete,pending,,not_certified
+4.8.1,148,612,792,3032,253,0,0,0,False,complete,pending,,not_certified
+4.8.1,149,612,792,2215,160,0,0,0,False,complete,pending,,not_certified
+4.8.1,150,612,792,2484,512,0,0,0,False,complete,pending,,not_certified
+4.8.1,151,612,792,2315,480,0,0,0,False,complete,pending,,not_certified
+4.8.1,152,612,792,2730,406,0,0,0,False,complete,pending,,not_certified
+4.8.1,153,612,792,2428,393,0,0,0,False,complete,pending,,not_certified
+4.8.1,154,612,792,3189,258,0,0,0,False,complete,pending,,not_certified
+4.8.1,155,612,792,3787,13,0,0,0,False,complete,pending,,not_certified
+4.8.1,156,612,792,2405,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,157,612,792,2831,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,158,612,792,2902,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,159,612,792,3263,101,0,0,0,False,complete,pending,,not_certified
+4.8.1,160,612,792,3654,160,0,0,0,False,complete,pending,,not_certified
+4.8.1,161,612,792,2826,436,0,0,0,False,complete,pending,,not_certified
+4.8.1,162,612,792,3036,132,0,0,0,False,complete,pending,,not_certified
+4.8.1,163,612,792,3013,217,0,0,0,False,complete,reviewed,O.4 literal exponent notation remains an open issue.,not_certified
+4.8.1,164,612,792,3217,130,0,0,0,False,complete,pending,,not_certified
+4.8.1,165,612,792,2562,115,0,0,0,False,complete,pending,,not_certified
+4.8.1,166,612,792,3517,57,0,0,0,False,complete,pending,,not_certified
+4.8.1,167,612,792,3431,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,168,612,792,3608,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,169,612,792,3659,0,0,0,0,False,complete,reviewed,Current licensing reference inspected; legal review still pending.,not_certified
+4.8.1,170,612,792,1401,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,171,612,792,1155,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,172,612,792,1716,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,173,612,792,1563,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,174,612,792,1830,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,175,612,792,1429,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,176,612,792,1722,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,177,612,792,1737,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,178,612,792,1802,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,179,612,792,1606,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,180,612,792,1616,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,181,612,792,1749,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,182,612,792,1597,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,183,612,792,1813,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,184,612,792,1645,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,185,612,792,1552,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,186,612,792,1684,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,187,612,792,1872,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,188,612,792,1908,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,189,612,792,1622,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,190,612,792,1655,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,191,612,792,1604,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,192,612,792,1073,0,0,0,0,False,complete,pending,,not_certified
+4.8.1,193,612,792,104,0,0,0,0,True,complete,reviewed,Original header-only license final page preserved.,not_certified

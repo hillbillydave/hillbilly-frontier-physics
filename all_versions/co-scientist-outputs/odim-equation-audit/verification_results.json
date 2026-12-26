@@ -1,0 +1,772 @@
+{
+  "source_commit": "17d42ab6bdc7b8f73e602de9b0ddccfebcb70652",
+  "version_doi": "10.5281/zenodo.19393462",
+  "versions": {
+    "python": "3.14.4",
+    "sympy": "1.14.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1"
+  },
+  "sha256": {
+    "time_engine.py": "ea74266863a7ab4cebeaeab5a4edd396195a07ce38034dd79764724841fb49d3",
+    "stress_phase2.py": "0ece2429db05c23becf7e585ebd29a7f070e173cd1b5adf052b67d2cdda29ee5",
+    "cms_d0_odim_processed.csv": "703c83b6c01cdd2df4624a83485da8d1558e5effc7e4ed7aeefb8ac64a8732d5",
+    "time_engine_v2_output.csv": "4a19a23366d68cdff867e245ce9d2cc1959a627b3b09ee8933bdd632d2b172b1",
+    "metric_sweep_results.csv": "7ca5c41c5862c00a23554c092baeb9fab8328db42d954008f8f3c2f80a01ba34",
+    "mc_noise_stress_results.csv": "cd0137ae447e60c94c9e2a97986b6347b84da0c5c0efdc35299dba34baa2c68c",
+    "mc_metric_stress_results.csv": "91cecc3f579c2b688d002f139eeec4670fcdc156d14465e535e54ee2dcce3b65",
+    "cms_merged_datasets.csv": "f08e53da9e801e0c9133c29333270c238272ee427e951b679e4804b1d1534292",
+    "time.pdf": "5d23392cc3515459917829219d89b255da5b53e279aa63a1de4fe906272c0854"
+  },
+  "final_times": [
+    74.09855207721725,
+    12674.443519455548,
+    40071.8975709454
+  ],
+  "final_divergences": [
+    12600.34496737833,
+    39997.79901886819,
+    27397.454051489854
+  ],
+  "O2_uniform_metric_scaling": {
+    "baseline": 12674.443519455548,
+    "16g": 50697.77407782219
+  },
+  "exact_ambient": {
+    "polyline": [
+      51.92494931403296,
+      12671.992971681633,
+      40071.965136001614
+    ],
+    "endpoint_distance": [
+      19.050100519096777,
+      2268.384062949733,
+      7173.388260909017
+    ],
+    "O2_geodesic_quadrature": 2268.384062949733
+  },
+  "embedding_rank": 3,
+  "clocks": {
+    "experimental_final_index_measure": 1.6783000000000001,
+    "yield_final": 29.989045168635375,
+    "constant_sigma_unit_index_4_vs_8_segments": [
+      8.0,
+      16.0
+    ],
+    "constant_sigma_correct_measure_4_vs_8_segments": [
+      2.0,
+      2.0
+    ]
+  },
+  "time_second_difference": [
+    [
+      -0.8836795164348832,
+      -653.0559946058461,
+      -2063.603376849138
+    ],
+    [
+      -1.6831092750057728,
+      641.0134418532195,
+      2027.0606005051513
+    ],
+    [
+      -0.08654391216924573,
+      1742.4794585922418,
+      5510.211040622455
+    ],
+    [
+      24.332236603988655,
+      1432.6354721261478,
+      4523.8063673427605
+    ],
+    [
+      -23.279074917716397,
+      -3890.706997967427,
+      -12296.935550810917
+    ],
+    [
+      -0.9689235804826524,
+      512.8700849535671,
+      1621.8520999703542
+    ],
+    [
+      -0.01736003456898061,
+      1394.1453406861838,
+      4408.684021503312
+    ]
+  ],
+  "horizon_indices": [
+    [
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      5,
+      6,
+      7,
+      8
+    ]
+  ],
+  "local_angle_radians": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      2.320663119514809,
+      2.973879618861621,
+      2.858353423933507
+    ],
+    [
+      0.6639164628800704,
+      0.01814491629447928,
+      0.003970610518000636
+    ],
+    [
+      0.6509353985849047,
+      0.006630242674165162,
+      0.0014196102205856957
+    ],
+    [
+      2.245195224666668,
+      3.112794008112134,
+      3.1397453456077855
+    ],
+    [
+      2.5708268230217293,
+      3.133118508138112,
+      3.128767920268604
+    ],
+    [
+      0.6401402590964335,
+      0.0222558746558663,
+      0.0018334402008658814
+    ],
+    [
+      0.7213018002548085,
+      0.008189569385744397,
+      0.0012561953148359291
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "zero_tangent_return": 1.5707963267948966,
+  "reverse_final_times": [
+    699.095187347551,
+    12672.105165256244,
+    40166.419123482956
+  ],
+  "geodesics": {
+    "source_directed_graph_path": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8
+    ],
+    "source_graph_length": 6421.578231610481,
+    "source_straight_line_500": 2268.388899944554,
+    "source_straight_line_5000": 2268.3888492572905,
+    "relative_disagreement": 0.6467552339737425,
+    "exact_ambient_endpoint_O2": 2268.384062949733
+  },
+  "pairwise": {
+    "max_order_dependence": 2.0851537712333084,
+    "max_triangle_violation": [
+      2.0653934565341387,
+      5,
+      8,
+      4
+    ],
+    "classical_MDS_gram_eigenvalues": [
+      -5385.892452254928,
+      -24.18800757888211,
+      -0.1949286783666102,
+      -4.593343160599691e-10,
+      6.1630142331143345,
+      18.39399495083982,
+      3946.0723983131093,
+      27747.832816921255,
+      17565054.17118709
+    ],
+    "exact_distance_gram_eigenvalues": [
+      -6.274713427075804e-10,
+      -1.221002721013262e-10,
+      6.709946838749705e-10,
+      3.1404526177548063e-09,
+      0.007089892561498364,
+      12.427658283984549,
+      31.83384620850117,
+      27265.830845305758,
+      17561163.130099803
+    ]
+  },
+  "one_dimensional_refinement": [
+    [
+      1,
+      0.9999999999995
+    ],
+    [
+      2,
+      0.8333333333330093
+    ],
+    [
+      10,
+      0.7187714031752174
+    ],
+    [
+      100,
+      0.6956534304816346
+    ],
+    [
+      1000,
+      0.6933972430597497
+    ],
+    [
+      10000,
+      0.6931721811847578
+    ]
+  ],
+  "original_coordinate_polyline_integrals": [
+    54.64504272712827,
+    12672.05927206111,
+    40072.399750509605
+  ],
+  "O2_sensitivity": {
+    "dT_da": 0.1296532022064317,
+    "dT_db": 0.002462921350565235,
+    "curvature_share_of_total_squared_segment_lengths": 0.9984999016143334
+  },
+  "metric_sweep": [
+    {
+      "a": 5,
+      "b": 2.5,
+      "time": 12672.479889673814
+    },
+    {
+      "a": 10,
+      "b": 5,
+      "time": 12673.134512918296
+    },
+    {
+      "a": 20,
+      "b": 10,
+      "time": 12674.443519455548
+    },
+    {
+      "a": 40,
+      "b": 20,
+      "time": 12677.060573553927
+    },
+    {
+      "a": 80,
+      "b": 40,
+      "time": 12682.29085247662
+    }
+  ],
+  "archived_random_metric_sweep": {
+    "stored_time_unique": 1,
+    "recomputed_min": 12672.560995424778,
+    "recomputed_max": 12682.115998238058
+  },
+  "noise": {
+    "runs": 200,
+    "seed": 20261117,
+    "frozen_features": {
+      "std": [
+        0.005836047079433671,
+        0.00026352171598243666,
+        0.0003615254805260958
+      ],
+      "max_abs_change": [
+        0.022414068977440138,
+        0.0011008004439645447,
+        0.002049886927125044
+      ],
+      "max_relative_change": [
+        0.00030248997246373754,
+        8.685197450120086e-08,
+        5.115522472287637e-08
+      ]
+    },
+    "recomputed_features": {
+      "std": [
+        0.4878420183664723,
+        1.9393402331283338,
+        6.135340709763303
+      ],
+      "max_abs_change": [
+        2.009984941645868,
+        8.01774629900865,
+        25.348485127149615
+      ],
+      "max_relative_change": [
+        0.02712583289820958,
+        0.0006325915837410712,
+        0.0006325751128273271
+      ]
+    },
+    "consistent_horizon_count_min": [
+      4,
+      4,
+      4
+    ],
+    "consistent_horizon_count_max": [
+      4,
+      4,
+      4
+    ],
+    "archive_max_abs_change": [
+      0.02321453927146422,
+      0.0010887687367358012,
+      0.0014774770606891252
+    ]
+  },
+  "merge": {
+    "archived_rows": 9,
+    "true_concatenation_final_times": [
+      3361.1837079330226,
+      27617.26482496049,
+      89155.90632828679
+    ]
+  },
+  "O3_O2_ratio": 3.161629740148683,
+  "checks": [
+    {
+      "test": "E3: all 27 stored accumulated times reproduced",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "all source metric diagonals positive on all nine rows",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "E3 diagonal expansion",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "metric scaling has square-root factor",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "O2 partial derivative in a",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "all data: 16g yields 4T",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "zero displacement produces zero time increment",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "asinh transformation squares to g",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "Christoffel sign and factor",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "exact transformed geodesic satisfies ODE",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "unregularized endpoint distance logarithmic limit",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "transform round trip",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "exact ambient endpoint bounded by exact polyline",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "O2 exact ambient geodesic independently integrated",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "embedding Jacobian has identity block and rank three",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "C and Pi exactly dependent",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback is symmetric",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 0",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 0",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 0",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 1",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 1",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 1",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 2",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 2",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 2",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 3",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 3",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 3",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 4",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 4",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 4",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 5",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 5",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 5",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 6",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 6",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 6",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 7",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 7",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 7",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 8",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 8",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "pullback eigenvalues positive: row 8",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "processed features reproduce source formulas",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "q mapping reproduces processed data",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "x mapping reproduces processed data",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "E6 equals consecutive segment difference",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "second difference factor h squared and 1/12 correction",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "second derivative not invariant under s=u squared",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "numerical E6 telescoping identity",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "nonuniform correction exact on a quadratic",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "stored experimental clock reproduced",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "stored yield clock reproduced",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "yield clock blind to a pure x displacement",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "constant yield integral is subdivision invariant with ds",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "unit-index yield sum doubles under subdivision",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "reported final four horizon rows reproduced",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "printed horizon degeneracy: all equal triggers all rows",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "zero guard corrects equal-observer edge case",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "proportional observers exactly reconciled by clock rescaling",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "horizon classification uses future endpoint",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "archived turning angles reproduce",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "zero tangent bug gives pi over two",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "data demonstrates finite-step time reversal asymmetry",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "left endpoint rule converges under refinement",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "reported source discrete and continuous lengths disagree",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "MDS pairwise construction is order dependent",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "original-coordinate polyline lengths exceed ambient segment geodesic sums",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "archived deterministic sweep exactly repeats O2 totals",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "actual deterministic sweep is strictly increasing",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "archived random weights are distinct",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "archived random metric outputs are constant",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "recomputed random weight outputs are not constant",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "stored merged table is only nine rows",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "stored merge equals original numerically",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "true concatenation obeys twice path plus return bridge",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "epsilon must transform with coordinate squared",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "finite regulator gives finite origin metric",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "positive-coordinate unregularized metric limit",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "zero-to-positive exact distance diverges as regulator vanishes",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "derived kappa at large q fixed x: logarithmic growth",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "App F time component negative for positive Pi E",
+      "pass": true,
+      "evidence": null
+    },
+    {
+      "test": "conditional lapse uses square root",
+      "pass": true,
+      "evidence": null
+    }
+  ],
+  "check_count": 84,
+  "all_checks_pass": true
+}

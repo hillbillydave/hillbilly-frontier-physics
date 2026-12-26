@@ -1,0 +1,129 @@
+{
+  "revision": "1.1",
+  "scope": "Formal and numerical checks only; not physical validation",
+  "check_count": 20,
+  "checks": {
+    "Gaussian_mean_information": true,
+    "flat_static_energy_reduction": true,
+    "nonunit_lapse_changes_reduction": true,
+    "field_dependent_lapse_adds_variation": true,
+    "time_varying_source_work_sign": true,
+    "fixed_source_gradient_dissipation": true,
+    "chain_rule_with_drift": true,
+    "full_QSTF_chain_rule": true,
+    "Part_II_exact_variation_Pi": true,
+    "Part_II_exact_variation_E": true,
+    "Part_II_exact_variation_M": true,
+    "Part_II_gradient_indefinite": true,
+    "unchanged_appendix_history_Gaussian": true,
+    "terminal_time_consistency_Gaussian": true,
+    "unchanged_appendix_history_PowerLaw": true,
+    "terminal_time_consistency_PowerLaw": true,
+    "unchanged_appendix_history_Exponential": true,
+    "terminal_time_consistency_Exponential": true,
+    "unchanged_appendix_history_Flat": true,
+    "terminal_time_consistency_Flat": true
+  },
+  "Part_III_appendix_terminal_diagnostics": [
+    {
+      "observer": "Gaussian",
+      "last_logged": {
+        "time": 5.0,
+        "C0": 0.9978808179892115,
+        "C1": 0.045640534960455045,
+        "energy": 0.009820055763225585,
+        "maxdev": 0.017793521270622392,
+        "minE": 0.9972794042633412
+      },
+      "terminal": {
+        "time": 5.001,
+        "C0": 0.997880700917928,
+        "C1": 0.04564309294397099,
+        "energy": 0.00982002999733828,
+        "maxdev": 0.017793178319623015,
+        "minE": 0.9972799288625092
+      }
+    },
+    {
+      "observer": "PowerLaw",
+      "last_logged": {
+        "time": 5.0,
+        "C0": 0.9998444877555538,
+        "C1": 0.004290338056244625,
+        "energy": 0.00028327535154868723,
+        "maxdev": 0.025394725271572494,
+        "minE": 0.9972794042633412
+      },
+      "terminal": {
+        "time": 5.001,
+        "C0": 0.9998445072468434,
+        "C1": 0.0042900118320625255,
+        "energy": 0.00028322410592118724,
+        "maxdev": 0.025396129400559797,
+        "minE": 0.9972799288625092
+      }
+    },
+    {
+      "observer": "Exponential",
+      "last_logged": {
+        "time": 5.0,
+        "C0": 0.9978953385672222,
+        "C1": 0.06948345582558539,
+        "energy": 0.018526112102230353,
+        "maxdev": 0.020436073450332604,
+        "minE": 0.9972794042633412
+      },
+      "terminal": {
+        "time": 5.001,
+        "C0": 0.9978952246950272,
+        "C1": 0.06948760695014464,
+        "energy": 0.01852601121368431,
+        "maxdev": 0.02043612407999107,
+        "minE": 0.9972799288625092
+      }
+    },
+    {
+      "observer": "Flat",
+      "last_logged": {
+        "time": 1.4000000000000001,
+        "C0": 0.9997523593671354,
+        "C1": 0.005097091780384993,
+        "energy": 0.001253354386001796,
+        "maxdev": 0.014661763604224776,
+        "minE": 0.9944053685050264
+      },
+      "terminal": {
+        "time": 1.5010000000000001,
+        "C0": 0.9997604350166213,
+        "C1": 0.004931172253036536,
+        "energy": 0.001162873342841264,
+        "maxdev": 0.014118392273382074,
+        "minE": 0.994520745884044
+      }
+    }
+  ],
+  "repair_core_sha256": "91215a688a69e7b9c309c41cba7d424293be96bb806940ccb8a6045035d59d60",
+  "manuscript_sha256": "52c07b11dc015e4539bccd0e010e524605a9a1235e7ad2a29bf1ef0d5bd3a2a9",
+  "verification_script_sha256": "64f364347f1d7b2a4bf069647c725c04c972d54306857a917877e0a968db45f8",
+  "versions": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.4",
+    "sympy": "1.14.0"
+  },
+  "limits": [
+    "Existing 44-check notebook is a prior verification record, not replaced by this supplement.",
+    "Formal radial host is on a fixed background; coupling the lapse or observer source needs further variations.",
+    "QSTF information-distance statistic is optional and is not the observed residual by definition.",
+    "Terminal coefficients are from the legacy appendix operator, not the conservative replacement."
+  ],
+  "regression_rerun": {
+    "core_40": {
+      "success": true,
+      "log": "........................................\n----------------------------------------------------------------------\nRan 40 tests in 0.032s\n\nOK\n"
+    },
+    "CMS_56": {
+      "success": true,
+      "log": "........................................................\n----------------------------------------------------------------------\nRan 56 tests in 1.552s\n\nOK\n"
+    }
+  }
+}

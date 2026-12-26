@@ -1,0 +1,14 @@
+{
+  "sections_checked": 269,
+  "required_fields": [
+    "Assumptions",
+    "Definitions",
+    "Theorem Statement",
+    "Proof or Proof Obligation",
+    "Success Criteria",
+    "Failure Criteria",
+    "Current Status"
+  ],
+  "missing": [],
+  "all_sections_have_seven_fields": true
+}

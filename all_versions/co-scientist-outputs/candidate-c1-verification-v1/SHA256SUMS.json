@@ -1,0 +1,21 @@
+{
+  "README.md": "d2f4df653c62c0be6cbca3d6acc471280fe9f40b100367be3c0b5b9383776e1c",
+  "verification_report.md": "7d2ed25add52b5e82fa9dea796989f5f05ee4d8478e556371c4715931aeb804b",
+  "corrected_specification.md": "766bb9988edeef532f1cee974341ccc9f59528fc3216ff25533b998d8aafdc32",
+  "requirements-observed.txt": "983665a6331eda07ab1f4b23ef92d66f4b024c27b360ee0e7420511ef3b28c64",
+  "frozen_computational_inputs.json": "c63ba2f049b69406214d11edfeea24bb8ed758ead0c8abf9502eb58a38b2c4ca",
+  "computational_lock.json": "13109d5acbf4c6ac169f73ba321d43655fb427ff824e8e23fffc0e9fd3d1c471",
+  "results.json": "64974c3743114c4608a643c02e6de96bdf53fd723a422f749f7cc72921ffe1dd",
+  "verification_checks.json": "e6b69eb9329939646b02d83f8049b167387d853d52ecedf626b5fc8a0a09b5bf",
+  "covariance_results.csv": "2067cff77879f8b001864181ba9b425ab5ed6fa2ab9ef7550988231f6fd007de",
+  "homogeneous_3L_results.csv": "60963dffbdeee6260c58c6c1ed5e96e963b2f0336b3debee7bbb819764dfd36e",
+  "synthetic_3x3_results.csv": "608a03f00be7d325b1d1674502f7e93f01f478e3c680ba258115d6702e002db5",
+  "smearing_ranges.csv": "5c1778e2dfa27343933d16cf7236dcfc46eec2b367d1e48e188973d82b2793d7",
+  "supplied_claims_comparison.csv": "edbc8e97713617c8d6528a3327fdcf6fbe640f3706a348ea57d31f6582483fd3",
+  "overdamped_results.csv": "117e513cc31858d49f6f7bdea1bf8ec3ca4fc24657d788f284e2b75398e56445",
+  "overdamped_timeseries.csv": "bbf402dd4d0a2927a3d750c9dc753be0739c86b041d37a62f353b0e03c7dba86",
+  "scripts/run_verification.py": "f4e70c426f747cbd6f825784ee16ea619d7a5a2f46b68c6864bb083d4a007279",
+  "expected/results.json": "64974c3743114c4608a643c02e6de96bdf53fd723a422f749f7cc72921ffe1dd",
+  "licensing_context/LICENSE_IBPUL-X.1_original.pdf": "ece1ccfe9064cde501091d69e9d63ad9b87a86b20a8a912c909ada946a1d2e29",
+  "licensing_context/RIGHTS_NOTICE_v4.8.1.md": "ef191e4b94527a64dd041d2d7c5e6faa9ac9f7a1c322a9c2e0913ca1e5e38ac5"
+}

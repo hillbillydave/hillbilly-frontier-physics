@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-11-18T07:12:49.775177+00:00",
+  "included_project_paths": 236,
+  "source_root_policy": [
+    "co-scientist-outputs excluding current destination, skill state and caches",
+    "available apps source excluding built/cached/runtime output",
+    "single original gravity PDF at its provenance path"
+  ],
+  "excluded": [
+    {
+      "path": "co-scientist-outputs/hillbilly-uncertainty/reproducibility_bundle.zip",
+      "reason": "All 18 members byte-identical to included unpacked files; duplicate container omitted."
+    }
+  ],
+  "excluded_by_policy": [
+    "uploads and other raw/private roots",
+    "reserved PPTA measurement bodies",
+    "all profile metadata except the single source PDF",
+    "node_modules, .git, __pycache__, build outputs and runtime slots"
+  ],
+  "available_code_note": "Includes surviving research code and notebooks; not recovery of missing historical UI or a standalone Co-scientist service export.",
+  "reserved_bodies_included": false
+}

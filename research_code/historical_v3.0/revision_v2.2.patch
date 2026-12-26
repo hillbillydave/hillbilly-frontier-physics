@@ -1,0 +1,110 @@
+--- v2.1/full_paper.md
++++ v2.2/full_paper.md
+@@ -1,16 +1,16 @@
+-# Hillbilly Frontier Physics: A Unified Research Framework, Mathematical Reconstruction, and Controlled Informational Response
++# The Hillbilly Frontier Physics Framework: Mathematical Reconstruction and Controlled Informational Response
+ 
+ **Author and Framework Developer: David E. Blackwell**  
+ Hillbilly Storm Chasers Research Division  
+ ORCID: 0009-0001-8447-9113
+ 
+-**Full working manuscript · 19 November 2026 · Version 2.1**
+-
+-*Single-author working manuscript. David E. Blackwell is the author and developer of the Unified Frontier Framework and its associated ODIM-based research program. Formal source credits and tool-use disclosure are stated separately below. Funding and competing-interest statements require author completion before submission. One framework is presented with distinct evidentiary layers; no established unified physical mechanism is claimed.*
++**Full working manuscript · 19 November 2026 · Version 2.2**
++
++*Single-author working manuscript. David E. Blackwell is the author and developer of the Hillbilly Frontier Physics Framework and its associated ODIM-based research program. Formal source credits and tool-use disclosure are stated separately below. Funding and competing-interest statements require author completion before submission. One framework is presented with distinct evidentiary layers; no established unified physical mechanism is claimed.*
+ 
+ ## Abstract
+ 
+-Observer-dependent information geometry can be defined operationally without identifying it with physical spacetime. This manuscript consolidates the ODIM, ODIM-U, QSTF, Foundry and Hillbilly Frontier research program from its internal source examinations through a source-responsive many-state reduction benchmark. A version-resolved register of 29 publication records anchors repairs to transformations, rate-coordinate identities, radial variations and computational implementations. The original nonminimal scalar/gravity sector yields checked bulk equations and a conditional mass-normalized Yukawa branch for an independent scalar; it does not yet solve the joint state–metric–reference theory. Relative entropy is quadratic at equal states, motivating a smooth signed modular-energy coordinate rather than a square-root prescription. Exact two-level thermal calculations separate population response from coherence and reveal the importance of the reference protocol. For many states, a Gibbs information projection gives an exact entropy decomposition, while an adjoint-generator criterion characterizes exact observable closure. Fixed-rate diagonal driving is source-blind. Source-dependent thermal-reset rates instead produce a nonzero susceptibility and an exactly closed scalar response. State reduction remains conditional: the inherited source coupling has a weak-static-source transverse-to-reduced entropy ratio near 48.778, whereas an energy-aligned coupling admits an all-history certificate below an illustrative 1% tolerance on a declared weak one-sided domain. Earlier collider, galaxy, resonance, optical and warp calculations remain within their tested scopes. A frozen QSTF workflow reproduces 728 exploratory sensitivity ratios with 76 regression tests; a reserved 13-source archival cohort remains unconfirmed and its measurement bodies are excluded from the accompanying archive. The result is a full mathematical and computational research checkpoint with reproducible source code, explicit counterexamples and unresolved physical matching conditions—not a derivation of gravity from information or an observational validation of the unified program.
++Observer-dependent information geometry can be defined operationally without identifying it with physical spacetime. Within the Hillbilly Frontier Physics Framework, this manuscript consolidates the ODIM, ODIM-U, QSTF, Foundry and Hillbilly Frontier research program from its internal source examinations through a source-responsive many-state reduction benchmark. A version-resolved register of 29 publication records anchors repairs to transformations, rate-coordinate identities, radial variations and computational implementations. The original nonminimal scalar/gravity sector yields checked bulk equations and a conditional mass-normalized Yukawa branch for an independent scalar; it does not yet solve the joint state–metric–reference theory. Relative entropy is quadratic at equal states, motivating a smooth signed modular-energy coordinate rather than a square-root prescription. Exact two-level thermal calculations separate population response from coherence and reveal the importance of the reference protocol. For many states, a Gibbs information projection gives an exact entropy decomposition, while an adjoint-generator criterion characterizes exact observable closure. Fixed-rate diagonal driving is source-blind. Source-dependent thermal-reset rates instead produce a nonzero susceptibility and an exactly closed scalar response. State reduction remains conditional: the inherited source coupling has a weak-static-source transverse-to-reduced entropy ratio near 48.778, whereas an energy-aligned coupling admits an all-history certificate below an illustrative 1% tolerance on a declared weak one-sided domain. Earlier collider, galaxy, resonance, optical and warp calculations remain within their tested scopes. A frozen QSTF workflow reproduces 728 exploratory sensitivity ratios with 76 regression tests; a reserved 13-source archival cohort remains unconfirmed and its measurement bodies are excluded from the accompanying archive. The result is a full mathematical and computational research checkpoint with reproducible source code, explicit counterexamples and unresolved physical matching conditions—not a derivation of gravity from information or an observational validation of the unified program.
+ 
+ **Keywords:** information geometry; relative entropy; modular energy; GKSL dynamics; observable closure; scalar–tensor models; reproducibility; Hillbilly Frontier Physics.
+ 
+@@ -18,13 +18,38 @@
+ 
+ ## 1. Introduction
+ 
+-### 1.1. Authorship and development history
+-
+-The Unified Frontier Framework and its associated ODIM-based research program were developed by David E. Blackwell. The results presented in this manuscript reflect the framework's continuing internal development process, including benchmark studies, mathematical verification, theorem refinement, counterexample analysis, model revision, and identification of unresolved assumptions. All adopted definitions, benchmark selections, theorem statements, interpretations, and conclusions are the responsibility of the author.
++### 1.1. The Hillbilly Frontier Physics Framework
++
++The Hillbilly Frontier Physics Framework is the overarching research program developed by David E. Blackwell. It serves as a unified conceptual and mathematical structure for exploring observer-dependent information geometry, informational state reduction, emergent temporal frameworks, foundational physics, gravity-inspired models, advanced spacetime concepts, and associated benchmark investigations.
++
++Within this framework, individual theories, benchmark studies, reduction theorems, simulation programs, and exploratory physical models are treated as interconnected components of a broader research architecture rather than as isolated theories.
++
++Current framework components include:
++
++- The Observer-Dependent Information Metric (ODIM) program.
++- The Quiet Scalar Time Framework (QSTF).
++- The Hillbilly TOE Foundry.
++- Observable-Reduction and Information-Geometry benchmark programs.
++- Modular-energy closure investigations.
++- Source-selection and response-law studies.
++- Holagraph information architectures.
++- Warp and resonance benchmark research.
++- Related mathematical, computational, and physical-development projects.
++
++The purpose of the Hillbilly Frontier Physics Framework is not to assume a final unified theory has already been achieved. Rather, it provides a structured environment in which candidate mathematical constructions, benchmark models, reduction theorems, counterexamples, simulations, and physical hypotheses can be developed, tested, revised, accepted, or rejected according to their mathematical consistency and explanatory value.
++
++This manuscript represents one component of that broader framework and should be interpreted as a contribution to the continuing development of the Hillbilly Frontier Physics research program.
++
++**Framework Developer: David E. Blackwell.**
++
++
++### 1.2. Authorship and development history
++
++The Hillbilly Frontier Physics Framework and its associated ODIM-based research program were developed by David E. Blackwell. The results presented in this manuscript reflect the framework's continuing internal development process, including benchmark studies, mathematical verification, theorem refinement, counterexample analysis, model revision, and identification of unresolved assumptions. All adopted definitions, benchmark selections, theorem statements, interpretations, and conclusions are the responsibility of the author.
+ 
+ The closure architecture, benchmark sequence, theorem roadmap and selection of adopted mathematical structures form part of this single-author research program. Proposed constructions, successful and failed derivations, counterexamples, mathematical corrections, open problems and future theorem targets are presented as stages of that internal development. The framework architecture, research direction, accepted assumptions and final interpretations remain under the author's direction and responsibility. Established mathematical results and specifically credited source studies retain their citations; those credits do not imply shared development of the framework architecture.
+ 
+-### 1.2. Scope and organization
++### 1.3. Scope and organization
+ 
+ 
+ 
+@@ -2383,7 +2408,7 @@
+ 
+ The five recent verifiers contain 31 gravity, 40 thermal, 28 T2, 33 fixed-rate many-state and 30 source-dependent checks. These are separate component records, not independent evidence units or a pooled physical-validation score. The final archive also carries the historical 44-check cross-paper record, 40-test shared core, 56-test CMS package, 20-check bridge record, 76-test QSTF workflow and 18 cohort-record checks. A passing counterexample check verifies a negative conclusion.
+ 
+-All ten selected commands completed successfully in the isolated rerun recorded on 18 November 2026. The present 19 November revision changes authorship and narrative prose, not the mathematical models or executable research code. Their exact commands, component check counts, exit statuses and logs are recorded in `reproduction_report.json`. Those runs use a temporary extracted copy to preserve the historical records in the workspace. The large galaxy stress ensembles, all legacy application simulations and the original long GPU calculation are not silently claimed to have been rerun. The archive integrity manifest hashes every payload member before execution; scientific verifiers may intentionally rewrite their result JSON files in a reproduced copy.
++All ten selected commands completed successfully in the isolated rerun recorded on 18 November 2026. The 19 November editorial revisions clarify authorship, framework scope and narrative prose, not the mathematical models or executable research code. Their exact commands, component check counts, exit statuses and logs are recorded in `reproduction_report.json`. Those runs use a temporary extracted copy to preserve the historical records in the workspace. The large galaxy stress ensembles, all legacy application simulations and the original long GPU calculation are not silently claimed to have been rerun. The archive integrity manifest hashes every payload member before execution; scientific verifiers may intentionally rewrite their result JSON files in a reproduced copy.
+ 
+ The original papers and long sources retain their recorded coverage limitations. Some bibliographic/priority and source-data provenance questions are unfinished. No author declaration is supplied by this draft, and no new public deposit or DOI is created. Full code means the available research code and notebooks, not third-party installed packages or the Co-scientist hosting service. Three historical app directories contain only dependency records in the current workspace; their missing UI sources are not reconstructed or represented as recovered. The available warp numerical solver is standalone, while its front end still relies on the host components noted in the archive guide.
+ 
+@@ -2405,7 +2430,7 @@
+ 
+ ## 20. Conclusion
+ 
+-This full working draft consolidates the ODIM/ODIM-U, QSTF, Foundry and Hillbilly Frontier program from its internal source examinations through source-dependent many-state response. It records completed mathematical repairs and executable checks alongside the claims that failed and the physical identifications that remain unresolved.
++This manuscript records one component of the continuing Hillbilly Frontier Physics Framework and consolidates the ODIM/ODIM-U, QSTF, Foundry and Hillbilly Frontier program from its internal source examinations through source-dependent many-state response. It records completed mathematical repairs and executable checks alongside the claims that failed and the physical identifications that remain unresolved.
+ 
+ The new informational result is an observable-closure theorem with a geometric entropy certificate and explicit prediction-error control. Source-dependent thermal rates can make the modular-energy coordinate responsive while retaining exact closure. A declared aligned weak-source regime has a uniform relative-state-error bound, whereas the inherited unaligned coupling fails that stronger interpretation even for weak static forcing.
+ 
+@@ -2415,13 +2440,13 @@
+ 
+ ## Authorship, development history, tool use and declarations
+ 
+-**Author and Framework Developer: David E. Blackwell.** The Unified Frontier Framework, ODIM program, closure architecture, benchmark sequence and theorem roadmap are the author's research program. Selection and adoption of definitions, mathematical structures, benchmark models, assumptions, theorem formulations, interpretations and conclusions are the author's responsibility. Mathematical testing, criticism, correction and revision in this manuscript describe the framework's internal development, not external authorship or co-development of its architecture.
++**Author and Framework Developer: David E. Blackwell.** The Hillbilly Frontier Physics Framework, ODIM program, closure architecture, benchmark sequence and theorem roadmap are the author's research program. Selection and adoption of definitions, mathematical structures, benchmark models, assumptions, theorem formulations, interpretations and conclusions are the author's responsibility. Mathematical testing, criticism, correction and revision in this manuscript describe the framework's internal development, not external authorship or co-development of its architecture.
+ 
+ **Development record.** The manuscript records proposed constructions, successful derivations, failed derivations, counterexamples, benchmark studies, theorem refinements, mathematical corrections, open problems and future theorem targets. A rejected construction is retained where it explains a limitation or motivates an adopted theorem. The developmental stages are described through their mathematical results and stated limitations.
+ 
+ **Computational and editorial tool use.** Academia Co-scientist was used as an AI-assisted computational and editorial tool for source comparison, working mathematical formulations, code generation, computational checks, metadata-based cohort preparation and text preparation. Tool outputs were working materials; their selection, adoption, verification and interpretation are the author's responsibility. The tool is not an author or framework developer. The author remains responsible for checking the mathematics, citations and code before submission. This disclosure is not an investigator exposure declaration.
+ 
+-**Source-specific attribution.** The specifically cited resonance and three-dimensional field studies retain their source-level credits to Ian Beardsley [W01,W02]. Those credits do not imply coauthorship of this manuscript, shared ownership of the framework architecture or co-development of the Unified Frontier Framework. Established mathematical methods and primary datasets retain their original references and notices.
++**Source-specific attribution.** The specifically cited resonance and three-dimensional field studies retain their source-level credits to Ian Beardsley [W01,W02]. Those credits do not imply coauthorship of this manuscript, shared ownership of the framework architecture or co-development of the Hillbilly Frontier Physics Framework. Established mathematical methods and primary datasets retain their original references and notices.
+ 
+ **Funding and competing interests.** Final author-supplied statements are required before submission; none are invented here.
+ 
+@@ -2451,7 +2476,7 @@
+ | Galaxy uncertainty source and all draws | `co-scientist-outputs/hillbilly-uncertainty/` |
+ | Warp solver and available UI source | `apps/refineYourWarpBubbleModel/` |
+ 
+-The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated through the Word/LibreOffice pipeline; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 2.1 manuscript.
++The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated through the Word/LibreOffice pipeline; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 2.2 manuscript.
+ 
+ The 26 reserved measurement bodies are excluded; access declarations remain unsigned. No automatic command is supplied that unblinds those bodies or runs a confirmatory forecast.
+ 

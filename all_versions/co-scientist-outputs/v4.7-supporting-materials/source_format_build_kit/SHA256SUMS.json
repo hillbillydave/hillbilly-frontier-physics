@@ -1,0 +1,11 @@
+{
+  "LICENSE_PENDING.md": "6a57d161947e780d120963a36c6f8052153a60ed98d595011fe0de6aae1cad86",
+  "README.md": "5e038e91d2eea733701f6f86236fa66ee8166e58b04facb3110da499ffcc1aaf",
+  "full_paper.md": "d1b3a7ea053386229f134d5c6550287221ad4a44f4cede89a70f026702933517",
+  "package.json": "836538c5efb47705b7d995818dab5ccce03aec130a8d9ea400d2f647c10cdc7c",
+  "requirements-observed.txt": "547dbd8847f2c05c8c25ee63eb62eac3994d86fc736c3fd57d7eaac147acbf2b",
+  "scripts/build_documents.py": "f5f568d21affd1bdb3ec658ac5d8acea171aea0f9b76807df8b5c4c363aecf19",
+  "scripts/make_reference.cjs": "4cf8a3194f47e2464c1e9fa05bf61baaa975e37550a8567ae27c6dd572d240e5",
+  "scripts/render_math.cjs": "521bb4339b616d8685c781426fba602b5831e09c6bd0ba609d4e4c6a83a2e53f",
+  "scripts/render_pdf.py": "b8860aca763ebb68088845a8cd7c334c287370df42b02eee3ad8c01e63c46a2d"
+}

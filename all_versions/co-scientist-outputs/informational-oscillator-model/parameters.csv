@@ -1,0 +1,22 @@
+parameter,value,units,status,source_detail,source_url
+tau0,1.0,s,"Paper choice, not a measured universal constant",Section 2.1; Eq. 4,https://doi.org/10.5281/zenodo.19864167
+omega0,6.283185307179586,rad/s,Derived from chosen tau0,"Eq. 4; f0=1 Hz, not 2pi Hz",https://doi.org/10.5281/zenodo.19864167
+A_R,0.01,coordinate units,Paper example,Appendix B.3-B.4; units unresolved,https://doi.org/10.5281/zenodo.19864167
+A_B,0.005,coordinate units,Paper example,Appendix B.3-B.5; units unresolved,https://doi.org/10.5281/zenodo.19864167
+phase_B_minus_R,-90.0,deg,Paper example,cosine radius; sine bubble coordinate,https://doi.org/10.5281/zenodo.19864167
+h,6.62607015e-34,J s,Exact SI constant,NIST 2022 CODATA,https://physics.nist.gov/cgi-bin/cuu/Value?h
+c,299792458.0,m/s,Exact SI constant,NIST 2022 CODATA,https://physics.nist.gov/cgi-bin/cuu/Value?c
+Fn_equation_1,2.2102190943042335e-42,N,Audit only; excluded from dynamics,Eq. 1 differs from abstract hc/tau0^2,https://doi.org/10.5281/zenodo.19864167
+Fn_over_omega0_squared,5.598550368595018e-44,kg m,Audit only; not an inferred mass,Does not determine ell and effective mass separately,https://doi.org/10.5281/zenodo.19864167
+zeta_selected,0.04282649945814525,dimensionless,Assumed tunable loss; optimized,Search range .001-.3; standard viscous damping form,https://phys.libretexts.org/Bookshelves/Classical_Mechanics/Classical_Mechanics_(Dourmashkin)/23%3A_Simple_Harmonic_Motion/23.06%3A_Forced_Damped_Oscillator
+f_drive_selected,1.0020395033302576,Hz,Assumed drive; optimized,Search range .95-1.05; sinusoidal generalized drive,https://phys.libretexts.org/Bookshelves/Classical_Mechanics/Classical_Mechanics_(Dourmashkin)/23%3A_Simple_Harmonic_Motion/23.06%3A_Forced_Damped_Oscillator
+a_selected,0.09013408131571188,dimensionless,Optimized normalized generalized drive,RHS = omega0^2 A_j a cos(omega_d t+phi_j),This analysis
+frequency_uncertainty,0.02,fraction,Assumed bounded uncertainty,Natural frequency .98-1.02 Hz; not a confidence interval,This analysis
+amplitude_tolerance,0.05,fraction,Assumed design requirement,Steady amplitude within ±5% of Appendix B targets,This analysis
+settling_time,20.0,s,Assumed design requirement,Transient envelope <=2% of target at t>=20 s,This analysis
+transient_tolerance,0.02,fraction of target,Assumed design requirement,Separate from steady-state amplitude error,This analysis
+eta_baseline,0.0,dimensionless,Uncalibrated; zero in search,Duffing term omega_j^2 eta x_j^3; Appendix B.9 structure,https://doi.org/10.5281/zenodo.19864167
+eta_stress,0.2,dimensionless,Assumed stress test,Cubic/linear force ratio .2 at x=1; not paper estimate,This analysis
+epsilon_stress,0.05,dimensionless,Assumed stress test,Positive spring coupling omega0^2 epsilon(x_j-x_k),This analysis
+t_end,40.0,s,Numerical choice,0.005 s output spacing; DOP853 max internal step .05 s,This analysis
+rtol,1e-09,dimensionless,Numerical choice,DOP853 atol=1e-11; tightened rerun in checks,This analysis

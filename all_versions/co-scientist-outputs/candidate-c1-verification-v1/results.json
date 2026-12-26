@@ -1,0 +1,545 @@
+{
+  "computational_lock": {
+    "inputs_sha256": "c63ba2f049b69406214d11edfeea24bb8ed758ead0c8abf9502eb58a38b2c4ca",
+    "timestamp_utc": "2026-11-20T05:00:34+00:00",
+    "purpose": "Fix deterministic computational settings before evaluation; not investigator sign-off, scientific registration or author approval of corrections."
+  },
+  "reference_probabilities": [
+    0.6652409557748218,
+    0.24472847105479764,
+    0.09003057317038046
+  ],
+  "homogeneous_energy_mean": 0.9247896173955585,
+  "synthetic_energy_mean": 1.4247896173955585,
+  "homogeneous_channel_Gram": [
+    [
+      0.4244045446892544,
+      -0.4244045446892544,
+      0.0
+    ],
+    [
+      -0.4244045446892544,
+      3.8231264249426635,
+      1.1329072934178033
+    ],
+    [
+      0.0,
+      1.1329072934178033,
+      0.37763576447260105
+    ]
+  ],
+  "homogeneous_Gram_rank": 2,
+  "homogeneous_results": [
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "energy",
+      "coefficients": "[1, 0, 0]",
+      "raw_r2": 1.0,
+      "projected_r2": 1.0000000000000002,
+      "retained_fraction": 1.000000000000008,
+      "discarded_fraction": -7.993605777301127e-15,
+      "a": 1.0,
+      "raw_variance": 0.4244045446892544,
+      "projected_variance": 0.4244045446892578,
+      "orthogonal_variance": 0.0,
+      "eta_geometry": 0.0,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.0,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "trace",
+      "coefficients": "[0, 1, 0]",
+      "raw_r2": 0.11100981173951614,
+      "projected_r2": 1.0000000000000002,
+      "retained_fraction": 0.11100981173951702,
+      "discarded_fraction": 0.8889901882604829,
+      "a": -1.0,
+      "raw_variance": 3.8231264249426635,
+      "projected_variance": 0.4244045446892578,
+      "orthogonal_variance": 3.39872188025341,
+      "eta_geometry": 8.00821273660471,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 5.999999999999998,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "mixed",
+      "coefficients": "[1, 0.25, 0.5]",
+      "raw_r2": 0.2880457612129053,
+      "projected_r2": 1.0000000000000002,
+      "retained_fraction": 0.28804576121290887,
+      "discarded_fraction": 0.7119542387870912,
+      "a": 0.75,
+      "raw_variance": 0.8287834383761448,
+      "projected_variance": 0.23872755638770857,
+      "orthogonal_variance": 0.5900558819884392,
+      "eta_geometry": 2.4716705977175026,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 2.499999999999999,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "zero_cancellation_corrected",
+      "coefficients": "[1, 1, -3]",
+      "raw_r2": null,
+      "projected_r2": null,
+      "retained_fraction": null,
+      "discarded_fraction": null,
+      "a": 0.0,
+      "raw_variance": 0.0,
+      "projected_variance": 0.0,
+      "orthogonal_variance": 0.0,
+      "eta_geometry": null,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.0,
+      "degeneracy": "raw_zero_variance"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "transverse_control",
+      "coefficients": "[1, 1, 0]",
+      "raw_r2": 0.0,
+      "projected_r2": null,
+      "retained_fraction": 0.0,
+      "discarded_fraction": 1.0,
+      "a": 0.0,
+      "raw_variance": 3.39872188025341,
+      "projected_variance": 0.0,
+      "orthogonal_variance": 3.39872188025341,
+      "eta_geometry": null,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 5.999999999999998,
+      "degeneracy": "projected_zero_variance"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "as_written_positive_three_control",
+      "coefficients": "[1, 1, 3]",
+      "raw_r2": 0.0,
+      "projected_r2": null,
+      "retained_fraction": 0.0,
+      "discarded_fraction": 1.0,
+      "a": 0.0,
+      "raw_variance": 13.59488752101364,
+      "projected_variance": 0.0,
+      "orthogonal_variance": 13.59488752101364,
+      "eta_geometry": null,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 11.999999999999996,
+      "degeneracy": "projected_zero_variance"
+    }
+  ],
+  "synthetic_channel_Grams": [
+    {
+      "profile": "uniform",
+      "profile_amplitudes": [
+        1,
+        1,
+        1
+      ],
+      "normalized_cell_probabilities": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "Gram": [
+        [
+          0.4410363174526172,
+          -0.4344473160160098,
+          -0.04910316761009795
+        ],
+        [
+          -0.4344473160160098,
+          0.921168684983191,
+          -0.1438785658846318
+        ],
+        [
+          -0.04910316761009795,
+          -0.1438785658846318,
+          0.3606292720508474
+        ]
+      ],
+      "eigenvalues": [
+        0.12571229312301682,
+        0.4076462778518958,
+        1.189475703511743
+      ],
+      "determinant": 0.06095604838684289,
+      "rank": 3
+    },
+    {
+      "profile": "mode_1_weighted",
+      "profile_amplitudes": [
+        0.6,
+        1.6,
+        0.8
+      ],
+      "normalized_cell_probabilities": [
+        0.19999999999999998,
+        0.5333333333333333,
+        0.26666666666666666
+      ],
+      "Gram": [
+        [
+          0.9226919883964732,
+          -0.9074309881310391,
+          -0.17676402254988877
+        ],
+        [
+          -0.9074309881310391,
+          1.2382147852174055,
+          -0.09274840409529737
+        ],
+        [
+          -0.17676402254988877,
+          -0.09274840409529737,
+          0.34988859668702377
+        ]
+      ],
+      "eigenvalues": [
+        0.0373947024852319,
+        0.4707818777306756,
+        2.002618790084995
+      ],
+      "determinant": 0.03525559964652884,
+      "rank": 3
+    },
+    {
+      "profile": "sector_2_weighted",
+      "profile_amplitudes": [
+        0.7,
+        0.7,
+        1.6
+      ],
+      "normalized_cell_probabilities": [
+        0.2333333333333333,
+        0.2333333333333333,
+        0.5333333333333333
+      ],
+      "Gram": [
+        [
+          1.0931687050490067,
+          -1.0806756377961373,
+          0.07582631295277854
+        ],
+        [
+          -1.0806756377961373,
+          2.3134258842008046,
+          -0.241350286980029
+        ],
+        [
+          0.07582631295277854,
+          -0.241350286980029,
+          0.6852732288455085
+        ]
+      ],
+      "eigenvalues": [
+        0.44748583483995613,
+        0.6734369285194223,
+        2.9709450547359424
+      ],
+      "determinant": 0.8953046494658894,
+      "rank": 3
+    }
+  ],
+  "synthetic_results": [
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "uniform",
+      "case": "energy",
+      "coefficients": "[1, 0, 0]",
+      "raw_r2": 0.9622893351290746,
+      "projected_r2": 0.9999999999999999,
+      "retained_fraction": 0.9622893351290749,
+      "discarded_fraction": 0.037710664870925115,
+      "a": 1.0,
+      "raw_variance": 0.4410363174526172,
+      "projected_variance": 0.4244045446892546,
+      "orthogonal_variance": 0.016631772763362702,
+      "eta_geometry": 0.03918848884038306,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.2549509756796392,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "uniform",
+      "case": "trace",
+      "coefficients": "[0, 1, 0]",
+      "raw_r2": 0.46072402547748215,
+      "projected_r2": 0.9999999999999999,
+      "retained_fraction": 0.4607240254774823,
+      "discarded_fraction": 0.5392759745225177,
+      "a": -1.0,
+      "raw_variance": 0.921168684983191,
+      "projected_variance": 0.4244045446892546,
+      "orthogonal_variance": 0.4967641402939366,
+      "eta_geometry": 1.170496750117658,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 2.2803508501982765,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "uniform",
+      "case": "shear_named_synthetic",
+      "coefficients": "[0, 0, 1]",
+      "raw_r2": 0.046379747285884364,
+      "projected_r2": 0.13003822912325094,
+      "retained_fraction": 0.35666240303783997,
+      "discarded_fraction": 0.64333759696216,
+      "a": -0.1985201815297028,
+      "raw_variance": 0.3606292720508474,
+      "projected_variance": 0.12862290277544217,
+      "orthogonal_variance": 0.3439033775492366,
+      "eta_geometry": 20.561135161776722,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 1.3038404810405293,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "uniform",
+      "case": "mixed",
+      "coefficients": "[1, 0.25, 0.5]",
+      "raw_r2": 0.6273580028715845,
+      "projected_r2": 0.86531001529803,
+      "retained_fraction": 0.7250095246563296,
+      "discarded_fraction": 0.2749904753436704,
+      "a": 0.6507399092351487,
+      "raw_variance": 0.28647021118751764,
+      "projected_variance": 0.20769363164126053,
+      "orthogonal_variance": 0.10675083161471555,
+      "eta_geometry": 0.5939862015352223,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.6670832032063166,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "mode_1_weighted",
+      "case": "energy",
+      "coefficients": "[1, 0, 0]",
+      "raw_r2": 0.7355927427175,
+      "projected_r2": 0.7587117782115186,
+      "retained_fraction": 0.9695285665018666,
+      "discarded_fraction": 0.030471433498133416,
+      "a": 1.2646113632356986,
+      "raw_variance": 0.9226919883964732,
+      "projected_variance": 0.8945762408327895,
+      "orthogonal_variance": 0.24396645796844785,
+      "eta_geometry": 0.3594478872992961,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.28284271247461906,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "mode_1_weighted",
+      "case": "trace",
+      "coefficients": "[0, 1, 0]",
+      "raw_r2": 0.5481484622305288,
+      "projected_r2": 0.7587117782115186,
+      "retained_fraction": 0.7224725883690042,
+      "discarded_fraction": 0.2775274116309958,
+      "a": -1.2646113632356986,
+      "raw_variance": 1.2382147852174055,
+      "projected_variance": 0.8945762408327895,
+      "orthogonal_variance": 0.5594892547893803,
+      "eta_geometry": 0.8243232790087459,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 1.8659046063504967,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "mode_1_weighted",
+      "case": "shear_named_synthetic",
+      "coefficients": "[0, 0, 1]",
+      "raw_r2": 0.030632252096909514,
+      "projected_r2": 0.15118255635232872,
+      "retained_fraction": 0.20261763549970174,
+      "discarded_fraction": 0.7973823645002982,
+      "a": -0.15891479978844866,
+      "raw_variance": 0.34988859668702377,
+      "projected_variance": 0.07089360014903354,
+      "orthogonal_variance": 0.339170720987473,
+      "eta_geometry": 31.645330706875782,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 1.5717506163510797,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "mode_1_weighted",
+      "case": "mixed",
+      "coefficients": "[1, 0.25, 0.5]",
+      "raw_r2": 0.7386609149196559,
+      "projected_r2": 0.862756016026978,
+      "retained_fraction": 0.8561643166757827,
+      "discarded_fraction": 0.14383568332421726,
+      "a": 0.8690011225325496,
+      "raw_variance": 0.4338859440050843,
+      "projected_variance": 0.3714776627643399,
+      "orthogonal_variance": 0.11339135563551013,
+      "eta_geometry": 0.3538011553092259,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.5542562584220406,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "sector_2_weighted",
+      "case": "energy",
+      "coefficients": "[1, 0, 0]",
+      "raw_r2": 0.8183445559230549,
+      "projected_r2": 0.8365115567102459,
+      "retained_fraction": 0.9782824270131547,
+      "discarded_fraction": 0.02171757298684529,
+      "a": 1.4518497730878717,
+      "raw_variance": 1.0931687050490067,
+      "projected_variance": 1.0694277339101697,
+      "orthogonal_variance": 0.19858004656669664,
+      "eta_geometry": 0.22197916850811875,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.3535533905932738,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "sector_2_weighted",
+      "case": "trace",
+      "coefficients": "[0, 1, 0]",
+      "raw_r2": 0.38669432402903825,
+      "projected_r2": 0.8365115567102459,
+      "retained_fraction": 0.462270151472613,
+      "discarded_fraction": 0.5377298485273869,
+      "a": -1.4518497730878717,
+      "raw_variance": 2.3134258842008046,
+      "projected_variance": 1.0694277339101697,
+      "orthogonal_variance": 1.4188372257184945,
+      "eta_geometry": 1.5860219244513827,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 3.625796464226861,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "sector_2_weighted",
+      "case": "shear_named_synthetic",
+      "coefficients": "[0, 0, 1]",
+      "raw_r2": 0.06265831430847763,
+      "projected_r2": 0.18504276616219087,
+      "retained_fraction": 0.33861531368136366,
+      "discarded_fraction": 0.6613846863186363,
+      "a": -0.3180762359886137,
+      "raw_variance": 0.6852732288455085,
+      "projected_variance": 0.23204400934296274,
+      "orthogonal_variance": 0.6423351634853214,
+      "eta_geometry": 14.95957393741601,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 1.6916264363032398,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "supplied_3x3_synthetic",
+      "profile": "sector_2_weighted",
+      "case": "mixed",
+      "coefficients": "[1, 0.25, 0.5]",
+      "raw_r2": 0.41499348875763686,
+      "projected_r2": 0.56545264963594,
+      "retained_fraction": 0.7339137751407313,
+      "discarded_fraction": 0.2660862248592687,
+      "a": 0.9298492118215969,
+      "raw_variance": 0.8842270523326369,
+      "projected_variance": 0.6489464140590065,
+      "orthogonal_variance": 0.5172785830312342,
+      "eta_geometry": 1.4096763614139896,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 1.2450100401201594,
+      "degeneracy": "none"
+    }
+  ],
+  "smearing_ranges": [
+    {
+      "case": "energy",
+      "raw_Rw": 0.22669659241157458,
+      "projected_Rw": 0.2412882217884813,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    },
+    {
+      "case": "trace",
+      "raw_Rw": 0.16145413820149057,
+      "projected_Rw": 0.2412882217884813,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    },
+    {
+      "case": "shear_named_synthetic",
+      "raw_Rw": 0.03202606221156811,
+      "projected_Rw": 0.05500453703893993,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    },
+    {
+      "case": "mixed",
+      "raw_Rw": 0.32366742616201905,
+      "projected_Rw": 0.29985736566209,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    }
+  ],
+  "overdamped_parameters": {
+    "tau": 0.05,
+    "a": 0.5,
+    "d": 0.9486832980505138,
+    "M1": 0.16787468840223468,
+    "M2_numerical": 0.14,
+    "M2_analytic_bound": 0.13999999999999999,
+    "acceleration_envelope_cut": 1.1907748242507659
+  },
+  "overdamped_results": [
+    {
+      "case": "A_matched",
+      "velocity_offset": 0.0,
+      "M1_sup_first_derivative": 0.16787468840223468,
+      "M2_sup_second_derivative": 0.13999999999999999,
+      "position_bound": 0.013999999999999999,
+      "maximum_position_error": 0.006873845120074523,
+      "time_of_maximum_position_error": 9.465883839556058,
+      "derivative_bound_at_zero": 0.014757295747452437,
+      "derivative_bound_at_T": 0.014757295747452437,
+      "nondecaying_bound_term": 0.014757295747452437,
+      "maximum_derivative_error": 0.0060741849684048995,
+      "time_of_maximum_derivative_error": 0.15586158557820015,
+      "exact_derivative_error_at_zero": -1.734723475976807e-18
+    },
+    {
+      "case": "B_mismatched",
+      "velocity_offset": 0.5,
+      "M1_sup_first_derivative": 0.16787468840223468,
+      "M2_sup_second_derivative": 0.13999999999999999,
+      "position_bound": 0.0403523138347365,
+      "maximum_position_error": 0.022384529336565494,
+      "time_of_maximum_position_error": 0.17069227779039317,
+      "derivative_bound_at_zero": 0.5681558862769188,
+      "derivative_bound_at_T": 0.041109609582188934,
+      "nondecaying_bound_term": 0.041109609582188934,
+      "maximum_derivative_error": 0.49999999999999994,
+      "time_of_maximum_derivative_error": 0.0,
+      "exact_derivative_error_at_zero": 0.49999999999999994
+    }
+  ],
+  "supplied_claims_compared": 61,
+  "supplied_claims_disagree_at_quoted_precision": 10,
+  "physical_source_selection_derived": false,
+  "true_two_mode_embedding_derived": false,
+  "noncommuting_entropy_ratio_derived": false,
+  "all_history_quantum_state_reconstruction_proved": false,
+  "empirical_test_or_registration_performed": false
+}

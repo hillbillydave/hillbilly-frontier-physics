@@ -1,0 +1,26 @@
+[
+  {
+    "script": "verify_precision_closures.py",
+    "returncode": 0
+  },
+  {
+    "script": "verify_reconciliation.py",
+    "returncode": 0
+  },
+  {
+    "script": "verify_reference_coupling.py",
+    "returncode": 0
+  },
+  {
+    "script": "verify_restoration.py",
+    "returncode": 0
+  },
+  {
+    "script": "verify_source_maps.py",
+    "returncode": 0
+  },
+  {
+    "script": "verify_theorems.py",
+    "returncode": 0
+  }
+]

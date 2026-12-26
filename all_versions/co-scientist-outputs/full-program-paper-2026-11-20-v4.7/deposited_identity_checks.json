@@ -1,0 +1,229 @@
+{
+  "W01": {
+    "label": "W01",
+    "record": "20028584",
+    "catalog_title": "Three-Dimensional Simulation of Informational Warp-Bubble Dynamics: A Numerical Exploration of the ODIM-U / Beardsley Unified Framework",
+    "creators": [
+      {
+        "name": "Beardsley, Ian",
+        "affiliation": null
+      },
+      {
+        "name": "Blackwell, David",
+        "affiliation": null
+      }
+    ],
+    "publication_date": "2026-05-04",
+    "files": [
+      {
+        "key": "warp.pdf",
+        "size": 711546,
+        "checksum": "md5:4b2d26e4700418d49444a0863acad5a6",
+        "url": "https://zenodo.org/api/records/20028584/files/warp.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "warp.pdf",
+    "sha256": "c5e4c01ae479efea1460431cf5d525ae6bf4166c700a461faf80387d34a0c915",
+    "deposited_checksum_matches": true
+  },
+  "W09": {
+    "label": "W09",
+    "record": "18240974",
+    "catalog_title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": "none",
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "publication_date": "2026-01-14",
+    "files": [
+      {
+        "key": "math_2_5-2.pdf",
+        "size": 303753,
+        "checksum": "md5:acf8aa6c6f1c6490972141e447bc3d9c",
+        "url": "https://zenodo.org/api/records/18240974/files/math_2_5-2.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "math_2_5-2.pdf",
+    "sha256": "27f0edc453b4cc544933b234ef4804a4e303e45f7149f60fb33aa0ac27615c6a",
+    "deposited_checksum_matches": true
+  },
+  "W10": {
+    "label": "W10",
+    "record": "17930969",
+    "catalog_title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": "none",
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "publication_date": "2025-02-20",
+    "files": [
+      {
+        "key": "Blackwell_Information_Metric_Unification.pdf",
+        "size": 178952,
+        "checksum": "md5:a011fb84cd399da68581414e7125a1cc",
+        "url": "https://zenodo.org/api/records/18766134/files/Blackwell_Information_Metric_Unification.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "Blackwell_Information_Metric_Unification.pdf",
+    "sha256": "9c10545d794219eb69e1025415685e7e39b58149c76c05e4f2e0a2b28c9d69d9",
+    "deposited_checksum_matches": true
+  },
+  "W12": {
+    "label": "W12",
+    "record": "19013019",
+    "catalog_title": "The Quiet Scalar Time Framework v2.0",
+    "creators": [
+      {
+        "name": "blackwell, david",
+        "affiliation": null
+      }
+    ],
+    "publication_date": "2026-03-14",
+    "files": [
+      {
+        "key": "The_Quiet_Scalar_Time_Framework.pdf",
+        "size": 276369,
+        "checksum": "md5:e1c1fde8a07ea9296bdc60de3c5fa0e5",
+        "url": "https://zenodo.org/api/records/19013019/files/The_Quiet_Scalar_Time_Framework.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "The_Quiet_Scalar_Time_Framework.pdf",
+    "sha256": "fe67fea3e1a0aa01394a0daa876abd8eb444f3f7aa2516091525efa9210c21ae",
+    "deposited_checksum_matches": true
+  },
+  "W15": {
+    "label": "W15",
+    "record": "19198912",
+    "catalog_title": "The Hillbilly Foundry: How Finite Observers Forge the Universe",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": null,
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "publication_date": "2026-03-24",
+    "files": [
+      {
+        "key": "Hillbilly_TOE_Foundry_A_Projection_Capacity_Approach_to_Spacetime (1).pdf",
+        "size": 198130,
+        "checksum": "md5:bceef0a3c07972e6d84b0ca72ee05206",
+        "url": "https://zenodo.org/api/records/19198912/files/Hillbilly_TOE_Foundry_A_Projection_Capacity_Approach_to_Spacetime%20(1).pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "Hillbilly_TOE_Foundry_A_Projection_Capacity_Approach_to_Spacetime (1).pdf",
+    "sha256": "d8fa3fc9f974e875ea2cf7f5ea8bddaa927bdc14bc8ca53d1c4944d7ad3e480a",
+    "deposited_checksum_matches": true
+  },
+  "W20": {
+    "label": "W20",
+    "record": "19476487",
+    "catalog_title": "The Realization Principle: A Projection\u2011Capacity Framework for Emergent Geometry, Time, and Physical Law",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": "Hillbilly Storm Chasers Research Division",
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "publication_date": "2026-04-08",
+    "files": [
+      {
+        "key": "The_Realization_Principle.pdf",
+        "size": 253587,
+        "checksum": "md5:fa2927b68e074a3816cf1f7d25f6b7ab",
+        "url": "https://zenodo.org/api/records/19476487/files/The_Realization_Principle.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "The_Realization_Principle.pdf",
+    "sha256": "243b19423c35b5db7185287905ac73307f5309ab7bbe1c7e9da4316fbc86a61b",
+    "deposited_checksum_matches": true
+  },
+  "W22": {
+    "label": "W22",
+    "record": "19701159",
+    "catalog_title": "Quiet\u2013Scalar Control on a 4\u2013D ODIM\u2013Foundry Manifold: A Virtual Vehicle\u2013Bubble Simulation",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": null,
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "publication_date": "2026-04-22",
+    "files": [
+      {
+        "key": "quiet_scalar_vehicle_bubble_engine.pdf",
+        "size": 346498,
+        "checksum": "md5:29154fa732d11d90616fdcf7d117cf80",
+        "url": "https://zenodo.org/api/records/19701159/files/quiet_scalar_vehicle_bubble_engine.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "quiet_scalar_vehicle_bubble_engine.pdf",
+    "sha256": "370d3493aaf15c5336ec65fc58722b5711b8f424bbf4a2e49416e89ca43b6590",
+    "deposited_checksum_matches": true
+  },
+  "W26": {
+    "label": "W26",
+    "record": "21973023",
+    "catalog_title": "Hillbilly Frontier Physics II: Nonlinear Informational Dynamics and the Birth of the Schwarzschild Falloff \u2014 A Storm-Chaser's Guide to the Observer-Dependent Universe",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": "Hillbilly Storm Chasers Research Division Independent Research Group Wyandotte, Oklahoma, USA",
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "publication_date": "2026-08-17",
+    "files": [
+      {
+        "key": "Hillbilly_Frontier_Physics_III.pdf",
+        "size": 661873,
+        "checksum": "md5:7ccf8c9f2e511f3bdbae1d763ae88e11",
+        "url": "https://zenodo.org/api/records/21973023/files/Hillbilly_Frontier_Physics_III.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "Hillbilly_Frontier_Physics_III.pdf",
+    "sha256": "4da5480d03cfcfa3635260fcffdd51e94c84116ecf4b014d29893cb529326b0f",
+    "deposited_checksum_matches": true
+  },
+  "W16": {
+    "label": "W16",
+    "record": "19227817",
+    "catalog_title": "Storm-Chaser Physics: The Blackwell Channel and the Emergence of Room-Temperature",
+    "creators": [
+      {
+        "name": "Blackwell, David",
+        "affiliation": "Hillbilly Storm Chasers Research Division",
+        "orcid": "0009-0001-8447-9113"
+      }
+    ],
+    "publication_date": "2026-03-25",
+    "files": [
+      {
+        "key": "Blackwell_Channel_Superconductor.pdf",
+        "size": 195753,
+        "checksum": "md5:1ed3bced511bec4612af98555685fae5",
+        "url": "https://zenodo.org/api/records/19227817/files/Blackwell_Channel_Superconductor.pdf/content"
+      }
+    ],
+    "downloaded": true,
+    "downloaded_file": "Blackwell_Channel_Superconductor.pdf",
+    "sha256": "c0a414eebe916ebfad7386c54b4fdfd62fdac13f369415e80ca61824b4d43d9a",
+    "deposited_checksum_matches": true
+  }
+}

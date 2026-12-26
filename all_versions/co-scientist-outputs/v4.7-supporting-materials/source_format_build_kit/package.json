@@ -1,0 +1,9 @@
+{
+  "name": "hillbilly-frontier-v47-format-build",
+  "version": "4.7.0",
+  "private": true,
+  "dependencies": {
+    "docx": "9.15.3",
+    "mathjax-full": "3.2.2"
+  }
+}

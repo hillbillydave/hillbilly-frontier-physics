@@ -1,0 +1,14 @@
+{
+  "LICENSE_IBPUL-X.1_original.pdf": "ece1ccfe9064cde501091d69e9d63ad9b87a86b20a8a912c909ada946a1d2e29",
+  "README.md": "d85caebdf0dc9e2cdb7cb7dc6fba127a4513c7c9ae90df88c7033ee5297b21b2",
+  "RIGHTS_NOTICE.md": "5988d852c96f13b7a45a8595d099d23ba61db64e2e9bcdbd4ed1eb9cd1fe4745",
+  "full_paper.md": "a4efb32980105429dd4e697dff673f23b3e5467b42b83d375023d2438427f62f",
+  "license_review.md": "ecba90b1fd001ff389bb8df333cabfdf820e109814123894a941332a01426500",
+  "package.json": "6c74c2ce54175dd2bb8a4ba6b1079c6fa4baaa822530428bcbb8af1b8d2dbf99",
+  "requirements-observed.txt": "547dbd8847f2c05c8c25ee63eb62eac3994d86fc736c3fd57d7eaac147acbf2b",
+  "revision_summary.md": "0b459f0acceab92c83137ff8fc196ac365bcc71ac5a7e3a0a360a260574b4637",
+  "scripts/build_documents.py": "0052f21f4248886b7799b4b86b426d25b8331331d33fc6dfa73364fe68ff7281",
+  "scripts/make_reference.cjs": "3207077001da6fa1baa371954165575b8208810da45fab4226cec45248b3c557",
+  "scripts/render_math.cjs": "521bb4339b616d8685c781426fba602b5831e09c6bd0ba609d4e4c6a83a2e53f",
+  "scripts/render_pdf.py": "438ceab7c78feaeab556149801c72828c1002558cff0d2050bd4a5e7082864a1"
+}

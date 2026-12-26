@@ -1,0 +1,8 @@
+test,condition,observable,unit,P_universal,T_tuned,C_size,G_product,D_duffing,interpretation,N_fixed_norm
+baseline_release,R=1 m; A=.01; gamma=0,free frequency,Hz,1.0,1.0,1.0,no oscillation,1.00187295,"P and T are exactly observationally equivalent; G has constant radius, drifting shift",nonzero radial release inadmissible
+size_change,R=2 m; A=.01; all else fixed,free frequency,Hz,1.0,1.0,0.5,no oscillation,1.00187295,Conditional test of universal versus assumed size-dependent stiffness,nonzero radial release inadmissible
+stiffness_change,s=4; R=1 m; P coupling held fixed,free frequency,Hz,1.0,2.0,1.0,no oscillation,1.00187295,Requires a real intervention changing ordinary stiffness but not informational curvature,nonzero radial release inadmissible
+amplitude_change,A=.1; eta=.5 in D only,free frequency,Hz,0.999999999999976,0.999999999999976,1.0,no oscillation,1.1707814659372775,"D is a sensitivity completion, not a coefficient estimated from the paper",nonzero radial release inadmissible
+forced_response,R=2 m; drive=1 Hz; gamma=.1/s; F=.001/s^2,q_R amplitude,dimensionless,0.000795775,0.000795775,3.3743e-05,2.5317e-05,not simulated,Linear steady-state result; common damping is an added measurement protocol,0.0
+radial_force_from_rest,F_R=.001/s^2 constant; t=.25 s; zero initial state,q_R,dimensionless,2.5330295910584444e-05,2.5330295910584444e-05,2.5330295910584444e-05,3.125e-05,not simulated,P/T/C harmonic vs G free; exact fixed-norm reading instead gives zero response,0.0
+unit_reference,Change seconds to milliseconds without physical change,physical free frequency,Hz,1.0,1.0,1.0,no oscillation,amplitude dependent,All coherent models are unit invariant; changing tau physically is not changing units,no radial mode

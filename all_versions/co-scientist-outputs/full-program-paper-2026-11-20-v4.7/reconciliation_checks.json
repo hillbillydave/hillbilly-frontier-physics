@@ -1,0 +1,255 @@
+{
+  "revision": "4.7",
+  "date": "2026-11-20T02:23:35.089768+00:00",
+  "scope": "Finite-model numerical/algebraic verification; no T4-T7 completion, no observational inputs.",
+  "all_pass": true,
+  "checks_passed": 61,
+  "checks": [
+    {
+      "name": "C1 adjoint generator is unital",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=0 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=0 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=0 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=0.5 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=0.5 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=0.5 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C1 tau=0.5 resolvent equation",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=2 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=2 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=2 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C1 tau=2 resolvent equation",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=8 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=8 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.9 tau=8 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C1 tau=8 resolvent equation",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.5 tau=0 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.5 tau=0 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=0.5 tau=0 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=1.5 tau=0 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=1.5 tau=0 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C1 beta=1.5 tau=0 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C1 diagonal generator independent of g",
+      "passed": true
+    },
+    {
+      "name": "C1 exact diagonal adjoint formula",
+      "passed": true
+    },
+    {
+      "name": "C2 adjoint generator is unital",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=0 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=0 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=0 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=0.5 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=0.5 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=0.5 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C2 tau=0.5 resolvent equation",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=2 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=2 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=2 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C2 tau=2 resolvent equation",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=8 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=8 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.9 tau=8 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C2 tau=8 resolvent equation",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.5 tau=0 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.5 tau=0 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=0.5 tau=0 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=1.5 tau=0 reproduces supplied alignment and eta",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=1.5 tau=0 variance split and projection identity",
+      "passed": true
+    },
+    {
+      "name": "C2 beta=1.5 tau=0 closure residual",
+      "passed": true
+    },
+    {
+      "name": "C2 diagonal generator independent of g",
+      "passed": true
+    },
+    {
+      "name": "C2 exact diagonal adjoint formula",
+      "passed": true
+    },
+    {
+      "name": "Candidate 2 reference stationary but K not closed",
+      "passed": true
+    },
+    {
+      "name": "Candidate 1 baseline reference not stationary",
+      "passed": true
+    },
+    {
+      "name": "Algebraic equal-lambda closure with unequal gamma coefficients",
+      "passed": true
+    },
+    {
+      "name": "Drude convolution inequality on declared smooth fixtures including t=0",
+      "passed": true,
+      "max_violation": -0.0099800181106999
+    },
+    {
+      "name": "First-order constant-remainder bound is sharp alpha=0.1",
+      "passed": true
+    },
+    {
+      "name": "First-order constant-remainder bound is sharp alpha=0.5",
+      "passed": true
+    },
+    {
+      "name": "First-order constant-remainder bound is sharp alpha=2.0",
+      "passed": true
+    },
+    {
+      "name": "Positive influence-action convention matches driven-bath response",
+      "passed": true
+    },
+    {
+      "name": "Single-oscillator susceptibility can be negative",
+      "passed": true
+    },
+    {
+      "name": "Harmonic potential completion of square",
+      "passed": true
+    },
+    {
+      "name": "Entropy stress sign and coefficient under fixed-fiber metric variation",
+      "passed": true
+    },
+    {
+      "name": "Frechet modular variation for noncommuting perturbation",
+      "passed": true
+    },
+    {
+      "name": "Identity evolution preserves full rank without primitivity",
+      "passed": true
+    }
+  ],
+  "script_sha256": "6534ebf3771977c28bf98b1636fc43b4583d795244164423803088f771dbefb2"
+}

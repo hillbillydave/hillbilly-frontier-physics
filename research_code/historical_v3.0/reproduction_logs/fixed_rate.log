@@ -1,0 +1,35 @@
+{
+  "checks": 33,
+  "all_pass": true,
+  "tangency_residual": 0.015256683383050564,
+  "cases": [
+    {
+      "lambda_initial": 0.001,
+      "peak_sampled_Delta": 1.079647199392885e-15,
+      "max_sampled_relative_error": 8.13477597810548e-08,
+      "analytic_uniform_relative_bound": 0.0010950246320575823,
+      "certified_below_illustrative_tolerance": true
+    },
+    {
+      "lambda_initial": 0.1,
+      "peak_sampled_Delta": 1.126935526020884e-07,
+      "max_sampled_relative_error": 0.0008394125572283599,
+      "analytic_uniform_relative_bound": 11.859608663924776,
+      "certified_below_illustrative_tolerance": false
+    },
+    {
+      "lambda_initial": 0.4,
+      "peak_sampled_Delta": 3.208976269137041e-05,
+      "max_sampled_relative_error": 0.014507285681836454,
+      "analytic_uniform_relative_bound": 236.89119408333843,
+      "certified_below_illustrative_tolerance": false
+    },
+    {
+      "lambda_initial": 0.8,
+      "peak_sampled_Delta": 0.0005578589666802804,
+      "max_sampled_relative_error": 0.061455435868960843,
+      "analytic_uniform_relative_bound": 1190.8080082715908,
+      "certified_below_illustrative_tolerance": false
+    }
+  ]
+}

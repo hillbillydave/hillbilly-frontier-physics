@@ -1,0 +1,5 @@
+case,raw_Rw,projected_Rw,class_size,scope
+energy,0.22669659241157458,0.2412882217884813,3,"exact maximum over the declared finite profile set, up to floating-point evaluation"
+trace,0.16145413820149057,0.2412882217884813,3,"exact maximum over the declared finite profile set, up to floating-point evaluation"
+shear_named_synthetic,0.03202606221156811,0.05500453703893993,3,"exact maximum over the declared finite profile set, up to floating-point evaluation"
+mixed,0.32366742616201905,0.29985736566209,3,"exact maximum over the declared finite profile set, up to floating-point evaluation"

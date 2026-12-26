@@ -1,0 +1,7 @@
+{
+  "archive": "deposit_candidate_v4.8.1.zip",
+  "archive_SHA256": "dd468a7bbcf000e57216ec1ad7475b93251634a550c1ea59b35b0eb057b13a5b",
+  "fresh_extraction_SHA256_and_inventory_checks_pass": true,
+  "public_retrieval_test": false,
+  "nested_execution_tests_record": "fresh_extraction_tests.json"
+}

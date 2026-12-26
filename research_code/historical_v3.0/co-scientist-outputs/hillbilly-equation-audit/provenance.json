@@ -1,0 +1,19 @@
+{
+  "requested_concept_doi": "10.5281/zenodo.19531293",
+  "audited_version_doi": "10.5281/zenodo.19531294",
+  "record_url": "https://zenodo.org/records/19531294",
+  "title": "The Hillbilly Frontier The Storm-Chaser's Guide to the Observer-Dependent Universe",
+  "publication_date": "2026-04-12",
+  "file": {
+    "id": "3b297ff3-d52d-4b3a-8313-845a9b2371c1",
+    "key": "The_Hillbilly_Frontier___The_Storm_Chaser_s_Guide_to_the_Observer_Dependent_Universe.pdf",
+    "size": 427112,
+    "checksum": "md5:5b07e6ae5c0d257e6204b2c83e7e88fa",
+    "links": {
+      "self": "https://zenodo.org/api/records/19531294/files/The_Hillbilly_Frontier___The_Storm_Chaser_s_Guide_to_the_Observer_Dependent_Universe.pdf/content"
+    }
+  },
+  "local_sha256": "9f388038512f0afd8afb45959069315a6c92f018f334a0c5f2185b34ee1661a1",
+  "scope": "Original title-matching version only, not Part II or Part III.",
+  "formal_verification": "No installed Lean/lake/Coq/Isabelle found; nearby conditional extensions proved in prose and SymPy checked, not proof-assistant certified."
+}

@@ -1,0 +1,6 @@
+source,value,basis
+Spatial discretization,0.001418595897386632,"|Q_FD, exact-time − Q_continuum|"
+Time discretization,0.001403985765087934,"|Q_fine-time − Q_FD, exact-time|"
+Combined numerical discrepancy,1.4610132298698009e-05,|Q_fine − Q_continuum|; not sum of absolute errors
+Wave-speed input sensitivity,0.007092942308358441,"Half-range of exact Q at c_I ± 1%; scenario, not statistical uncertainty"
+Model-form / omitted shift coupling,,Not quantified: no independent physical reference or calibrated closure

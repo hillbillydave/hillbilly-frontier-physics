@@ -1,0 +1,30 @@
+{
+  "revision": "4.1",
+  "base_manuscript_sha256": "36693c5ac302f85f50e19a63bc9a789465d57cdf6e018d52e0a90845c01a6eda",
+  "revised_manuscript_sha256": "4fafb54cca18a647187b9b193abff88b370efb4ede5764b2bad660593ddf0d6d",
+  "parts": 7,
+  "main_chapters": 25,
+  "appendices": 12,
+  "all_sections_have_seven_fields": true,
+  "section_contract_count": 222,
+  "numbered_equations_preserved": 32,
+  "reference_entries_unchanged": true,
+  "technical_A_to_D_display_math_unchanged": true,
+  "maximum_alignment_proof_preserved": true,
+  "old_protocol_retained_but_superseded": true,
+  "active_proxy": "future-block timing-residual variance, divisor n",
+  "protocol_registered": false,
+  "required_thresholds_filled": false,
+  "cohort_accessed": false,
+  "public_hash_published": false,
+  "empirical_test_performed": false,
+  "no_new_zip": true,
+  "explicit_cross_references_resolve": true,
+  "cross_reference_missing": {
+    "sections": [],
+    "chapters": [],
+    "appendices": [],
+    "appendix_sections": []
+  },
+  "LaTeX_compiled": false
+}

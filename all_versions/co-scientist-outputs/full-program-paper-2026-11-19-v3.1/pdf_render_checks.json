@@ -1,0 +1,11 @@
+{
+  "PDF_production": "Pandoc HTML + MathJax self-contained SVG + WeasyPrint",
+  "mathematical_SVG_objects": 448,
+  "display_equations": 221,
+  "inline_math": 227,
+  "HTML_tables": 18,
+  "viewer_JavaScript_required": false,
+  "WeasyPrint_version": "70.0",
+  "literal_equation_labels_preserved": true,
+  "LaTeX_compiled": false
+}

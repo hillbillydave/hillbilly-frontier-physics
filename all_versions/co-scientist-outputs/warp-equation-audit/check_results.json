@@ -1,0 +1,461 @@
+{
+  "source_version_doi": "10.5281/zenodo.20028584",
+  "source_md5": "4b2d26e4700418d49444a0863acad5a6",
+  "scope": "symbolic identities, numerical controls, and analytic nearby-case extensions; not formal proof assistant certification",
+  "checks": [
+    {
+      "name": "E1/E2 composed advection sign",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "advection requires inverse-time coefficient",
+      "passed": true,
+      "kind": "dimensional",
+      "detail": ""
+    },
+    {
+      "name": "ramp starts at zero",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "ramp ends at one",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "ramp initial slope",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "ramp final slope",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "local energy balance all derivatives cancel",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "zero field has zero rather than strictly positive energy",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "periodic mode energy derivative",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "heterogeneous divergence-form energy identity",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "Young inequality is a nonnegative square",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "oscillator root 0",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "oscillator root 1",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "underdamped exact solution residual",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "exact solution initial displacement",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "exact solution initial velocity",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "zero damping limit",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "critical damping solution",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "zero stiffness stationary displacement",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "uniform mode is overdamped",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "runtime is less than one tenth natural period",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "constant-shift Hurwitz determinant 2",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "constant-shift Hurwitz determinant 3",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "constant-shift neutral boundary",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "constant-shift numerical stability A=0.000000",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "constant-shift numerical stability A=1.400071",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "constant-shift numerical stability A=1.428356",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "undamped nonzero acceleration-drift can grow",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "central Laplacian Taylor factor 1/12",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "central gradient Taylor factor 1/6",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "amplification determinant",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "amplification trace",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "damped recurrence not second-order matrix exponential",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "3D zero-shift Jury bound",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "damped recurrence measured first-order",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "gradient/Laplacian spectral factor",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "checkerboard central gradient vanishes",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "checkerboard Laplacian does not vanish",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "periodic discrete integration by parts",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "semidiscrete consistent energy damping identity",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "clipped left plateau",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "clipped right plateau",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "shape at center",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "front clipping derivative discontinuity",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "rear clipping derivative discontinuity",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "linspace coordinate spacing mismatch",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "linear coordinate derivative factor",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "design parameter is not peak shift speed",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "shape has left domain before 13 updates",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "all grid points are on left plateau at end",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "reported displacement agrees at quoted precision",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "discussion radius count differs by about factor sixty",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "raw initial energy transcribed",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "first logged energy reproduced",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "modal Parseval initial central energy",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "modal first-step energy agrees direct update",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "20-step Fourier field vs direct stencil",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "20-step Fourier velocity vs direct stencil",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "startup magnitude reproduced without shift to 0.1 percent",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "full time horizon modal solution remains finite",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "sampled diagnostic energy stays nonnegative",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "positive startup diagnostic occurs with zero shift",
+      "passed": true,
+      "kind": "counterexample",
+      "detail": ""
+    },
+    {
+      "name": "declining energy gives negative coded power",
+      "passed": true,
+      "kind": "sign convention",
+      "detail": ""
+    },
+    {
+      "name": "zero field remains zero under arbitrary finite shift",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "prescribed displacement independent of shaping",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "zero Omega constant zero-velocity field has zero energy",
+      "passed": true,
+      "kind": "limiting case",
+      "detail": ""
+    },
+    {
+      "name": "constant peak-shift sufficient modal bound",
+      "passed": true,
+      "kind": "numerical",
+      "detail": ""
+    },
+    {
+      "name": "acceleration drift dispersion differs from transport",
+      "passed": true,
+      "kind": "identity",
+      "detail": ""
+    },
+    {
+      "name": "unforced uniform energy derivative is nonpositive",
+      "passed": true,
+      "kind": "sign convention",
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "dt_s": 1.563581696241338e-08,
+    "runtime_s": 0.06254326784965351,
+    "frequency_Hz": 1.0,
+    "uniform_slow_root_per_s": -0.13165249995033534,
+    "uniform_fast_root_per_s": -299.86834750004965,
+    "uniform_slow_timescale_s": 7.5957539763942235,
+    "lowest_nonzero_continuum_mode_Hz": 299792.4570511241,
+    "zero_shift_stability_number": 1.080009381490187,
+    "temporal_convergence_orders": [
+      1.0020056733819507,
+      1.0009946022350413,
+      1.0004952451189022
+    ],
+    "clipped_shape_limits": [
+      8.018393972058572,
+      8.05,
+      2.9930355293715385
+    ],
+    "max_unormalized_shift_over_C": 0.24150000000000002,
+    "coordinate_to_stencil_spacing_ratio": 1.0158730158730158,
+    "shape_center_leaves_domain_s": 1.934671752149282e-07,
+    "shape_center_leaves_domain_steps": 12.373333333333333,
+    "shape_exit_ramp_fraction": 9.235370801441434e-10,
+    "displacement_m": 93750000.0,
+    "final_coordinate_m": 93749860.0,
+    "displacement_in_R50": 1875000.0,
+    "paper_radius_count": 31000.0,
+    "undamped_natural_cycles_in_run": 0.06254326784965351,
+    "initial_unstepped_central_energy_code_units": 17412.98544156465,
+    "first_logged_central_energy_code_units": 19285.90123156373,
+    "initial_face_energy_code_units": 27629.29549599413,
+    "first_step_central_energy_increase_fraction": 0.10755856864891444,
+    "initial_boundary_jump_on_nearest_axis": 9.400197706074225e-08,
+    "zero_shift_control_startup_code_power": 17795778.052219983,
+    "startup_relative_difference_from_1_78e7": 0.00023718807752903803,
+    "zero_shift_control_final_energy_code_units": 0.00016569037215659687,
+    "zero_shift_control_final_power_code_units": -0.027408729020956733,
+    "constant_shift_sufficient_bound_ratio": 0.0001341666666666667
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "created_at": "2026-11-18T04:59:43.422234+00:00",
+  "scope": "Conditional deterministic reduction bounds, exact benchmark specialization and counterexamples; no universal physical reduction or action derivation",
+  "check_count": 28,
+  "checks": {
+    "transverse_bound_solves_comparison_equation": true,
+    "comparison_bound_initial_value": true,
+    "comparison_bound_asymptote_for_positive_gap": true,
+    "coherence_rotation_has_negative_symmetric_part": true,
+    "bounded_periodic_forcing_exact_solution": true,
+    "same_current_input_opposite_hidden_state": true,
+    "periodic_hidden_response_is_nonzero": true,
+    "unbounded_phi_drives_transverse_growth": true,
+    "scalar_initial_slip": true,
+    "diagonal_entropy_has_nonzero_cubic": true,
+    "benchmark_relative_transverse_ratio": true,
+    "allowed_D1_zero_dephasing_has_growing_relative_error": true,
+    "strong_dephasing_gives_relative_suppression": true,
+    "coherent_entropy_radial_derivative": true,
+    "qubit_exact_entropy_transverse_bound": true,
+    "D1_relative_entropy_counterexample": true,
+    "D1_counterexample_absolute_entropy_still_decays": true,
+    "sample_nonlinear_transverse_comparison_bound": true,
+    "small_amplitude_does_not_bound_spatial_gradient": true,
+    "exact_eliminated_frequency_kernel": true,
+    "stationary_colored_noise_covariance": true,
+    "memory_example_full_system_stable": true,
+    "stable_hidden_mode_elimination_has_exact_memory": true,
+    "discarding_hidden_initial_condition_changes_response": true,
+    "derivative_expansion_error_is_small_only_at_low_frequency": true,
+    "canonical_scalar_Euler_equation": true,
+    "canonical_scalar_has_no_linear_damping_term": true,
+    "generic_transverse_entropy_error_can_be_first_order_in_coupling": true
+  },
+  "numerical_details": {
+    "qubit_exact_entropy_transverse_bound": {
+      "max_absolute_error": 0.0,
+      "tolerance": 2e-14
+    },
+    "sample_nonlinear_transverse_comparison_bound": {
+      "max_absolute_error": 0.0,
+      "tolerance": 3e-10
+    },
+    "stable_hidden_mode_elimination_has_exact_memory": {
+      "max_absolute_error": 4.0115480381963664e-16,
+      "tolerance": 2e-13
+    }
+  },
+  "benchmark_relative_error_counterexample": [
+    {
+      "time": 0.0,
+      "phi": 0.08,
+      "coherence_abs": 0.01,
+      "D_exact": 0.0033228283910554657,
+      "D_reduced_exact": 0.003108853321531102,
+      "D_quadratic_scalar": 0.0032,
+      "ratio_full_to_quadratic_scalar": 1.038383872204833
+    },
+    {
+      "time": 2.0,
+      "phi": 0.010826822658929017,
+      "coherence_abs": 0.0036787944117144234,
+      "D_exact": 8.798781861929506e-05,
+      "D_reduced_exact": 5.836844547402187e-05,
+      "D_quadratic_scalar": 5.86100444439494e-05,
+      "ratio_full_to_quadratic_scalar": 1.5012412881454225
+    },
+    {
+      "time": 4.0,
+      "phi": 0.0014652511110987343,
+      "coherence_abs": 0.0013533528323661271,
+      "D_exact": 5.095062195203948e-06,
+      "D_reduced_exact": 1.072875887631053e-06,
+      "D_quadratic_scalar": 1.0734804092880377e-06,
+      "ratio_full_to_quadratic_scalar": 4.746301982896116
+    },
+    {
+      "time": 6.0,
+      "phi": 0.00019830017413330868,
+      "coherence_abs": 0.0004978706836786395,
+      "D_exact": 5.642576604292238e-07,
+      "D_reduced_exact": 1.9659979255681748e-08,
+      "D_quadratic_scalar": 1.9661479530650273e-08,
+      "ratio_full_to_quadratic_scalar": 28.698636821791702
+    },
+    {
+      "time": 8.0,
+      "phi": 2.6837010232200948e-05,
+      "coherence_abs": 0.00018315638888734178,
+      "D_exact": 7.406805208054479e-08,
+      "D_reduced_exact": 3.6010888715409806e-10,
+      "D_quadratic_scalar": 3.601125591016292e-10,
+      "ratio_full_to_quadratic_scalar": 205.68028025826686
+    }
+  ],
+  "memory_model": {
+    "a": 0.4,
+    "b": 0.3,
+    "c": 0.2,
+    "gamma": 2.0,
+    "full_eigenvalues": [
+      {
+        "real": -0.3633399734659244,
+        "imag": 0.0
+      },
+      {
+        "real": -2.0366600265340757,
+        "imag": 0.0
+      }
+    ],
+    "low_frequency_relative_error": 9.999999999996108e-05,
+    "order_one_frequency_relative_error": 1.0
+  },
+  "sources": [
+    {
+      "path": "co-scientist-outputs/thermal-closure-c1-v1/benchmark_spec.json",
+      "sha256": "06d030e8d051af1daffff1195bff30c613d599b0916e06c547bcfc0aec11ebc5"
+    },
+    {
+      "path": "co-scientist-outputs/thermal-closure-c1-v1/thermal_closure.md",
+      "sha256": "47a19bb8a3e4a27315f6cce0b29400dd304c46169dcc717096140574c7026c57"
+    },
+    {
+      "path": "/home/sprite/workspace/co-scientist-outputs/reduction-t2-v1/reduction_theorem.md",
+      "sha256": "e6f9016b89932674fc10ab2a16b30183df098a5ed4736a6b452d90e00af9cf4b"
+    }
+  ],
+  "verification_script_sha256": "e48f7d9eaee6f1b6e4d3da349ff9669325cdf0ef68083ed6ca146ca475001456",
+  "limits": [
+    "Proof requires uniform dissipativity, a norm-small residual and trajectory confinement for the time interval considered.",
+    "The generic cubic-cross-term example illustrates entropy Taylor assumptions, not the stronger metric-normal-coordinate condition.",
+    "No invariant manifold follows from a tube estimate alone; no state/matter/bath action or curvature coupling is derived.",
+    "Synthetic numerical checks illustrate the analytic bounds, not proof of the assumptions for a physical system."
+  ],
+  "status": {
+    "T2a_absolute_bound_proved_conditionally": true,
+    "benchmark_exact_invariant_population_plane": true,
+    "benchmark_scalar_relative_dominance_unconditional": false,
+    "general_invariant_manifold_proved": false,
+    "T3_unique_local_action_proved": false,
+    "induced_FR_coupling_derived": false,
+    "observational_data_accessed": false
+  }
+}

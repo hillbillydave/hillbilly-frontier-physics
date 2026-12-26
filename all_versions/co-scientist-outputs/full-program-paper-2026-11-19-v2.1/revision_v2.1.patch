@@ -1,0 +1,273 @@
+--- v2.0/full_paper.md
++++ v2.1/full_paper.md
+@@ -1,16 +1,16 @@
+ # Hillbilly Frontier Physics: A Unified Research Framework, Mathematical Reconstruction, and Controlled Informational Response
+ 
+-**David E. Blackwell**  
++**Author and Framework Developer: David E. Blackwell**  
+ Hillbilly Storm Chasers Research Division  
+ ORCID: 0009-0001-8447-9113
+ 
+-**Full working manuscript · 18 November 2026 · Version 2.0**
+-
+-*Draft for human author and contributor review. This synthesis preserves attribution to Ian Beardsley for the joint resonance and three-dimensional field studies. Final authorship, affiliations, contributions, funding and competing-interest declarations require human approval. One framework is presented with distinct evidentiary layers; no established unified physical mechanism is claimed.*
++**Full working manuscript · 19 November 2026 · Version 2.1**
++
++*Single-author working manuscript. David E. Blackwell is the author and developer of the Unified Frontier Framework and its associated ODIM-based research program. Formal source credits and tool-use disclosure are stated separately below. Funding and competing-interest statements require author completion before submission. One framework is presented with distinct evidentiary layers; no established unified physical mechanism is claimed.*
+ 
+ ## Abstract
+ 
+-Observer-dependent information geometry can be defined operationally without identifying it with physical spacetime. We consolidate the ODIM, ODIM-U, QSTF, Foundry and Hillbilly Frontier research program from its source audits through a source-responsive many-state reduction benchmark. A version-resolved register of 29 publication records anchors repairs to transformations, rate-coordinate identities, radial variations and computational implementations. The original nonminimal scalar/gravity sector yields checked bulk equations and a conditional mass-normalized Yukawa branch for an independent scalar; it does not yet solve the joint state–metric–reference theory. Relative entropy is quadratic at equal states, motivating a smooth signed modular-energy coordinate rather than a square-root prescription. Exact two-level thermal calculations separate population response from coherence and reveal the importance of the reference protocol. For many states, a Gibbs information projection gives an exact entropy decomposition, while an adjoint-generator criterion characterizes exact observable closure. Fixed-rate diagonal driving is source-blind. Source-dependent thermal-reset rates instead produce a nonzero susceptibility and an exactly closed scalar response. State reduction remains conditional: the inherited source coupling has a weak-static-source transverse-to-reduced entropy ratio near 48.778, whereas an energy-aligned coupling admits an all-history certificate below an illustrative 1% tolerance on a declared weak one-sided domain. Earlier collider, galaxy, resonance, optical and warp calculations remain within their audited scopes. A frozen QSTF workflow reproduces 728 exploratory sensitivity ratios with 76 regression tests; a reserved 13-source archival cohort remains unconfirmed and its measurement bodies are excluded from the accompanying archive. The result is a full mathematical and computational research checkpoint with reproducible source code, explicit counterexamples and unresolved physical matching conditions—not a derivation of gravity from information or an observational validation of the unified program.
++Observer-dependent information geometry can be defined operationally without identifying it with physical spacetime. This manuscript consolidates the ODIM, ODIM-U, QSTF, Foundry and Hillbilly Frontier research program from its internal source examinations through a source-responsive many-state reduction benchmark. A version-resolved register of 29 publication records anchors repairs to transformations, rate-coordinate identities, radial variations and computational implementations. The original nonminimal scalar/gravity sector yields checked bulk equations and a conditional mass-normalized Yukawa branch for an independent scalar; it does not yet solve the joint state–metric–reference theory. Relative entropy is quadratic at equal states, motivating a smooth signed modular-energy coordinate rather than a square-root prescription. Exact two-level thermal calculations separate population response from coherence and reveal the importance of the reference protocol. For many states, a Gibbs information projection gives an exact entropy decomposition, while an adjoint-generator criterion characterizes exact observable closure. Fixed-rate diagonal driving is source-blind. Source-dependent thermal-reset rates instead produce a nonzero susceptibility and an exactly closed scalar response. State reduction remains conditional: the inherited source coupling has a weak-static-source transverse-to-reduced entropy ratio near 48.778, whereas an energy-aligned coupling admits an all-history certificate below an illustrative 1% tolerance on a declared weak one-sided domain. Earlier collider, galaxy, resonance, optical and warp calculations remain within their tested scopes. A frozen QSTF workflow reproduces 728 exploratory sensitivity ratios with 76 regression tests; a reserved 13-source archival cohort remains unconfirmed and its measurement bodies are excluded from the accompanying archive. The result is a full mathematical and computational research checkpoint with reproducible source code, explicit counterexamples and unresolved physical matching conditions—not a derivation of gravity from information or an observational validation of the unified program.
+ 
+ **Keywords:** information geometry; relative entropy; modular energy; GKSL dynamics; observable closure; scalar–tensor models; reproducibility; Hillbilly Frontier Physics.
+ 
+@@ -18,16 +18,25 @@
+ 
+ ## 1. Introduction
+ 
++### 1.1. Authorship and development history
++
++The Unified Frontier Framework and its associated ODIM-based research program were developed by David E. Blackwell. The results presented in this manuscript reflect the framework's continuing internal development process, including benchmark studies, mathematical verification, theorem refinement, counterexample analysis, model revision, and identification of unresolved assumptions. All adopted definitions, benchmark selections, theorem statements, interpretations, and conclusions are the responsibility of the author.
++
++The closure architecture, benchmark sequence, theorem roadmap and selection of adopted mathematical structures form part of this single-author research program. Proposed constructions, successful and failed derivations, counterexamples, mathematical corrections, open problems and future theorem targets are presented as stages of that internal development. The framework architecture, research direction, accepted assumptions and final interpretations remain under the author's direction and responsibility. Established mathematical results and specifically credited source studies retain their citations; those credits do not imply shared development of the framework architecture.
++
++### 1.2. Scope and organization
++
++
+ 
+ A measurement is made through an instrument, a processing pipeline and a model. Each can affect the distinctions retained in the recorded data. A geometric description constructed from those records can therefore depend on observational access. The physical significance of that dependence is a separate question. A change in a feature-space distance does not, by itself, imply a change in a clock rate, gravitational field or material state.
+ 
+ The research program considered here explored this question through ODIM and ODIM-U, QSTF, the Foundry capacity–expansion framework, radial field models and several application studies [W01–W29]. The papers share terminology and mathematical motifs. They do not yet supply one independently validated mechanism connecting pulsar residuals to gravity, collider cross sections, material response or proposed devices. Treating the shared language as such a mechanism would conceal the assumptions that a test must examine.
+ 
+-The present work consolidates the repairs and computational work through 18 November 2026, extending the earlier 17 November draft with the original-action gravity checkpoint and signed-state reduction program. It carries forward earlier targeted audits, incorporates the v1.1 mathematical supplement, and adds the frozen QSTF supported-format workflow and an external-cohort reservation. Earlier results are identified as carried-forward evidence rather than presented as new experiments performed during manuscript preparation. The underlying publications and historical prototypes are preserved.
+-
+-The contribution is methodological. We make the definitions internally consistent where possible, provide counterexamples where necessary, and record which physical claims remain untested. The mathematical repairs are useful even if the larger physical interpretation ultimately fails. Conversely, a successful unit test cannot substitute for a discriminating observation.
+-
+-In this paper, we retain the measurement-first mathematical core and the operational QSTF definitions, then develop the original-action gravity branch and its unresolved composite closure. We follow the signed-coordinate construction through the two-level benchmark, controlled transverse estimates and the final observable-closure theorem. Fixed-rate and source-dependent many-state models expose both positive reductions and failures. The radial and application audits are then integrated with the software and access-history record. The final discussion identifies the physical assumptions still needed to connect these mathematical modules. The primary research priority is the gravity/state/reference bridge; confirmatory QSTF work remains separately gated.
++The present work consolidates the repairs and computational work through 18 November 2026, extending the earlier 17 November draft with the original-action gravity checkpoint and signed-state reduction program. It carries forward earlier targeted internal analyses, incorporates the v1.1 mathematical supplement, and adds the frozen QSTF supported-format workflow and a held-out archival-cohort reservation. Earlier results are identified as carried-forward evidence rather than presented as new experiments performed during manuscript preparation. The underlying publications and historical prototypes are preserved.
++
++The contribution is methodological. The internal development process makes the definitions internally consistent where possible, supplies counterexamples where necessary, and records which physical claims remain untested. The mathematical repairs are useful even if the larger physical interpretation ultimately fails. Conversely, a successful unit test cannot substitute for a discriminating observation.
++
++This paper retains the measurement-first mathematical core and the operational QSTF definitions, then develops the original-action gravity branch and its unresolved composite closure. The analysis follows the signed-coordinate construction through the two-level benchmark, controlled transverse estimates and the final observable-closure theorem. Fixed-rate and source-dependent many-state models expose both positive reductions and failures. The radial and application analyses are then integrated with the software and access-history record. The final discussion identifies the physical assumptions still needed to connect these mathematical modules. The primary research priority is the gravity/state/reference bridge; confirmatory QSTF work remains separately gated.
+ 
+ 
+ 
+@@ -36,13 +45,13 @@
+ 
+ ### 2.1. Source corpus and version control
+ 
+-The source register contains 29 Academia publication records, including duplicates and distinct versions. Several long works received targeted rather than page-complete review. The register preserves titles, selected versions, file hashes and recorded coverage. It does not certify every bibliography entry or priority claim. In particular, the original Frontier paper is identified by its version DOI, 10.5281/zenodo.19531294, rather than by a concept DOI that now resolves to a later installment.
++The source register contains 29 Academia publication records, including duplicates and distinct versions. Several long works received targeted rather than page-complete examination. The register preserves titles, selected versions, file hashes and recorded coverage. It does not certify every bibliography entry or priority claim. In particular, the original Frontier paper is identified by its version DOI, 10.5281/zenodo.19531294, rather than by a concept DOI that now resolves to a later installment.
+ 
+ The synthesis uses four kinds of evidence: explicit algebraic or geometric calculations; executable numerical checks; reproduction of existing exploratory artifacts; and repository/access metadata. These kinds of evidence answer different questions. The new cohort's hash ledger, for example, checks input identity and records access. It says nothing about forecast skill.
+ 
+ ### 2.2. Equation and claim status
+ 
+-We assign **A** to a relation verified within its stated mathematical or computational domain; **B** to an explicit model assumption; **C** to an unresolved derivation or untested physical identification; and **D** to a specified claim contradicted by algebra, a counterexample or the implementation actually used. A result can be A conditional on B assumptions. The label A never means that the assumptions are established laws of nature.
++The classification assigns **A** to a relation verified within its stated mathematical or computational domain; **B** to an explicit model assumption; **C** to an unresolved derivation or untested physical identification; and **D** to a specified claim contradicted by algebra, a counterexample or the implementation actually used. A result can be A conditional on B assumptions. The label A never means that the assumptions are established laws of nature.
+ 
+ | Construction or claim | Status at the stated checkpoint |
+ |---|---|
+@@ -155,7 +164,7 @@
+ 
+ (8)
+ 
+-The scale, function and reference estimator are additional choices. A Gaussian example with known residual variance gives information 1/σ_r² for its mean and a standardized mean contrast |Δμ|/σ_r. An observed timing residual is not automatically that contrast. We do not identify S_geo with the measured-residual statistic below or recompute an existing catalog using that identification.
++The scale, function and reference estimator are additional choices. A Gaussian example with known residual variance gives information 1/σ_r² for its mean and a standardized mean contrast |Δμ|/σ_r. An observed timing residual is not automatically that contrast. This construction does not identify S_geo with the measured-residual statistic below or recompute an existing catalog using that identification.
+ 
+ 
+ 
+@@ -317,7 +326,7 @@
+ 
+ ### 6.1 Source, conventions and the exact starting point
+ 
+-The source is the selected 20-page local ODIM-U v3.5 PDF, `.academia-profile/pdfs/academia-164986777.pdf`, associated in the corpus register with DOI 10.5281/zenodo.17930969. Its SHA-256 is `aea5a62a124052d1d0562bf34b4e5210ff366214ba9745fca6662ef430691991`. All 20 text pages were read for this checkpoint, with images of pages 6–7 checked for the action and printed equations. This is not a new independent verification of the DOI/version association or a complete scientific audit of every assertion.
++The source is the selected 20-page local ODIM-U v3.5 PDF, `.academia-profile/pdfs/academia-164986777.pdf`, associated in the corpus register with DOI 10.5281/zenodo.17930969. Its SHA-256 is `aea5a62a124052d1d0562bf34b4e5210ff366214ba9745fca6662ef430691991`. All 20 text pages were read for this checkpoint, with images of pages 6–7 checked for the action and printed equations. This is not a new independent verification of the DOI/version association or a complete verification of every scientific assertion.
+ 
+ Use signature (−,+,+,+), units c = ℏ = 1 and
+ 
+@@ -652,7 +661,7 @@
+ | Generic nonlinear stability, energy conditions and extra-mode count | C; flat-background conditions are insufficient |
+ | Emergence of g₀₀ = −Π/E or QSTF physical proper time | C; neither was assumed or derived |
+ 
+-The accompanying run passes **31 named checks**. Those checks include counterexamples to unrestricted positivity claims; their passing does not validate those earlier claims. They are formal consistency tests, not observations, a complete nonlinear stability analysis or an independent review.
++The accompanying run passes **31 named checks**. Those checks include counterexamples to unrestricted positivity claims; their passing does not validate those earlier claims. These formal consistency checks do not supply observational evidence or a complete nonlinear stability analysis.
+ 
+ ### 6.7 Priority from here
+ 
+@@ -712,7 +721,7 @@
+ 
+ ## 8. Exact two-level thermal reference and conditional excitation
+ 
+-The selected reference test system is a two-level Hamiltonian, its thermal reference and the signed modular-energy closure. Its state geometry, closure coordinate and modular derivatives can be computed exactly. We also prove a **conditional Matter–State Excitation Theorem T1** for an explicitly specified open-system toy dynamics: a diagonal source perturbation excites the signed population coordinate, while transverse coherence directions decay.
++The selected reference test system is a two-level Hamiltonian, its thermal reference and the signed modular-energy closure. Its state geometry, closure coordinate and modular derivatives can be computed exactly. Direct calculation proves a **conditional Matter–State Excitation Theorem T1** for an explicitly specified open-system toy dynamics: a diagonal source perturbation excites the signed population coordinate, while transverse coherence directions decay.
+ 
+ The source-to-Hamiltonian coupling in T1 is an additional assumption, not a consequence of the thermal state. The theorem is therefore not a source-derived information-to-gravity result. No curvature coupling F(φ), scalar gravitational action, spatial Yukawa field or complete metric response has been derived from this benchmark.
+ 
+@@ -1087,7 +1096,7 @@
+ 
+ The proposed reduction program can be made precise, but transverse decay, a scalar invariant manifold, relative entropy dominance and a local scalar action are distinct claims.
+ 
+-We establish a conditional **T2a transverse error bound** and an exact **T2b invariant-submanifold criterion**. The official two-level benchmark satisfies the latter under its declared D1 dynamics. Its reduced entropy is the exact population function D_diag(φ), not just φ²/2.
++The analysis establishes a conditional **T2a transverse error bound** and an exact **T2b invariant-submanifold criterion**. The official two-level benchmark satisfies the latter under its declared D1 dynamics. Its reduced entropy is the exact population function D_diag(φ), not just φ²/2.
+ 
+ A new counterexample within D1 is important: without sufficiently strong dephasing, coherence can decay more slowly than the population departure. Both vanish absolutely, yet the neglected entropy eventually dominates the scalar-only quadratic estimate. Therefore the benchmark does not justify unconditional relative scalar dominance.
+ 
+@@ -1334,7 +1343,7 @@
+ 
+ #### 9.7.3 The appropriate action target
+ 
+-With our existing (−,+,+,+) signature, a healthy conventional scalar kinetic term is
++With the adopted (−,+,+,+) signature, a healthy conventional scalar kinetic term is
+ 
+ $$
+ -\frac12Z_{\mathrm{eff}}(\phi)g^{ab}\partial_a\phi\partial_b\phi,
+@@ -2172,7 +2181,7 @@
+ | Full-export rows | 676,472 |
+ | Baseline source/residual-field summaries | 91 |
+ | Sensitivity ratios compared | 728 |
+-| Maximum relative discrepancy from prior audited ratios | 1.8705076748 × 10⁻¹⁴ |
++| Maximum relative discrepancy from previously verified ratios | 1.8705076748 × 10⁻¹⁴ |
+ | Software comparison tolerance | 10⁻¹¹ relative |
+ | Wideband timing files inspected | 76 |
+ | Active / commented TOA-shaped rows | 24,057 / 6,336 |
+@@ -2202,7 +2211,7 @@
+ 
+ The reserved distribution is the institutional Parkes Pulsar Timing Array Third Data Release, part 1, version 2, DOI 10.25919/j4xr-wp05, collection csiro:59374v2 [D1]. CSIRO metadata reports Creative Commons Attribution-ShareAlike 4.0 International licensing. The selected directory contains primary model filenames for 32 sources and matching primary timing filenames for 31.
+ 
+-The uploaded QSTF v2 manuscript already reports NANOGrav and EPTA use. We therefore did not presume that another split of the existing collection, or an unqualified switch to EPTA, would establish an untouched study. The external reservation uses the following metadata-only rule: retain every source with a primary timing/model pair in the selected institutional directory unless its normalized identifier appears in the frozen prior-local census.
++The uploaded QSTF v2 manuscript already reports NANOGrav and EPTA use. The selection procedure therefore did not presume that another split of the existing collection, or an unqualified switch to EPTA, would establish an untouched study. The held-out reservation uses the following metadata-only rule: retain every source with a primary timing/model pair in the selected institutional directory unless its normalized identifier appears in the frozen prior-local census.
+ 
+ That census covered 2,422 file paths and 207 bounded text files outside the raw-upload directory. Upload filenames were considered across alternate and template locations as well as top-level exports. Common B/J aliases were normalized under the explicit recorded map. This excluded 19 sources, including J0125−2327, which was represented in alternate/template files rather than the top-level residual catalog. J1741+1351 was locally represented and also lacked a primary timing file in the selected institutional directory.
+ 
+@@ -2238,11 +2247,11 @@
+ 
+ ### 15.3. Unresolved exposure and eligibility
+ 
+-The local audit is bounded. Other PDF/archive contents, large skipped text, private notebooks and collaborator knowledge are not fully certified. Two earlier broad local-scan attempts were interrupted and are disclosed rather than treated as complete. The whole uploaded 35-page QSTF v2 paper was read for named-source evidence; that review does not substitute for all-paper coverage. Model pretraining exposure cannot be reconstructed.
++The local source examination is bounded. Other PDF/archive contents, large skipped text, private notebooks and unrecorded prior exposure are not fully certified. Two earlier broad local-scan attempts were interrupted and are disclosed rather than treated as complete. The whole uploaded 35-page QSTF v2 paper was read for named-source evidence; that examination does not substitute for all-paper coverage. Model pretraining exposure cannot be reconstructed.
+ 
+ No completed investigator declaration had been supplied at the manuscript checkpoint. The request to draft this paper is not interpreted as such a declaration. The machine-readable flags therefore remain false for untouched-cohort certification, author sign-off and permission to conduct the confirmatory comparison.
+ 
+-The selected data are archival. They could support a blinded historical forecast evaluation if eligibility, history and protocol requirements are satisfied. They are not newly acquired prospective observations. Template/calibration provenance and pre-origin model initialization still need a future-information audit. Hash identity does not establish causal data generation.
++The selected data are archival. They could support a blinded historical forecast evaluation if eligibility, history and protocol requirements are satisfied. They are not newly acquired prospective observations. Template/calibration provenance and pre-origin model initialization still need a future-information check. Hash identity does not establish causal data generation.
+ 
+ 
+ 
+@@ -2289,7 +2298,7 @@
+ 
+ Its modes depend on the supplied parameters. Generic coupling changes the frequencies. Resonance therefore remains an effective postulate unless the geometry supplies the dynamics and frequency independently.
+ 
+-The separately audited damped-wave reference does not turn a prescribed 5c center trajectory into measured propulsion. A positive quadratic field diagnostic is not an all-observer spacetime energy-condition test. Similarly, a virtual vehicle with imposed thrust law and feedback hover is a control simulation, not a force measurement [W22]. The Kerr-descent analogy uses a displayed baseline without a spin parameter; numerical reversals, clipping and step counts are not by themselves horizon or singularity diagnostics [W18]. Version-linked original repositories and the associated physical calibrations remain incomplete.
++The separately tested damped-wave reference does not turn a prescribed 5c center trajectory into measured propulsion. A positive quadratic field diagnostic is not an all-observer spacetime energy-condition test. Similarly, a virtual vehicle with imposed thrust law and feedback hover is a control simulation, not a force measurement [W22]. The Kerr-descent analogy uses a displayed baseline without a spin parameter; numerical reversals, clipping and step counts are not by themselves horizon or singularity diagnostics [W18]. Version-linked original repositories and the associated physical calibrations remain incomplete.
+ 
+ ### 16.4. Material-response algebra
+ 
+@@ -2343,7 +2352,7 @@
+ 
+ The optical positioning archive compares 22 experimental configurations from 20 publications, preserving differences in mechanism, power basis, viewing conditions and force meaning. It is a representative comparison, not an exhaustive priority review. Its calibrated-visibility and force-budget conclusions constrain the slab proposal without claiming a universal limit on all optical architectures.
+ 
+-The independent warp reference audit measured spatial order approximately 2.027 and Appendix-A temporal order approximately 1.020 on its own refinement sequence, while split-damping Verlet and implicit midpoint approached order two. The interactive solver's different shorter refinement sequence gave approximately 2.109 and 1.040. These are different sequences, not inconsistent estimates of a single reported run. The long GPU calculation and moving-shift model were not reproduced, and no propulsion validation follows.
++The separate warp-reference calculation measured spatial order approximately 2.027 and Appendix-A temporal order approximately 1.020 on its own refinement sequence, while split-damping Verlet and implicit midpoint approached order two. The interactive solver's different shorter refinement sequence gave approximately 2.109 and 1.040. These are different sequences, not inconsistent estimates of a single reported run. The long GPU calculation and moving-shift model were not reproduced, and no propulsion validation follows.
+ 
+ 
+ 
+@@ -2360,7 +2369,7 @@
+ 
+ A valid implementation must exclude future information from the timing solution and noise fit as well as from smoothing. Development and leakage testing can use the existing explored collection or mocks. Future-value perturbation tests should leave pre-origin features and fitted training artifacts unchanged. These tests are requirements for the next implementation, not completed results of this paper.
+ 
+-The confirmatory cohort still needs exposure declarations and eligibility review. The forecast origin, horizon and observation-selection rule are not fixed. A strong baseline with justified white/red/chromatic noise treatment is not implemented. Training/tuning rules, one primary score, source/epoch aggregation and dependence-aware uncertainty remain undecided. The success/failure threshold and feasibility assessment are therefore not invented in this manuscript.
++The confirmatory cohort still needs exposure declarations and eligibility assessment. The forecast origin, horizon and observation-selection rule are not fixed. A strong baseline with justified white/red/chromatic noise treatment is not implemented. Training/tuning rules, one primary score, source/epoch aggregation and dependence-aware uncertainty remain undecided. The success/failure threshold and feasibility assessment are therefore not invented in this manuscript.
+ 
+ After those choices and author approval, the full protocol must be externally registered before confirmatory outcome inspection. Preregistration makes the distinction between planned and exploratory analysis explicit [R4]; it does not reconstruct missing access history. The single primary comparison should then be run as prescribed, with a negative or imprecise result reported under the same rule as a positive result.
+ 
+@@ -2374,7 +2383,7 @@
+ 
+ The five recent verifiers contain 31 gravity, 40 thermal, 28 T2, 33 fixed-rate many-state and 30 source-dependent checks. These are separate component records, not independent evidence units or a pooled physical-validation score. The final archive also carries the historical 44-check cross-paper record, 40-test shared core, 56-test CMS package, 20-check bridge record, 76-test QSTF workflow and 18 cohort-record checks. A passing counterexample check verifies a negative conclusion.
+ 
+-All ten selected commands completed successfully in the fresh isolated rerun. Their exact commands, component check counts, exit statuses and logs are recorded in `reproduction_report.json`. Those runs use a temporary extracted copy to preserve the historical records in the workspace. The large galaxy stress ensembles, all legacy application simulations and the original long GPU calculation are not silently claimed to have been rerun. The archive integrity manifest hashes every payload member before execution; scientific verifiers may intentionally rewrite their result JSON files in a reproduced copy.
++All ten selected commands completed successfully in the isolated rerun recorded on 18 November 2026. The present 19 November revision changes authorship and narrative prose, not the mathematical models or executable research code. Their exact commands, component check counts, exit statuses and logs are recorded in `reproduction_report.json`. Those runs use a temporary extracted copy to preserve the historical records in the workspace. The large galaxy stress ensembles, all legacy application simulations and the original long GPU calculation are not silently claimed to have been rerun. The archive integrity manifest hashes every payload member before execution; scientific verifiers may intentionally rewrite their result JSON files in a reproduced copy.
+ 
+ The original papers and long sources retain their recorded coverage limitations. Some bibliographic/priority and source-data provenance questions are unfinished. No author declaration is supplied by this draft, and no new public deposit or DOI is created. Full code means the available research code and notebooks, not third-party installed packages or the Co-scientist hosting service. Three historical app directories contain only dependency records in the current workspace; their missing UI sources are not reconstructed or represented as recovered. The available warp numerical solver is standalone, while its front end still relies on the host components noted in the archive guide.
+ 
+@@ -2388,7 +2397,7 @@
+ 
+ The strongest recent positive result is a nontrivial many-state regime with nonzero source susceptibility, exact observable closure and a continuous-time entropy certificate. The source-dependent reset family also produces a decisive limitation: weak forcing by itself does not enforce scalar state reduction. The inherited source operator points mostly outside the selected modular-energy direction in the reference Fisher geometry. Choosing an energy-aligned source supplies a controlled example, but the alignment remains a constitutive input. This is a testable physical selection problem, not an argument that all information-based physical models fail or succeed together.
+ 
+-The earlier application audits remain important because they prevent an internal consistency result from being mistaken for a new observation. Reproducing a headline galaxy objective does not reproduce a different printed model; an assumed oscillator frequency does not establish its origin; a convergent scalar field solver does not validate a prescribed superluminal trajectory; and deterministic timing statistics do not become measured proper time through their units. The full code and negative results are retained so these distinctions can be checked rather than accepted rhetorically.
++The earlier application analyses remain important because they prevent an internal consistency result from being mistaken for a new observation. Reproducing a headline galaxy objective does not reproduce a different printed model; an assumed oscillator frequency does not establish its origin; a convergent scalar field solver does not validate a prescribed superluminal trajectory; and deterministic timing statistics do not become measured proper time through their units. The full code and negative results are retained so these distinctions can be checked rather than accepted rhetorically.
+ 
+ A single unified presentation is therefore possible without claiming a unified, validated physical mechanism. Its present value is a map of mathematical implications, explicit constitutive choices and empirical obligations. The next physical advance must add a source/reference mechanism, a controlled metric coupling or a genuinely discriminating observation—not merely expand the application list.
+ 
+@@ -2396,7 +2405,7 @@
+ 
+ ## 20. Conclusion
+ 
+-This full working draft consolidates the ODIM/ODIM-U, QSTF, Foundry and Hillbilly Frontier program from its source audits through source-dependent many-state response. It records completed mathematical repairs and executable checks alongside the claims that failed and the physical identifications that remain unresolved.
++This full working draft consolidates the ODIM/ODIM-U, QSTF, Foundry and Hillbilly Frontier program from its internal source examinations through source-dependent many-state response. It records completed mathematical repairs and executable checks alongside the claims that failed and the physical identifications that remain unresolved.
+ 
+ The new informational result is an observable-closure theorem with a geometric entropy certificate and explicit prediction-error control. Source-dependent thermal rates can make the modular-energy coordinate responsive while retaining exact closure. A declared aligned weak-source regime has a uniform relative-state-error bound, whereas the inherited unaligned coupling fails that stronger interpretation even for weak static forcing.
+ 
+@@ -2404,31 +2413,29 @@
+ 
+ 
+ 
+-## Author contributions, AI assistance and declarations
+-
+-
+-**Attribution and review.** The underlying research program and source manuscripts are attributed to David E. Blackwell. The resonance and three-dimensional field studies are joint work with Ian Beardsley and are credited as such. Final authorship, contributor roles and approval of this synthesis require human agreement; no approval is inferred from this draft.
+-
+-**AI assistance.** Academia Co-scientist assisted with source comparison, proposed mathematical repairs, code generation, computational verification, metadata-based cohort preparation and manuscript drafting. Human authors must review the mathematics, citations and code before submission and remain responsible for the scientific claims. This disclosure is not an investigator exposure declaration.
++## Authorship, development history, tool use and declarations
++
++**Author and Framework Developer: David E. Blackwell.** The Unified Frontier Framework, ODIM program, closure architecture, benchmark sequence and theorem roadmap are the author's research program. Selection and adoption of definitions, mathematical structures, benchmark models, assumptions, theorem formulations, interpretations and conclusions are the author's responsibility. Mathematical testing, criticism, correction and revision in this manuscript describe the framework's internal development, not external authorship or co-development of its architecture.
++
++**Development record.** The manuscript records proposed constructions, successful derivations, failed derivations, counterexamples, benchmark studies, theorem refinements, mathematical corrections, open problems and future theorem targets. A rejected construction is retained where it explains a limitation or motivates an adopted theorem. The developmental stages are described through their mathematical results and stated limitations.
++
++**Computational and editorial tool use.** Academia Co-scientist was used as an AI-assisted computational and editorial tool for source comparison, working mathematical formulations, code generation, computational checks, metadata-based cohort preparation and text preparation. Tool outputs were working materials; their selection, adoption, verification and interpretation are the author's responsibility. The tool is not an author or framework developer. The author remains responsible for checking the mathematics, citations and code before submission. This disclosure is not an investigator exposure declaration.
++
++**Source-specific attribution.** The specifically cited resonance and three-dimensional field studies retain their source-level credits to Ian Beardsley [W01,W02]. Those credits do not imply coauthorship of this manuscript, shared ownership of the framework architecture or co-development of the Unified Frontier Framework. Established mathematical methods and primary datasets retain their original references and notices.
+ 
+ **Funding and competing interests.** Final author-supplied statements are required before submission; none are invented here.
+ 
+-**Data and software.** Primary datasets retain their institutional attribution and licensing. The clean software commit, machine-readable verification records and cohort manifest are identified in Appendix A. A local Git freeze and workspace archive are not a public software deposit. No new public DOI is asserted for the repair packages.
++**Data and software.** Primary datasets retain their institutional attribution and licensing. The clean software commit, machine-readable verification records and cohort manifest are identified in Appendix A. A local Git freeze and workspace archive are not a public software deposit. No new public DOI is asserted for the research packages.
+ 
+ **Ethical scope.** Peaceful-use intent [W23] is retained as an author preference. It does not revoke existing licenses, establish legal enforceability or supply scientific evidence for a device. No new human-exposure experiment is proposed.
+ 
+-
+-
+ ## Acknowledgments
+ 
+-
+-The author acknowledges the observational collaborations and data custodians whose records underlie the source studies. The collaborative contributions of Ian Beardsley are retained without presuming approval of the present wording. The author's dedication to Ashley and family is respected without using personal commitment as evidence for a physical hypothesis.
+-
+-
++The author acknowledges the observational data providers and custodians whose records underlie the cited studies. Ian Beardsley is acknowledged for the specifically credited resonance and field source studies [W01,W02], without implying approval of this manuscript or co-development of its framework architecture. Ashley and family are acknowledged for personal support; personal commitment is not used as evidence for a physical hypothesis.
+ 
+ ## Appendix A. Complete archive and execution map
+ 
+-The archive root preserves `co-scientist-outputs/` and the available `apps/` source paths. The new manuscript is in `paper/`; the archive README explains dependencies, integrity verification and rerun groups. `MANIFEST.json` records path, byte count and SHA-256 for payload files. `reproduction_report.json` records the fresh isolated reruns. Original per-module results are preserved as evidence, with their original dates and scientific limits.
++The archive root preserves `co-scientist-outputs/` and the available `apps/` source paths. The new manuscript is in `paper/`; the archive README explains dependencies, integrity verification and rerun groups. `MANIFEST.json` records path, byte count and SHA-256 for payload files. `reproduction_report.json` records the isolated reruns of 18 November 2026. Original per-module results are preserved as evidence, with their original dates and scientific limits.
+ 
+ | Component | Primary entry point or record |
+ |---|---|
+@@ -2438,13 +2445,15 @@
+ | Fixed-rate many-state classification | `co-scientist-outputs/many-state-gksl-t3-v1/verify_many_state.py` |
+ | Source-dependent responsive benchmark | `co-scientist-outputs/source-dependent-gksl-t3-v1/verify_source_dependent.py` |
+ | Frozen supported QSTF code | `co-scientist-outputs/qstf-workflow-v2/software/qstf_cli.py self-test` |
+-| Shared cross-domain repair core | `co-scientist-outputs/unified-research-audit/repair_bundle/test_repair_core.py` |
++| Cross-domain repair core | `co-scientist-outputs/unified-research-audit/repair_bundle/test_repair_core.py` |
+ | CMS repair | `co-scientist-outputs/odim-full-audit/repair_package/test_odim_fixed.py` |
+ | Cohort record verifier, not outcome analysis | `co-scientist-outputs/qstf-confirmatory-cohort-v1/scripts/verify_record.py` |
+ | Galaxy uncertainty source and all draws | `co-scientist-outputs/hillbilly-uncertainty/` |
+ | Warp solver and available UI source | `apps/refineYourWarpBubbleModel/` |
+ 
+-The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The 26 reserved measurement bodies are excluded; access declarations remain unsigned. No automatic command is supplied that unblinds those bodies or runs a confirmatory forecast.
++The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated through the Word/LibreOffice pipeline; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 2.1 manuscript.
++
++The 26 reserved measurement bodies are excluded; access declarations remain unsigned. No automatic command is supplied that unblinds those bodies or runs a confirmatory forecast.
+ 
+ 
+ 

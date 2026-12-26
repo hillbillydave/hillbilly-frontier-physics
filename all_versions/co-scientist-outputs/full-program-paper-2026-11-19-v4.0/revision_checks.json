@@ -1,0 +1,53 @@
+{
+  "revision": "4.0",
+  "base_manuscript_sha256": "76dd6a36fa028d54b631eea7fa1ef939664c823cae3901a948cf3b6a01dbd65b",
+  "revised_manuscript_sha256": "36693c5ac302f85f50e19a63bc9a789465d57cdf6e018d52e0a90845c01a6eda",
+  "parts": 7,
+  "main_chapters": 25,
+  "bibliography_unchanged": true,
+  "numbered_equation_labels": 32,
+  "numbered_equation_content_unchanged": true,
+  "appendices_A_to_D_display_math_unchanged": true,
+  "deferred_empirical_protocol_preserved": true,
+  "T3_canonical_labels": [
+    "T3A",
+    "T3B",
+    "T3C",
+    "T3D",
+    "T3E"
+  ],
+  "T3_domain_program_retained": "T3.6",
+  "maximum_alignment_in_T4E_2": true,
+  "no_new_zip": true,
+  "historical_component_tests_rerun": false,
+  "LaTeX_compiled": false,
+  "relocated_chapters": {
+    "fixed_rate_control": "Appendix E",
+    "QSTF": "Appendix F",
+    "radial": "Appendix G",
+    "applications": "Appendix H",
+    "cohort": "Appendix I",
+    "reproducibility": "Appendix J",
+    "gravity_bridge_limits": "Appendix K"
+  },
+  "explicit_cross_references_resolve": true,
+  "cross_reference_missing": {
+    "sections": [],
+    "chapters": [],
+    "appendices": [],
+    "appendix_sections": []
+  },
+  "appendix_letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K"
+  ]
+}

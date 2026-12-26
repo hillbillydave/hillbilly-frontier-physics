@@ -1,0 +1,275 @@
+{
+  "revision": "4.8.1",
+  "scope": "Synthetic mathematical/component/counterexample checks only; no physical metric law, bath elimination or real timing null calibrated",
+  "checks_passed": 41,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "compact_ball_reference_variance_floor",
+      "passed": true,
+      "certified_floor": 0.18309601539832393
+    },
+    {
+      "name": "compact_ball_source_variance_floor",
+      "passed": true,
+      "certified_floor": 0.6531367969024634
+    },
+    {
+      "name": "alignment_scores_in_unit_interval",
+      "passed": true
+    },
+    {
+      "name": "C1_segment_integral_identity",
+      "passed": true,
+      "max_error": 6.04438721296674e-12
+    },
+    {
+      "name": "moment_bound_certifies_sampled_pairs",
+      "passed": true,
+      "L_K_upper_bound": 94.81364169631685,
+      "sampled_max_slope": 1.3538401629941277
+    },
+    {
+      "name": "finite_bound_need_not_certify_useful_tolerance",
+      "passed": true,
+      "diameter_bound": 22.755274007116043
+    },
+    {
+      "name": "C1_remainder_not_necessarily_quadratic",
+      "passed": true
+    },
+    {
+      "name": "constant_A_potential_stress_divergence_identity",
+      "passed": true,
+      "max_error": 8.881784197001252e-16
+    },
+    {
+      "name": "mismatched_kinetic_coefficients_extra_divergence",
+      "passed": true
+    },
+    {
+      "name": "generic_scalar_does_not_conserve_stress",
+      "passed": true,
+      "example": "F=exp(-t), V=0, Minkowski"
+    },
+    {
+      "name": "wave_compatible_affine_scalar_conserves_stress",
+      "passed": true
+    },
+    {
+      "name": "matter_exchange_can_cancel_information_divergence",
+      "passed": true
+    },
+    {
+      "name": "zero_field_zero_potential_removes_candidate_stress",
+      "passed": true
+    },
+    {
+      "name": "nonzero_vacuum_potential_does_not_remove_stress",
+      "passed": true
+    },
+    {
+      "name": "small_scalar_value_does_not_control_gradient_stress",
+      "passed": true,
+      "stress_00_for_all_epsilon": 0.85
+    },
+    {
+      "name": "ordinary_action_does_not_yield_damped_trajectory",
+      "passed": true
+    },
+    {
+      "name": "positive_oscillator_energy_not_action_lower_bound",
+      "passed": true
+    },
+    {
+      "name": "overdamped_fixture_integrates_tau_0.1",
+      "passed": true
+    },
+    {
+      "name": "position_bound_tau_0.1",
+      "passed": true,
+      "observed": 0.06369820756511868,
+      "bound": 0.3926022726030411
+    },
+    {
+      "name": "derivative_initial_layer_bound_tau_0.1",
+      "passed": true
+    },
+    {
+      "name": "overdamped_fixture_integrates_tau_0.03",
+      "passed": true
+    },
+    {
+      "name": "position_bound_tau_0.03",
+      "passed": true,
+      "observed": 0.021840959830089324,
+      "bound": 0.11453261369921795
+    },
+    {
+      "name": "derivative_initial_layer_bound_tau_0.03",
+      "passed": true
+    },
+    {
+      "name": "overdamped_fixture_integrates_tau_0.01",
+      "passed": true
+    },
+    {
+      "name": "position_bound_tau_0.01",
+      "passed": true,
+      "observed": 0.007725189977238478,
+      "bound": 0.037930124076863206
+    },
+    {
+      "name": "derivative_initial_layer_bound_tau_0.01",
+      "passed": true
+    },
+    {
+      "name": "overdamped_fixture_integrates_tau_0.003",
+      "passed": true
+    },
+    {
+      "name": "position_bound_tau_0.003",
+      "passed": true,
+      "observed": 0.002383542390709259,
+      "bound": 0.01135455646550364
+    },
+    {
+      "name": "derivative_initial_layer_bound_tau_0.003",
+      "passed": true
+    },
+    {
+      "name": "bounded_velocity_still_has_initial_derivative_layer",
+      "passed": true,
+      "initial_derivative_error": 0.81
+    },
+    {
+      "name": "timescale_alone_does_not_bound_position_error",
+      "passed": true,
+      "unit_time_values": [
+        0.371653189043668,
+        0.36824824320279953,
+        0.3679162383154282
+      ]
+    },
+    {
+      "name": "overdamped_initial_layer_can_be_excluded",
+      "passed": true
+    },
+    {
+      "name": "unbiased_F_ratio_mean_not_one",
+      "passed": true
+    },
+    {
+      "name": "divisor_n_ratio_mean_matches_retained_mock",
+      "passed": true
+    },
+    {
+      "name": "small_training_sample_inverse_variance_mean_not_finite",
+      "passed": true
+    },
+    {
+      "name": "same_samples_divisor_scaling_exact",
+      "passed": true
+    },
+    {
+      "name": "independent_normal_F_law_synthetic_rehearsal",
+      "passed": true,
+      "max_CDF_discrepancy": 0.004674178000122153,
+      "simulation_check_tolerance": 0.015,
+      "scientific_significance_threshold": false
+    },
+    {
+      "name": "scaled_F_law_divisor_n_rehearsal",
+      "passed": true
+    },
+    {
+      "name": "ratio_statistic_random_under_population_null",
+      "passed": true
+    },
+    {
+      "name": "correlated_Gaussian_centered_variance_not_iid_chisquare",
+      "passed": true
+    },
+    {
+      "name": "conditional_on_training_variance_is_scaled_chisquare_not_random_denominator",
+      "passed": true
+    }
+  ],
+  "results": {
+    "reference_fixture": {
+      "center": [
+        0.0,
+        0.0,
+        0.7
+      ],
+      "radius": 0.12,
+      "source_coefficients": [
+        0.4,
+        0.2,
+        1.0
+      ],
+      "variance_K_floor": 0.18309601539832393,
+      "variance_M_floor": 0.6531367969024634,
+      "conservative_L_K": 94.81364169631685,
+      "physical_tolerance_chosen": false
+    },
+    "overdamped_fixture": {
+      "a": 0.7,
+      "initial_position": 0.3,
+      "initial_velocity": 0.8,
+      "w": 0.81,
+      "M_T_upper_bound": 2.08,
+      "solver": "Radau",
+      "rtol": 2e-10,
+      "atol": 2e-12,
+      "interval": [
+        0,
+        3
+      ],
+      "cases": [
+        {
+          "tau": 0.1,
+          "max_position_error": 0.06369820756511868,
+          "position_bound": 0.3926022726030411
+        },
+        {
+          "tau": 0.03,
+          "max_position_error": 0.021840959830089324,
+          "position_bound": 0.11453261369921795
+        },
+        {
+          "tau": 0.01,
+          "max_position_error": 0.007725189977238478,
+          "position_bound": 0.037930124076863206
+        },
+        {
+          "tau": 0.003,
+          "max_position_error": 0.002383542390709259,
+          "position_bound": 0.01135455646550364
+        }
+      ]
+    },
+    "Gaussian_null_fixture": {
+      "seed": 2026112046,
+      "train_n": 80,
+      "held_n": 40,
+      "replications": 30000,
+      "population_variance_ratio": 1.0,
+      "unbiased_mean": 1.025974025974026,
+      "divisor_n_scale": 0.9873417721518988,
+      "divisor_n_mean": 1.0129870129870129,
+      "max_CDF_discrepancy": 0.004674178000122153,
+      "real_pipeline_distribution_calibrated": false
+    }
+  },
+  "environment": {
+    "python": "3.13.11",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "script_sha256": "76df407853b8db595b87cb8a9cf79102e039fb67928605e2d5ea701b3c25e74e",
+  "cohort_accessed": false,
+  "protocol_registered": false,
+  "empirical_test_performed": false,
+  "physical_thresholds_selected": false
+}

@@ -1,0 +1,19 @@
+{
+  "checks": 28,
+  "all_pass": true,
+  "D1_final_relative_entropy_ratio": 205.68028025826686,
+  "numerical_details": {
+    "qubit_exact_entropy_transverse_bound": {
+      "max_absolute_error": 0.0,
+      "tolerance": 2e-14
+    },
+    "sample_nonlinear_transverse_comparison_bound": {
+      "max_absolute_error": 0.0,
+      "tolerance": 3e-10
+    },
+    "stable_hidden_mode_elimination_has_exact_memory": {
+      "max_absolute_error": 4.0115480381963664e-16,
+      "tolerance": 2e-13
+    }
+  }
+}

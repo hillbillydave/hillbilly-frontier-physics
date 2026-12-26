@@ -1,0 +1,489 @@
+{
+  "created_at": "2026-11-18T06:01:45.900463+00:00",
+  "scope": "General GKSL population/source identities and two explicit three-level fixtures, not a universal or physical T3 certification",
+  "check_count": 33,
+  "checks": {
+    "population_generator_conserves_probability": true,
+    "bare_thermal_detailed_balance": true,
+    "reference_is_stationary": true,
+    "energy_is_exact_left_relaxation_mode": true,
+    "three_level_Gibbs_mixture_leaves_manifold": true,
+    "variance_monotonicity_formula": true,
+    "Gibbs_mean_coordinate_curvature_formula": true,
+    "Gibbs_chord_second_derivative_kernel_weight": true,
+    "full_GKSL_equals_exact_reset_solution": true,
+    "populations_follow_classical_Q": true,
+    "diagonal_matter_drive_has_zero_closure_effect": true,
+    "scalar_response_residual_is_identically_zero": true,
+    "coherent_state_Gibbs_projection_identity": true,
+    "all_tested_reset_states_stay_full_rank": true,
+    "reset_channel_preserves_trace": true,
+    "reset_channel_Choi_positive": true,
+    "fixed_rates_not_generally_instantaneously_thermal": true,
+    "Gibbs_tangency_fails_in_primary_three_level_fixture": true,
+    "diagonal_projection_identity_on_reset_trajectories": true,
+    "analytic_chord_distance_bound_on_sample_grid": true,
+    "analytic_uniform_relative_bound_on_sample_grid": true,
+    "Delta_grows_from_zero_under_CPTP_bare_thermal_generator": true,
+    "small_initial_Gibbs_regime_certified_for_all_finite_times": true,
+    "large_initial_Gibbs_case_exceeds_one_percent_on_grid": true,
+    "zero_scalar_coherent_counterexample_is_physical": true,
+    "zero_scalar_coherent_state_has_nonzero_transverse_entropy": true,
+    "secondary_fixture_has_detailed_balance": true,
+    "generic_thermal_kinetics_do_not_close_mean_energy": true,
+    "population_residual_annihilates_affine_energy_terms": true,
+    "entropy_controls_generic_population_response_residual": true,
+    "generic_thermal_fixture_has_nonzero_scalar_residual": true,
+    "source_dependent_reset_mean_derivative": true,
+    "source_dependent_rate_candidate_can_excite_closure": true
+  },
+  "numerical_checks": {
+    "population_generator_conserves_probability": {
+      "max_absolute_error": 4.163336342344337e-17,
+      "tolerance": 1e-14
+    },
+    "bare_thermal_detailed_balance": {
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-14
+    },
+    "reference_is_stationary": {
+      "max_absolute_error": 1.0071490538379749e-17,
+      "tolerance": 1e-14
+    },
+    "energy_is_exact_left_relaxation_mode": {
+      "max_absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-14
+    },
+    "full_GKSL_equals_exact_reset_solution": {
+      "max_absolute_error": 2.220446049250313e-16,
+      "tolerance": 3e-14
+    },
+    "populations_follow_classical_Q": {
+      "max_absolute_error": 1.1102230246251565e-16,
+      "tolerance": 2e-14
+    },
+    "diagonal_matter_drive_has_zero_closure_effect": {
+      "max_absolute_error": 0.0,
+      "tolerance": 2e-14
+    },
+    "scalar_response_residual_is_identically_zero": {
+      "max_absolute_error": 4.440892098500626e-16,
+      "tolerance": 2e-14
+    },
+    "coherent_state_Gibbs_projection_identity": {
+      "max_absolute_error": 1.3322676295501878e-15,
+      "tolerance": 3e-14
+    },
+    "reset_channel_preserves_trace": {
+      "max_absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-14
+    },
+    "diagonal_projection_identity_on_reset_trajectories": {
+      "max_absolute_error": 2.3830763751231387e-16,
+      "tolerance": 2e-14
+    },
+    "analytic_chord_distance_bound_on_sample_grid": {
+      "max_absolute_error": 1.4946834900704541e-16,
+      "tolerance": 3e-14
+    },
+    "analytic_uniform_relative_bound_on_sample_grid": {
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-10
+    },
+    "secondary_fixture_has_detailed_balance": {
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-14
+    },
+    "population_residual_annihilates_affine_energy_terms": {
+      "max_absolute_error": 2.1510571102112408e-16,
+      "tolerance": 2e-14
+    },
+    "entropy_controls_generic_population_response_residual": {
+      "max_absolute_error": 0.0,
+      "tolerance": 2e-14
+    },
+    "source_dependent_reset_mean_derivative": {
+      "max_absolute_error": 4.735755190776736e-12,
+      "tolerance": 2e-10
+    }
+  },
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0"
+  },
+  "primary_constants": {
+    "pi": [
+      0.6652409557748219,
+      0.24472847105479764,
+      0.09003057317038048
+    ],
+    "mean_K": 0.4247896173955586,
+    "variance_K": 0.4244045446892545,
+    "tangency_residual_norm_at_lambda_0_4": 0.015256683383050564,
+    "certification_mu": 0.09003057317038048,
+    "certification_curvature_B": 19.84993952140059,
+    "certification_Dred_second_derivative_lower": 0.4244045446892545
+  },
+  "trajectory_summaries": [
+    {
+      "lambda_initial": 0.001,
+      "phi_initial": 0.000651730089846458,
+      "initial_probabilities": [
+        0.6649582871911668,
+        0.2448692299303226,
+        0.09017248287851054
+      ],
+      "peak_sampled_Delta": 1.079647199392885e-15,
+      "peak_Delta_time": 0.7000000000000001,
+      "max_sampled_relative_error": 8.13477597810548e-08,
+      "time_of_max_sampled_relative_error": 8.0,
+      "analytic_uniform_relative_bound": 0.0010950246320575823,
+      "certified_below_illustrative_tolerance": true,
+      "snapshots": [
+        {
+          "time": 0.0,
+          "phi": 0.000651730089846458,
+          "lambda_projection": 0.0009999999999996442,
+          "D_total": 2.1231810460513033e-07,
+          "D_reduced": 2.1231810460499724e-07,
+          "Delta": 1.865965847910617e-32,
+          "relative_entropy_error": 8.788538553422534e-26
+        },
+        {
+          "time": 0.5,
+          "phi": 0.000395294281349146,
+          "lambda_projection": 0.0006066283162337702,
+          "D_total": 7.811585203957031e-08,
+          "D_reduced": 7.811585105576433e-08,
+          "Delta": 9.837916616648703e-16,
+          "relative_entropy_error": 1.2594008109347408e-08
+        },
+        {
+          "time": 1.0,
+          "phi": 0.00023975810124732887,
+          "lambda_projection": 0.00036797461590824636,
+          "D_total": 2.8739088272527062e-08,
+          "D_reduced": 2.8739087338124867e-08,
+          "Delta": 9.34396323318434e-16,
+          "relative_entropy_error": 3.2513082699006834e-08
+        },
+        {
+          "time": 2.0,
+          "phi": 8.820207630319344e-05,
+          "lambda_projection": 0.0001353831850202494,
+          "D_total": 3.889659653395167e-09,
+          "D_reduced": 3.889659416713642e-09,
+          "Delta": 2.366892745338691e-16,
+          "relative_entropy_error": 6.085089957152261e-08
+        },
+        {
+          "time": 4.0,
+          "phi": 1.1936852978550006e-05,
+          "lambda_projection": 1.8322999695958002e-05,
+          "D_total": 7.124387884562516e-11,
+          "D_reduced": 7.124387325761063e-11,
+          "Delta": 5.588816022900731e-18,
+          "relative_entropy_error": 7.844626867340773e-08
+        },
+        {
+          "time": 8.0,
+          "phi": 2.1863108862303294e-07,
+          "lambda_projection": 3.355999169500307e-07,
+          "D_total": 2.3899776220049216e-14,
+          "D_reduced": 2.389977426373832e-14,
+          "Delta": 1.944193095628021e-21,
+          "relative_entropy_error": 8.13477597810548e-08
+        }
+      ]
+    },
+    {
+      "lambda_initial": 0.1,
+      "phi_initial": 0.06782518820744168,
+      "initial_probabilities": [
+        0.6361855139199953,
+        0.2586537279263507,
+        0.10516075815365392
+      ],
+      "peak_sampled_Delta": 1.126935526020884e-07,
+      "peak_Delta_time": 0.72,
+      "max_sampled_relative_error": 0.0008394125572283599,
+      "time_of_max_sampled_relative_error": 8.0,
+      "analytic_uniform_relative_bound": 11.859608663924776,
+      "certified_below_illustrative_tolerance": false,
+      "snapshots": [
+        {
+          "time": 0.0,
+          "phi": 0.06782518820744168,
+          "lambda_projection": 0.10000000000000014,
+          "D_total": 0.0022384192463477115,
+          "D_reduced": 0.0022384192463477115,
+          "Delta": 0.0,
+          "relative_entropy_error": 0.0
+        },
+        {
+          "time": 0.5,
+          "phi": 0.04113805614859313,
+          "lambda_projection": 0.06158945857705372,
+          "D_total": 0.0008321935015394262,
+          "D_reduced": 0.0008320922941339648,
+          "Delta": 1.0120740545528222e-07,
+          "relative_entropy_error": 0.00012163002369901539
+        },
+        {
+          "time": 1.0,
+          "phi": 0.024951492335101546,
+          "lambda_projection": 0.03771713163433219,
+          "D_total": 0.0003082032535503716,
+          "D_reduced": 0.00030810402367772787,
+          "Delta": 9.922987264011075e-08,
+          "relative_entropy_error": 0.00032206613680548255
+        },
+        {
+          "time": 2.0,
+          "phi": 0.009179141056630685,
+          "lambda_projection": 0.014009622522078786,
+          "D_total": 4.199355912408785e-05,
+          "D_reduced": 4.1967606641234086e-05,
+          "Delta": 2.5952482853411808e-08,
+          "relative_entropy_error": 0.0006183932068194932
+        },
+        {
+          "time": 4.0,
+          "phi": 0.0012422616547679338,
+          "lambda_projection": 0.0019053923176061201,
+          "D_total": 7.7182888472115e-07,
+          "D_reduced": 7.712058948173075e-07,
+          "Delta": 6.229899039568134e-10,
+          "relative_entropy_error": 0.0008078126841916771
+        },
+        {
+          "time": 8.0,
+          "phi": 2.2752815874050843e-05,
+          "lambda_projection": 3.4925202288378175e-05,
+          "D_total": 2.5906012387634444e-10,
+          "D_reduced": 2.588428479406017e-10,
+          "Delta": 2.17275936910092e-13,
+          "relative_entropy_error": 0.0008394125572283599
+        }
+      ]
+    },
+    {
+      "lambda_initial": 0.4,
+      "phi_initial": 0.303130954310838,
+      "initial_probabilities": [
+        0.5405388318516458,
+        0.2966540006808555,
+        0.16280716746749876
+      ],
+      "peak_sampled_Delta": 3.208976269137041e-05,
+      "peak_Delta_time": 0.76,
+      "max_sampled_relative_error": 0.014507285681836454,
+      "time_of_max_sampled_relative_error": 8.0,
+      "analytic_uniform_relative_bound": 236.89119408333843,
+      "certified_below_illustrative_tolerance": false,
+      "snapshots": [
+        {
+          "time": 0.0,
+          "phi": 0.303130954310838,
+          "lambda_projection": 0.4000000000000004,
+          "D_total": 0.0413244985210364,
+          "D_reduced": 0.04132449852103649,
+          "Delta": 3.788841027473064e-32,
+          "relative_entropy_error": 9.168510600423453e-31
+        },
+        {
+          "time": 0.5,
+          "phi": 0.1838582176974727,
+          "lambda_projection": 0.25539162515343744,
+          "D_total": 0.015806992212340602,
+          "D_reduced": 0.01577930096433957,
+          "Delta": 2.7691248000959473e-05,
+          "relative_entropy_error": 0.0017549096796835493
+        },
+        {
+          "time": 1.0,
+          "phi": 0.11151564607363709,
+          "lambda_projection": 0.16056367044486167,
+          "D_total": 0.005982459926978451,
+          "D_reduced": 0.005953075325954116,
+          "Delta": 2.938460102433722e-05,
+          "relative_entropy_error": 0.004936037159856981
+        },
+        {
+          "time": 2.0,
+          "phi": 0.041024313559441965,
+          "lambda_projection": 0.06142326876721282,
+          "D_total": 0.000835959459421115,
+          "D_reduced": 0.0008275347258159477,
+          "Delta": 8.424733605158926e-06,
+          "relative_entropy_error": 0.01018051973208998
+        },
+        {
+          "time": 4.0,
+          "phi": 0.005552037095154687,
+          "lambda_projection": 0.008492866716335232,
+          "D_total": 1.5590104993375374e-05,
+          "D_reduced": 1.5376883565863564e-05,
+          "Delta": 2.132214275103194e-07,
+          "relative_entropy_error": 0.013866361580812614
+        },
+        {
+          "time": 8.0,
+          "phi": 0.00010168910653170996,
+          "lambda_projection": 0.00015608338313186296,
+          "D_total": 5.2451213230002026e-09,
+          "D_reduced": 5.170116959276376e-09,
+          "Delta": 7.500436373673e-11,
+          "relative_entropy_error": 0.014507285681836454
+        }
+      ]
+    },
+    {
+      "lambda_initial": 0.8,
+      "phi_initial": 0.6796365107208323,
+      "initial_probabilities": [
+        0.4017595785333554,
+        0.32893292228890664,
+        0.2693074991777379
+      ],
+      "peak_sampled_Delta": 0.0005578589666802804,
+      "peak_Delta_time": 0.78,
+      "max_sampled_relative_error": 0.061455435868960843,
+      "time_of_max_sampled_relative_error": 8.0,
+      "analytic_uniform_relative_bound": 1190.8080082715908,
+      "certified_below_illustrative_tolerance": false,
+      "snapshots": [
+        {
+          "time": 0.0,
+          "phi": 0.6796365107208323,
+          "lambda_projection": 0.7999999999999998,
+          "D_total": 0.1897428683356859,
+          "D_reduced": 0.18974286833568582,
+          "Delta": 2.671952100552736e-32,
+          "relative_entropy_error": 1.4081963258959597e-31
+        },
+        {
+          "time": 0.5,
+          "phi": 0.4122203812122987,
+          "lambda_projection": 0.5227361364399973,
+          "D_total": 0.0746260113826352,
+          "D_reduced": 0.07415800182509857,
+          "Delta": 0.0004680095575365405,
+          "relative_entropy_error": 0.006310978532570762
+        },
+        {
+          "time": 1.0,
+          "phi": 0.2500242997636888,
+          "lambda_projection": 0.3371777303883579,
+          "D_total": 0.029090009032324803,
+          "D_reduced": 0.028565815477940314,
+          "Delta": 0.0005241935543844533,
+          "relative_entropy_error": 0.01835037948730212
+        },
+        {
+          "time": 2.0,
+          "phi": 0.091978799676347,
+          "lambda_projection": 0.1338184772314933,
+          "D_total": 0.004244258049524252,
+          "D_reduced": 0.004079137870941613,
+          "Delta": 0.00016512017858265966,
+          "relative_entropy_error": 0.040479185506064774
+        },
+        {
+          "time": 4.0,
+          "phi": 0.01244797690596208,
+          "lambda_projection": 0.01896039032657232,
+          "D_total": 8.155961148346125e-05,
+          "D_reduced": 7.707639405772958e-05,
+          "Delta": 4.483217425730668e-06,
+          "relative_entropy_error": 0.05816589476633761
+        },
+        {
+          "time": 8.0,
+          "phi": 0.00022799264990490409,
+          "lambda_projection": 0.00034991988738148694,
+          "D_total": 2.7584936529470903e-08,
+          "D_reduced": 2.598784235055402e-08,
+          "Delta": 1.5970941789471371e-09,
+          "relative_entropy_error": 0.061455435868960843
+        }
+      ]
+    }
+  ],
+  "secondary_fixture": {
+    "Q": [
+      [
+        -0.15032147244080551,
+        0.4086161269630488,
+        0.0
+      ],
+      [
+        0.15032147244080551,
+        -0.5312009650519633,
+        0.3332201378216908
+      ],
+      [
+        0.0,
+        0.12258483808891463,
+        -0.3332201378216908
+      ]
+    ],
+    "Q_transpose_K": [
+      0.15032147244080551,
+      -0.2860312888741341,
+      -0.3332201378216908
+    ],
+    "affine_energy_coefficients": [
+      0.08546082037957509,
+      -0.24177080513124816
+    ],
+    "energy_orthogonal_remainder": [
+      0.06486065206123043,
+      -0.12972130412246102,
+      0.06486065206123043
+    ],
+    "response_bound_C": 0.28160236056327353,
+    "max_sampled_absolute_response_residual": 0.1321603977825882
+  },
+  "source_correction_candidate": {
+    "status": "Algebraic alternative, not a physically adopted law",
+    "covariance_K_m": 0.0138676885189266
+  },
+  "provenance": [
+    {
+      "path": "/home/sprite/workspace/co-scientist-outputs/many-state-gksl-t3-v1/benchmark_spec.json",
+      "sha256": "8a53d753372faf65d96e09803e9ff8456748bd03d673b2bf39a145df3991963c"
+    },
+    {
+      "path": "co-scientist-outputs/thermal-closure-c1-v1/benchmark_spec.json",
+      "sha256": "06d030e8d051af1daffff1195bff30c613d599b0916e06c547bcfc0aec11ebc5"
+    },
+    {
+      "path": "/home/sprite/workspace/co-scientist-outputs/many-state-gksl-t3-v1/many_state_gksl.md",
+      "sha256": "a296b09aff34c6d8c20664ddd1a0b050a578099874509b9a4ec88ecb5e451309"
+    }
+  ],
+  "verification_script_sha256": "182053520911544f07a506476bd1c9c5d38739d9a5f3f3fdffee606c9db72b3c",
+  "limits": [
+    "One-percent tolerance and fixtures are illustrative, not user-approved physical accuracy.",
+    "Only the separately derived analytic bound certifies a continuous-time relative-entropy regime; sampled maxima alone do not.",
+    "The primary model uses diagonal jump operators in addition to population jumps.",
+    "Fixed rates do not generally represent an equilibrium bath for the driven H_J.",
+    "Source-dependent rates are a proposed modification, not silently included in the original family.",
+    "No action, Zeff, Veff, FR, gravitational prediction or observational validation is claimed."
+  ],
+  "status": {
+    "proposed_fixed_rate_source_excites_phi": false,
+    "primary_Gibbs_manifold_invariant": false,
+    "primary_Delta_monotone_for_all_states": false,
+    "primary_state_converges_to_sigma": true,
+    "primary_scalar_response_exact": true,
+    "primary_small_initial_Gibbs_regime_uniformly_controlled": true,
+    "all_state_relative_control": false,
+    "universal_T3_proved": false,
+    "physical_matter_bath_law_derived": false,
+    "observational_measurements_accessed": false
+  }
+}

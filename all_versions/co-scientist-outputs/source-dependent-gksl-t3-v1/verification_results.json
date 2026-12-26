@@ -1,0 +1,283 @@
+{
+  "created_at": "2026-11-18T06:40:48.748513+00:00",
+  "check_count": 30,
+  "checks": {
+    "adjoint_K_is_exactly_affine_for_all_tested_sources": true,
+    "full_jump_GKSL_equals_driven_reset_generator": true,
+    "observable_response_residual_is_zero_for_coherent_states": true,
+    "rates_satisfy_instantaneous_thermal_detailed_balance": true,
+    "diagonal_dephasing_jumps_do_not_change_energy_adjoint": true,
+    "all_tested_quantum_states_remain_full_rank": true,
+    "thermal_reset_channel_is_trace_preserving": true,
+    "thermal_reset_channel_Choi_positive": true,
+    "inherited_unaligned_static_source_derivative": true,
+    "inherited_unaligned_has_nonzero_source_susceptibility": true,
+    "energy_aligned_static_source_derivative": true,
+    "energy_aligned_has_nonzero_source_susceptibility": true,
+    "inherited_coupling_fails_one_percent_state_reduction": true,
+    "weak_static_entropy_limit_matches_small_source": true,
+    "inherited_unaligned_dynamic_susceptibility": true,
+    "energy_aligned_dynamic_susceptibility": true,
+    "mixture_variance_interval_bound_identity": true,
+    "interval_second_moment_pointwise_identity": true,
+    "all_history_analytic_certificate_is_below_one_percent": true,
+    "alignment_is_exact_for_energy_coupling": true,
+    "independent_reduced_and_population_trajectories_agree": true,
+    "Gibbs_entropy_identity_on_driven_trajectories": true,
+    "one_sided_drives_obey_analytic_entropy_certificate": true,
+    "one_sided_drives_stay_in_declared_energy_interval": true,
+    "sign_changing_source_has_scalar_zero": true,
+    "scalar_zero_can_retain_positive_transverse_entropy": true,
+    "root_has_zero_modular_energy_contrast": true,
+    "weak_static_alignment_ratio": true,
+    "inherited_unaligned_source_alignment_classification": true,
+    "energy_aligned_source_alignment_classification": true
+  },
+  "numerical_checks": {
+    "adjoint_K_is_exactly_affine_for_all_tested_sources": {
+      "max_absolute_error": 2.220446049250313e-16,
+      "tolerance": 2e-14
+    },
+    "full_jump_GKSL_equals_driven_reset_generator": {
+      "max_absolute_error": 2.220446049250313e-16,
+      "tolerance": 3e-14
+    },
+    "observable_response_residual_is_zero_for_coherent_states": {
+      "max_absolute_error": 4.440892098500626e-16,
+      "tolerance": 2e-14
+    },
+    "rates_satisfy_instantaneous_thermal_detailed_balance": {
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-14
+    },
+    "diagonal_dephasing_jumps_do_not_change_energy_adjoint": {
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-14
+    },
+    "thermal_reset_channel_is_trace_preserving": {
+      "max_absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-14
+    },
+    "inherited_unaligned_static_source_derivative": {
+      "max_absolute_error": 7.2694072983381375e-12,
+      "tolerance": 3e-10
+    },
+    "energy_aligned_static_source_derivative": {
+      "max_absolute_error": 2.7704505356496156e-12,
+      "tolerance": 3e-10
+    },
+    "weak_static_entropy_limit_matches_small_source": {
+      "max_absolute_error": 0.001169290800191231,
+      "tolerance": 0.01
+    },
+    "inherited_unaligned_dynamic_susceptibility": {
+      "max_absolute_error": 1.6166167281961754e-07,
+      "tolerance": 5e-05
+    },
+    "energy_aligned_dynamic_susceptibility": {
+      "max_absolute_error": 8.81973930965677e-08,
+      "tolerance": 5e-05
+    },
+    "independent_reduced_and_population_trajectories_agree": {
+      "max_absolute_error": 2.4665599424045226e-16,
+      "tolerance": 3e-12
+    },
+    "Gibbs_entropy_identity_on_driven_trajectories": {
+      "max_absolute_error": 2.388475207961389e-19,
+      "tolerance": 2e-14
+    },
+    "one_sided_drives_obey_analytic_entropy_certificate": {
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-09
+    },
+    "one_sided_drives_stay_in_declared_energy_interval": {
+      "max_absolute_error": 0.0,
+      "tolerance": 3e-13
+    },
+    "root_has_zero_modular_energy_contrast": {
+      "max_absolute_error": 9.373092573822804e-16,
+      "tolerance": 3e-13
+    }
+  },
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0"
+  },
+  "weak_source_geometry": {
+    "inherited_unaligned": {
+      "Cov_K_M": 0.0138676885189266,
+      "Var_M": 0.022556248290918728,
+      "correlation_squared": 0.020089136261770925,
+      "weak_static_entropy_ratio_limit": 48.77814809803309,
+      "static_phi_derivative": -0.021286980656509365
+    },
+    "energy_aligned": {
+      "Cov_K_M": 0.4244045446892545,
+      "Var_M": 0.4244045446892545,
+      "correlation_squared": 1.0,
+      "weak_static_entropy_ratio_limit": 0.0,
+      "static_phi_derivative": -0.6514633870673429
+    }
+  },
+  "unaligned_static_cases": [
+    {
+      "J": -0.1,
+      "phi": 0.002257364378628679,
+      "D_reduced": 2.5454423305723904e-06,
+      "Delta": 0.00011088828868166788,
+      "ratio": 43.56346531596046
+    },
+    {
+      "J": -0.01,
+      "phi": 0.00021415929900722388,
+      "D_reduced": 2.2930045696496808e-08,
+      "Delta": 1.105537904327858e-06,
+      "ratio": 48.21350637328905
+    },
+    {
+      "J": -0.001,
+      "phi": 2.1299878337043757e-05,
+      "D_reduced": 2.2684038452671755e-10,
+      "Delta": 1.1051939591235203e-08,
+      "ratio": 48.72121696625625
+    },
+    {
+      "J": 0.001,
+      "phi": -2.1274082365137053e-05,
+      "D_reduced": 2.2629530702533646e-10,
+      "Delta": 1.105117294285556e-08,
+      "ratio": 48.83518393785449
+    },
+    {
+      "J": 0.01,
+      "phi": -0.000211579703431154,
+      "D_reduced": 2.238496973047922e-08,
+      "Delta": 1.1047712565715439e-06,
+      "ratio": 49.35326113339769
+    },
+    {
+      "J": 0.1,
+      "phi": -0.0019994210152498412,
+      "D_reduced": 2.0005193502606975e-06,
+      "Delta": 0.00011012170427177086,
+      "ratio": 55.04655791378392
+    }
+  ],
+  "dynamic_susceptibility": {
+    "inherited_unaligned": {
+      "omega": 0.7,
+      "amplitude": 0.001,
+      "theory": {
+        "real": -0.014286564198999574,
+        "imag": -0.010000594939299702
+      },
+      "measured": {
+        "real": -0.014286561386048502,
+        "imag": -0.010000594751490632
+      },
+      "relative_error": 1.6166167281961754e-07,
+      "DC_phi": 6.450352245654118e-09
+    },
+    "energy_aligned": {
+      "omega": 0.7,
+      "amplitude": 0.001,
+      "theory": {
+        "real": -0.4372237497096261,
+        "imag": -0.3060566247967383
+      },
+      "measured": {
+        "real": -0.4372237027908489,
+        "imag": -0.3060566285781733
+      },
+      "relative_error": 8.81973930965677e-08,
+      "DC_phi": 1.3337151763660464e-07
+    }
+  },
+  "uniform_certificate": {
+    "initial_domain": "Gibbs lambda_i in [0,.001]",
+    "source_domain": "arbitrary prescribed measurable J(t) in [-.001,0], M=H",
+    "mu": 0.09003057317038048,
+    "B": 19.84993952140059,
+    "c": 0.4244045446892545,
+    "phi_max": 0.000651730089846458,
+    "relative_entropy_bound": 0.0010950246320575823,
+    "illustrative_tolerance": 0.01,
+    "scope": "All times on the declared model/domain; ratio only where Dred>0, inequality Delta<=bound*Dred includes equilibrium"
+  },
+  "certified_profile_diagnostics": {
+    "step": {
+      "max_sampled_relative_entropy_error": 7.820887285412719e-08,
+      "max_sampled_Delta": 1.0796369225619724e-15,
+      "final_phi": 0.0006517260854783647,
+      "source_range": [
+        -0.001,
+        -0.001
+      ]
+    },
+    "biased_periodic": {
+      "max_sampled_relative_entropy_error": 1.9825427004511216e-08,
+      "max_sampled_Delta": 2.5434297099062255e-16,
+      "final_phi": 0.0005922501817517369,
+      "source_range": [
+        -0.0009999999999156723,
+        -7.870864630610263e-09
+      ]
+    },
+    "pulses": {
+      "max_sampled_relative_entropy_error": 8.104731558641775e-08,
+      "max_sampled_Delta": 1.079663142706071e-15,
+      "final_phi": 1.422430423226471e-06,
+      "source_range": [
+        -0.001,
+        0.0
+      ]
+    }
+  },
+  "outside_domain_scalar_zero": {
+    "source": ".01*cos(.7*t)",
+    "time": 65.9467446861057,
+    "phi": 9.373092573822804e-16,
+    "Delta": 8.312742317836002e-12,
+    "relative_error": "undefined/infinite at exact scalar zero"
+  },
+  "sources": [
+    {
+      "path": "/home/sprite/workspace/co-scientist-outputs/source-dependent-gksl-t3-v1/benchmark_spec.json",
+      "sha256": "919093785d0480f09cabc7beb485d280fc8b10b128ef5ca8f531123498a8d7ff"
+    },
+    {
+      "path": "co-scientist-outputs/many-state-gksl-t3-v1/benchmark_spec.json",
+      "sha256": "8a53d753372faf65d96e09803e9ff8456748bd03d673b2bf39a145df3991963c"
+    },
+    {
+      "path": "co-scientist-outputs/many-state-gksl-t3-v1/many_state_gksl.md",
+      "sha256": "a296b09aff34c6d8c20664ddd1a0b050a578099874509b9a4ec88ecb5e451309"
+    },
+    {
+      "path": "/home/sprite/workspace/co-scientist-outputs/source-dependent-gksl-t3-v1/source_dependent_t3.md",
+      "sha256": "813bb65e4ea1a45e4cd418205041559fe331c6d25082b608ac20115324770590"
+    }
+  ],
+  "script_sha256": "c7c47459f0ffc09843f980730066c70d1798821625854dc6005b6f1506b036fc",
+  "limits": [
+    "All fixtures are synthetic; the rate/source law is postulated, not microscopically derived.",
+    "Small-source susceptibility is a linear-response result, unlike the exact nonlinear mean-energy ODE.",
+    "Numerical profile maxima do not certify unsampled histories; the separate convex-mixture bound does.",
+    "The all-history certificate assumes energy-aligned diagonal coupling and initial states on the stated Gibbs segment.",
+    "Arbitrary initial coherences, large sources and sign-changing source histories are not covered by that certificate.",
+    "No action, Zeff, Veff, FR coupling, gravity prediction or observational validation."
+  ],
+  "status": {
+    "nonzero_source_susceptibility": true,
+    "adjoint_affine_exact_not_approximate": true,
+    "all_state_observable_closure_exact": true,
+    "inherited_coupling_has_one_percent_state_reduction": false,
+    "aligned_small_one_sided_regime_has_uniform_certificate": true,
+    "arbitrary_source_relative_control": false,
+    "physical_matter_bath_law_derived": false,
+    "universal_information_to_physics_result": false,
+    "observational_data_accessed": false
+  }
+}

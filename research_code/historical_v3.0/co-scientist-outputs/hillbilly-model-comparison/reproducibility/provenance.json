@@ -1,0 +1,38 @@
+{
+  "paper_version_doi": "10.5281/zenodo.19531294",
+  "concept_doi": "10.5281/zenodo.19531293",
+  "paper_md5": "5b07e6ae5c0d257e6204b2c83e7e88fa",
+  "github_commit": "2e9c3c87797fd6d3aabc2b96d618601b46935c91",
+  "sources": [
+    {
+      "path": "inputs/mw_rotation_data.csv",
+      "url": "https://raw.githubusercontent.com/hillbillydave/dark_matter/2e9c3c87797fd6d3aabc2b96d618601b46935c91/mw_rotation_data.csv",
+      "sha256": "7ab0e48eecab18c1791039e17d5d6a6dc2a545214d7d9dc5c4bdf17ca6189c3a",
+      "status": "Author repository values; observational provenance not independently verified"
+    },
+    {
+      "path": "inputs/draco_rotation_data.csv",
+      "url": "https://raw.githubusercontent.com/hillbillydave/dark_matter/2e9c3c87797fd6d3aabc2b96d618601b46935c91/draco_rotation_data.csv",
+      "sha256": "95313bef123452d7c3af9f1677aac5e15be75f9ca701c8f8d920c1ff6ec304c8",
+      "status": "Author repository values; observational provenance not independently verified"
+    },
+    {
+      "path_in_author_repository": "capacity_regime_hybrid_v3_3.py",
+      "url": "https://raw.githubusercontent.com/hillbillydave/dark_matter/2e9c3c87797fd6d3aabc2b96d618601b46935c91/capacity_regime_hybrid_v3_3.py",
+      "sha256": "170243979812d0494fe421e8c1aeba213b83e8e23e09a1abb28865267df8094f",
+      "local_snapshot": "inputs/author_v3_3.py"
+    },
+    {
+      "path_in_author_repository": "New Text Document.txt",
+      "url": "https://raw.githubusercontent.com/hillbillydave/dark_matter/2e9c3c87797fd6d3aabc2b96d618601b46935c91/New%20Text%20Document.txt",
+      "sha256": "f5ee7102a35a67205d3e0f4452e7dbe430f2dabb5d68943c864733812b5e0e1a",
+      "local_snapshot": "inputs/author_joint_fit_log.txt"
+    },
+    {
+      "path_in_author_repository": "README.md",
+      "url": "https://raw.githubusercontent.com/hillbillydave/dark_matter/2e9c3c87797fd6d3aabc2b96d618601b46935c91/README.md",
+      "sha256": "961dbdb38593caf8bbe7d6d1f718897c886d7e0f58c5c8b3c87d2b73df653dd0"
+    }
+  ],
+  "matplotlib_version": "3.11.2"
+}

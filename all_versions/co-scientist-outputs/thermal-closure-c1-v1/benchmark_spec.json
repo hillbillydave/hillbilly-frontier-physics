@@ -1,0 +1,37 @@
+{
+  "benchmark": "C1 two-level thermal reference system",
+  "version": "1.0",
+  "status": "User-selected theoretical reference test system; not a completed information-to-gravity theory",
+  "user_request_time_utc": "2026-11-18 04:33 UTC",
+  "units": "hbar = k_B = c = 1 unless stated otherwise",
+  "accepted_reference_definition": {
+    "Hamiltonian": "H0 = diag(0, E0)",
+    "thermal_inverse_temperature": "beta_T > 0; not the earlier gravitational beta coupling",
+    "domain": "E0 > 0; theta0 = beta_T E0 finite and strictly positive",
+    "reference": "sigma0 = diag(p0, q0), q0 = 1/(1+exp(theta0)), p0 = 1-q0",
+    "modular_generator": "K0 = theta0 |1><1|; additive identity shifts are immaterial",
+    "state": "rho = [[1-q,c],[conjugate(c),q]], 0<q<1 and abs(c)^2<q(1-q)",
+    "closure": "phi = Tr[(rho-sigma0) A0]/sqrt(v0) = (q-q0)/sqrt(p0*q0)",
+    "A0": "K0-Tr(sigma0*K0) I",
+    "v0": "theta0^2*p0*q0"
+  },
+  "illustrative_dynamics_D1": {
+    "status": "Explicit additional toy-model assumptions; not supplied by the thermal definition or approved as physical laws",
+    "reference_protocol": "Hold sigma0 fixed for the driven comparison; separately analyze instantaneous sigma_J",
+    "source": "J = Delta T_ab U^a U^b / Lambda^4 along a specified material worldline",
+    "source_coupling": "theta_J = theta0 + g_J J; beta_T fixed; restrict theta_J>0",
+    "target_population": "q_J = 1/(1+exp(theta_J))",
+    "rates": "Gamma_up=Gamma*q_J; Gamma_down=Gamma*(1-q_J); Gamma>0; gamma_d>=0",
+    "Hamiltonian": "H_J = diag(0,theta_J/beta_T); no transverse driving",
+    "population_equation": "dq/ds = -Gamma*(q-q_J)",
+    "coherence_equation": "dc/ds = (i E_J - Gamma/2 - gamma_d)c",
+    "clock": "s is proper time along the specified material worldline; not an emergent QSTF clock",
+    "limits": "No bath/matter stress-conservation closure, spatial propagation law, state-induced FR coupling or gravitational action derived"
+  },
+  "verification_fixture": {
+    "theta0": "log(3)",
+    "q0": "1/4",
+    "p0": "3/4",
+    "role": "Exact software fixture only; no measured temperature, gap or gravity parameter is inferred"
+  }
+}

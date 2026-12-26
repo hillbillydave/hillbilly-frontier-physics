@@ -1,0 +1,18 @@
+{
+  "revision": "2.2",
+  "date": "2026-11-19",
+  "author_and_framework_developer": "David E. Blackwell",
+  "overarching_framework": "The Hillbilly Frontier Physics Framework",
+  "user_supplied_framework_description_included": true,
+  "framework_component_list_count": 9,
+  "display_equations_unchanged": true,
+  "display_equation_count": 187,
+  "bibliography_unchanged": true,
+  "prior_single_author_and_source_credit_statements_preserved": true,
+  "no_new_mathematical_or_observational_results_claimed": true,
+  "base_manuscript_sha256": "1be9e29cd8554e4aa42304367c9b2acc2c22eac77a47764c32a6d256abf9dfb7",
+  "revised_manuscript_sha256": "2e2865e38a117a49770e2a69cf13448333b0a20d59b64b8cf45927d99251f945",
+  "research_rerun_record_date": "2026-11-18",
+  "LaTeX_compiled": false,
+  "inherited_scientific_payload_files_byte_preserved": 244
+}

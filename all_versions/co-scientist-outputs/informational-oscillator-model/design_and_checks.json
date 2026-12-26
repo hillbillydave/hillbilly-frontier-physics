@@ -1,0 +1,27 @@
+{
+  "zeta": 0.04282649945814525,
+  "drive_frequency_Hz": 1.0020395033302576,
+  "normalized_drive": 0.09013408131571188,
+  "generalized_drive_R_per_s2": 0.03558350902566784,
+  "generalized_drive_B_per_s2": 0.01779175451283392,
+  "min_steady_amplitude_ratio": 0.9510001609928961,
+  "max_steady_amplitude_ratio": 1.0489998224165924,
+  "transient_at_20s_bound": 0.005029428190411099,
+  "conservative_transient_bound": 0.007869653470528577,
+  "successful_multistarts": 2,
+  "uncertainty_grid_points": 2001,
+  "free_analytic_max_error_normalized": 1.524555731657884e-09,
+  "free_normalized_energy_max_drift": 5.723954643599427e-10,
+  "tight_solver_max_difference_normalized": 1.2067493670997465e-09,
+  "Fn_equation_1_N": 2.2102190943042335e-42,
+  "hc_over_tau2_units_not_force": 1.9864458571489286e-25,
+  "Fn_over_omega2_kg_m": 5.598550368595018e-44,
+  "hc_over_4pi2_units_J_m": 5.031726137193692e-27,
+  "environment": {
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  }
+}

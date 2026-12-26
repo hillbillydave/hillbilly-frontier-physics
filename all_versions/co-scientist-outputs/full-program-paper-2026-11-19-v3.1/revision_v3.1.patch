@@ -1,0 +1,334 @@
+--- v3.0/full_paper.md
++++ v3.1/full_paper.md
+@@ -4,13 +4,13 @@
+ Hillbilly Storm Chasers Research Division  
+ ORCID: 0009-0001-8447-9113
+ 
+-**Checkpoint monograph · November 2026 · Version 3.0 · 19 November 2026**
++**Checkpoint monograph · November 2026 · Version 3.1 · 19 November 2026**
+ 
+ *Single-author working manuscript. The framework architecture and adoption of definitions, assumptions, benchmarks, theorem statements and interpretations are the author's responsibility. Established mathematical methods and source-specific credits retain their citations. Computational/editorial assistance is disclosed separately. This is an active research program, not an established unified theory of nature.*
+ 
+ ## Abstract
+ 
+-The Hillbilly Frontier Physics Framework is organized here as one theorem-development program linking operational information geometry, signed modular-energy coordinates, observable reduction and physical source selection. A finite-dimensional full-rank reference defines a Gibbs information projection and an exact decomposition of relative entropy into retained and discarded contributions. For a prescribed trace-preserving generator, an adjoint-observable theorem separates exact closure from approximate closure, bounds the observable residual by discarded relative entropy and propagates that bound into trajectory error. A commuting source-dependent thermal-reset benchmark has exact observable closure and a nonzero linear susceptibility precisely when the source/modular-energy covariance is nonzero, under nonzero coupling. This does not imply full-state reduction. The weak-static-source entropy ratio is controlled by squared source alignment; the inherited three-level coupling gives a ratio near 48.778, while an aligned weak one-sided domain admits a finite-history certificate within an explicitly instantaneous-rate model. Source selection and alignment are not derived. The present frontier is T4: obtain the source operator and reference from independently specified physical constructions, then compute their alignment and test the resulting response law. Conditional T1 and T2 benchmarks, failed claims, counterexamples, radial corrections, QSTF software checks and archival access records occupy distinct evidentiary roles. A previously derived independent-scalar gravitational branch is retained as a conditional calculation, not an information-to-gravity derivation. Available code and historical results accompany the monograph; reserved measurement bodies remain excluded. No effective gravitational action, warp propulsion or observational confirmation is established.
++The Hillbilly Frontier Physics Framework is organized here as one theorem-development program linking operational information geometry, signed modular-energy coordinates, observable reduction and physical source selection. A finite-dimensional full-rank reference defines a Gibbs information projection and an exact decomposition of relative entropy into retained and discarded contributions. For a prescribed trace-preserving generator, an adjoint-observable theorem separates exact closure from approximate closure, bounds the observable residual by discarded relative entropy and propagates that bound into trajectory error. A commuting source-dependent thermal-reset benchmark has exact observable closure and a nonzero linear susceptibility precisely when the source/modular-energy covariance is nonzero, under nonzero coupling. This does not imply full-state reduction. The weak-static-source entropy ratio is controlled by squared source alignment; the inherited three-level coupling gives a ratio near 48.778, while an aligned weak one-sided domain admits a finite-history certificate within an explicitly instantaneous-rate model. The exact covariance-orthogonal decomposition gives $r_{KM}^2=1/(1+\eta)$, with $\eta$ equal to the leading weak-static entropy ratio. Physical source selection and a mechanism producing alignment are not derived. The present frontier is T4: obtain the source operator and reference from independently specified physical constructions, then compute their alignment and test the resulting response law. Conditional T1 and T2 benchmarks, failed claims, counterexamples, radial corrections, QSTF software checks and archival access records occupy distinct evidentiary roles. A previously derived independent-scalar gravitational branch is retained as a conditional calculation, not an information-to-gravity derivation. Available code and historical results accompany the monograph; reserved measurement bodies remain excluded. No effective gravitational action, warp propulsion or observational confirmation is established.
+ 
+ **Keywords:** Hillbilly Frontier Physics Framework; information projection; modular energy; observable closure; source selection; open quantum systems; reproducibility.
+ 
+@@ -45,20 +45,24 @@
+ 
+ ### 1.2. The theorem ladder and its dependency structure
+ 
+-The checked-stage labels below mean that a stated mathematical or conditional benchmark result is available. They do not mean that the corresponding physical mechanism has been derived for nature or for the whole framework. In particular, T1 and T2 retain their source/bath and operating-domain assumptions, and T3 is an observable theorem, not a universal state-reduction or action theorem.
+-
+-| Stage | Program target | November checkpoint status |
+-|---|---|---|
+-| T1 | Matter–State Excitation | Checked: conditional excitation in the specified thermal benchmark; physical source coupling remains an input |
+-| T2 | Controlled Reduction | Checked: conditional transverse estimates and invariant-plane results; unrestricted relative dominance fails |
+-| T3 | Observable Reduction | Checked: fixed-reference closure/residual/trajectory theorems and specified responsive benchmarks |
+-| T4 | Source Selection | In progress: source/alignment diagnostics established; physical selection mechanism open |
+-| T5 | Variational Emergence | Future target; no reduced effective action derived |
+-| T6 | State–Metric Coupling | Future target; joint state–metric–reference system not closed |
+-| T7 | Information-to-Gravity Matching | Future target; the conditional independent-scalar branch does not complete matching |
+-| T8 | Observational Validation | Future target; no confirmatory result reported |
+-
+-T1–T3 supply tools for testing a candidate physical construction. They do not supply that construction. T4 must determine the physical source operator and reference protocol rather than select them retrospectively for favorable reduction. T5–T7 require further dynamical and variational information; they are not algebraic consequences of a small observable residual. T8 additionally requires a discriminating protocol and eligible data.
++The checked stages retain their stated domains: T1 and T2 are conditional benchmark/reduction results, and T3 is an observable theorem rather than universal state reduction. T4C is proved covariance geometry at fixed reference; T4D is proved threshold theory for the weak-static-source limit. Neither closes physical source selection or provides a universal finite-history certificate.
++
++| Program | Stage | Target | Status |
++|---|---|---|---|
++| Foundations | T1 | Matter–State Excitation | Checked, conditional thermal benchmark |
++| Foundations | T2 | Controlled Reduction | Checked, under declared contraction/invariance assumptions |
++| Foundations | T3 | Observable Reduction | Checked, fixed-reference closure and error theorems |
++| Alignment | T4A | Source Construction | In progress; microscopic construction open |
++| Alignment | T4B | Alignment Emergence | In progress; physical mechanism open |
++| Alignment | T4C | Alignment Stability | Proven, exact fixed-reference covariance identity |
++| Alignment | T4D | Reduction Threshold Theory | Proven, weak-static asymptotic criterion |
++| Alignment | T4E | Matter-to-Source Mapping | In progress; dominant missing physical link |
++| Emergence | T5 | Variational Emergence | Future target |
++| Emergence | T6 | State–Metric Coupling | Future target |
++| Emergence | T7 | Information-to-Gravity Matching | Future target |
++| Validation | T8 | Empirical Validation | Future target; no confirmatory result reported |
++
++T4C converts orthogonal contamination into an exact alignment score. T4D turns that score into a necessary-and-sufficient asymptotic tolerance test in the declared commuting benchmark. T4E must still derive the physical map from matter to the source operator, with an independently justified reference and bath protocol. T5–T7 are not algebraic consequences of these results. T8 additionally requires an eligible cohort and a discriminating, preregistered protocol.
+ 
+ ### 1.3. Eight evidentiary categories
+ 
+@@ -71,7 +75,7 @@
+ | Counterexample | An admissible construction refuting a quantified assertion | Scalar-zero state error under a sign-changing source |
+ | Failed claim | The precise assertion contradicted by calculation or a counterexample | Universal relative scalar dominance; source excitation from fixed diagonal rates |
+ | Open problem | A missing derivation or empirical determination, not a disproved universal possibility | Physical source selection and joint state–metric variation |
+-| Future objective | A planned theorem or test with a success criterion | T4A–T4E and T5–T8 |
++| Future objective | A planned theorem or test with a success criterion | Unresolved T4A/T4B/T4E and T5–T8 |
+ 
+ These categories overlap logically: an exact identity can be a proven result; a conditional theorem can have a benchmark specialization. Labels indicate the role of the claim, not a numerical evidence score. Historical verification files and local checkpoint tables retain their original A/B/C/D conventions; those letters are not the source classes defined in Chapter 11.
+ 
+@@ -933,7 +937,9 @@
+ 
+ # Part III. Source Selection
+ 
+-## 8. T4A — Microscopic source selection
++## 8. T4A source construction and T4E matter-to-source mapping
++
++### 8.1. T4A — Microscopic source construction
+ 
+ The source-dependent benchmark closes the modular-energy observable for every diagonal $M$, but state reduction depends strongly on the source direction. The central physical question is therefore why a meaningful source should align with modular energy. Alignment is not presently derived.
+ 
+@@ -944,6 +950,26 @@
+ **Failure criterion for the claimed derivation.** $M$ remains externally chosen, the reference is retuned after seeing the alignment, or a bath law is assumed solely to recover the desired scalar equation. Such a model can still be a valid benchmark, but it has not solved T4A.
+ 
+ Microscopic validity must include a source-frequency/rate domain. The exact mathematical allowance for arbitrary measurable histories in the instantaneous-rate reset generator is not a derivation that a microscopic Markovian bath follows arbitrarily rapid physical driving.
++
++### 8.2. T4E — Matter-to-source mapping: the dominant open target
++
++The present response calculation starts with a specified source operator:
++
++$$
++M\longrightarrow\phi.
++$$
++
++The missing physical link is schematically
++
++$$
++\boxed{T_{\mu\nu}\longrightarrow M.}
++$$
++
++This arrow is a research target, not an asserted universal function of the stress tensor alone. A microscopic matter/probe interaction, bath specification, reference protocol and coarse-graining rule must determine how the physical source enters the probe Hamiltonian and dissipator. Different microscopic interactions can share the same stress tensor; additional physical data therefore cannot be suppressed without a derivation.
++
++For a justified linear source parameterization $H_J=H+g_JJM$, the operator multiplying the source must be obtained from that interaction rather than selected afterward for favorable $\eta$. The same construction must identify the observable/reference $K$ independently and the domain where its effective bath law is valid. It can then predict $a$, $M_\perp$, $\eta$, susceptibility and reduction error.
++
++**Current status: open; primary missing physical link.** T4C and the asymptotic T4D threshold theory are proved geometric/reduction diagnostics. T4A source construction, T4B physical alignment emergence and T4E matter-to-source mapping remain unresolved. Deriving an unfavorable $\eta$ is an informative result, not permission to redefine the source or reference without declaring a new model.
+ 
+ ## 9. T4B — Alignment emergence target and weak-source theorem
+ 
+@@ -1001,13 +1027,104 @@
+ r_{KM}^2\ge\frac1{1+\delta}.
+ $$
+ 
+-For a strict finite-$J$ certificate, a margin and bounds on the higher-order terms are needed. At 1% the asymptotic threshold is $1/1.01\simeq0.990099$, not merely $0.95$ and not exactly $0.99$.
++An explicit finite-$J$ operating-domain certificate needs a separate finite-source estimate; Chapter 11 distinguishes a limiting threshold from a quantified operating domain. At 1% the asymptotic threshold is $1/1.01\simeq0.990099$, not merely $0.95$ and not exactly $0.99$.
+ 
+ If $C_{KM}=0$, there is no first-order scalar susceptibility; the displayed ratio formula is not evaluated by dividing by zero. Transverse entropy may be order $J^2$ while scalar entropy is of higher order or identically zero. If $V_M=0$, full rank implies an identity source; its squared correlation is undefined and the normalized-alignment classification does not apply.
+ 
+ For $H=K=\operatorname{diag}(0,1,2)$ and inherited $M=\operatorname{diag}(0,0.3,-0.2)$, the recorded squared alignment is approximately $0.0200891$, giving a limiting ratio near $48.77815$. Small amplitude alone does not repair the failure at a small relative tolerance. Exact observable closure nevertheless survives. The calculation identifies a source-selection problem, not a no-go theorem for every informational model.
+ 
+-## 10. T4C — An information-geometric selection principle
++## 10. T4C — Alignment stability theorem
++
++### 10.1. Covariance geometry and domain
++
++Fix the finite-dimensional full-rank reference $\sigma$ and a Hermitian $K$ with $v=\operatorname{Var}_\sigma(K)>0$. For Hermitian observables define $X_c=X-\operatorname{Tr}(\sigma X)I$ and use the real covariance form
++
++$$
++\langle X,Y\rangle_\sigma
++=\operatorname{Cov}_\sigma(X,Y)
++=\frac12\operatorname{Tr}[\sigma(X_cY_c+Y_cX_c)],\qquad
++\operatorname{Var}_\sigma(X)=\operatorname{Tr}(\sigma X_c^2).
++$$
++
++For the commuting benchmark this is ordinary covariance. The symmetrized convention also gives a real symmetric form for general Hermitian operators; an unsymmetrized covariance need not be real. It is positive semidefinite on observables and, since $\sigma$ is full rank, its kernel consists exactly of identity multiples. Thus it is an inner product on observables modulo identity shifts, or equivalently on centered observables. The theorem does not require pretending that a nonzero identity has positive covariance norm.
++
++Let $M$ be Hermitian with $\operatorname{Var}_\sigma(M)>0$. Decompose it as
++
++$$
++M=aK+M_\perp,\qquad
++a=\frac{\operatorname{Cov}_\sigma(K,M)}{v},\qquad
++\operatorname{Cov}_\sigma(K,M_\perp)=0.
++$$
++
++An identity component is absorbed into $M_\perp$ and changes none of the variances or covariances. In centered form this is the orthogonal projection of $M_c$ onto $K_c$ plus its orthogonal remainder.
++
++### 10.2. Theorem T4C and proof
++
++**Theorem — exact alignment stability at fixed reference.** Set $W=\operatorname{Var}_\sigma(M_\perp)$. Under the preceding assumptions,
++
++$$
++\boxed{r_{KM}^2=\frac{a^2v}{a^2v+W}.}
++$$
++
++**Proof.** Bilinearity and orthogonality give
++
++$$
++\operatorname{Cov}_\sigma(K,M)=av,\qquad
++\operatorname{Var}_\sigma(M)=a^2v+2a\operatorname{Cov}_\sigma(K,M_\perp)+W=a^2v+W.
++$$
++
++Substitute these into $r_{KM}^2=\operatorname{Cov}_\sigma(K,M)^2/[v\operatorname{Var}_\sigma(M)]$. The denominator is positive because both required variances are positive. Cancellation proves the identity.
++
++If $a=0$ and $W>0$, the formula gives $r_{KM}^2=0$. If $a=0=W$, the source variance vanishes and normalized alignment is undefined. The next corollary requires $a\ne0$.
++
++**Corollary — orthogonal contamination.** For $a\ne0$, define
++
++$$
++\eta=\frac{W}{a^2v}\ge0.
++$$
++
++Then
++
++$$
++\boxed{r_{KM}^2=\frac1{1+\eta},\qquad
++\frac{1-r_{KM}^2}{r_{KM}^2}=\eta.}
++$$
++
++In particular,
++
++$$
++r_{KM}^2=1-\eta+\frac{\eta^2}{1+\eta}
++=1-\eta+O(\eta^2),\qquad \eta\to0.
++$$
++
++The remainder is nonnegative and at most $\eta^2$. If the orthogonal variance is at most $\varepsilon^2$ times the aligned variance, the exact lower bound is $r_{KM}^2\ge1/(1+\varepsilon^2)$. This proves stability of the geometric alignment score against small relative orthogonal contamination at a fixed reference. It is not a dynamical stability theorem for a moving source, state or reference.
++
++### 10.3. Summary identities: geometry and its entropy consequence
++
++For $a\ne0$ under T4C's assumptions, the source decomposition and normalized correlation give the exact geometric identities
++
++$$
++\boxed{M=aK+M_\perp,\qquad \operatorname{Cov}_\sigma(K,M_\perp)=0,}
++$$
++
++$$
++\boxed{r_{KM}^2=\frac{a^2\operatorname{Var}_\sigma(K)}{a^2\operatorname{Var}_\sigma(K)+\operatorname{Var}_\sigma(M_\perp)},}
++$$
++
++$$
++\boxed{\eta=\frac{\operatorname{Var}_\sigma(M_\perp)}{a^2\operatorname{Var}_\sigma(K)},\qquad r_{KM}^2=\frac1{1+\eta}.}
++$$
++
++Adding the commuting weak-static-source assumptions of Chapter 9 gives
++
++$$
++\boxed{Q_0(M):=\lim_{J\to0,\,J\ne0}\frac{\Delta_{\mathrm{ss}}(J)}{D_{\mathrm{red}}(\phi_{\mathrm{ss}}(J))}
++=\eta=\frac{1-r_{KM}^2}{r_{KM}^2}.}
++$$
++
++The first three boxes are exact covariance geometry. The last is an exact statement about a limit, not an equality for arbitrary finite $J$ or time-dependent histories. The ordinary variance fraction orthogonal to $K$ is $W/\operatorname{Var}_\sigma(M)=\eta/(1+\eta)=1-r_{KM}^2$; $\eta$ itself is orthogonal variance divided by aligned variance, not by total variance.
++
++### 10.4. Retained information-geometric selection principle
+ 
+ **Optimization result.** For Hermitian $X$ with $\operatorname{Var}_\sigma(X)=1$, consider maximizing $\operatorname{Cov}_\sigma(K,X)$. Since $K$ commutes with $\sigma$, this covariance is real. Weighted Cauchy–Schwarz gives
+ 
+@@ -1025,9 +1142,66 @@
+ 
+ **Physical question — open.** Can a microscopic or variational principle realize this optimum without selecting it by hand? The optimization supplies a mathematical target, not a physical selection mechanism. A real system may have interaction, locality, symmetry or resource constraints that exclude the optimizing operator. Those constraints must enter the physical problem before its solution is called an emergence theorem.
+ 
+-## 11. T4D–T4E — Alignment degradation and source classes
+-
+-### 11.1. T4D: descriptive alignment tiers
++## 11. T4D — Reduction threshold theory and universality program
++
++### 11.1. T4D.1 — Generic alignment bound
++
++**Theorem — leading stationary reduction error.** In the commuting thermal-reset benchmark of Chapter 9, with $a\ne0$, the weak-source entropy theorem and T4C give $Q_0(M)=\eta$. Thus
++
++$$
++\boxed{Q_0(M)\le\bar\eta\quad\Longleftrightarrow\quad
++\eta\le\bar\eta\quad\Longleftrightarrow\quad
++r_{KM}^2\ge\frac1{1+\bar\eta},\qquad \bar\eta\ge0.}
++$$
++
++**Proof.** Chapter 9 gives $Q_0=(1-r_{KM}^2)/r_{KM}^2$ under its nonzero-covariance and fixed-reference assumptions. T4C identifies this quotient exactly with $\eta$. Monotonicity of $1/(1+\eta)$ proves the equivalences.
++
++This derives the dependence of leading weak-static state-reconstruction error on the source's orthogonal/aligned variance ratio. It does not derive the source operator from matter. The geometric T4C identity applies to the stated symmetrized covariance form; the entropy consequence here still requires the commuting dynamical setting and cannot be imported into an arbitrary noncommuting bath model.
++
++### 11.2. T4D.2 — Alignment threshold theorem
++
++**Theorem — exact asymptotic threshold.** For a prescribed $\delta>0$, define the weak-static tolerance by $Q_0(M)\le\delta$. Then
++
++$$
++\boxed{Q_0(M)\le\delta\quad\Longleftrightarrow\quad
++\eta\le\delta\quad\Longleftrightarrow\quad
++r_{KM}^2\ge\frac1{1+\delta}.}
++$$
++
++**Proof.** Apply T4D.1 with $\bar\eta=\delta$. This is both necessary and sufficient for the asymptotic criterion, not merely a heuristic sufficient alignment rule.
++
++| Weak-static relative tolerance | Exact squared-alignment threshold | Decimal approximation |
++|---|---|---|
++| 1%: $\delta=0.01$ | $100/101$ | $0.9900990099\ldots$ |
++| 5%: $\delta=0.05$ | $20/21$ | $0.9523809524\ldots$ |
++| 10%: $\delta=0.10$ | $10/11$ | $0.9090909091\ldots$ |
++
++The exact fractions define the threshold; a rounded-down decimal is not a stronger guarantee.
++
++**Finite-source consequence with a margin.** If $\eta<\delta$, the proved limit implies that some $J_*>0$ exists such that $\Delta_{\mathrm{ss}}/D_{\mathrm{red}}<\delta$ for every $0<|J|<J_*$. To prove this, use the definition of the limit with error less than $(\delta-\eta)/2$. If $\eta>\delta$, sufficiently small nonzero sources fail the tolerance by the same argument. At $\eta=\delta$, the leading-order limit alone does not decide the finite-source inequality. A numerical value of $J_*$ requires bounds on higher-order terms. None of these stationary conclusions is an arbitrary-history certificate.
++
++### 11.3. T4D.3 — Universality research program: open
++
++Given matter sectors $\mathcal M_i$ with physically induced source operators $M_i$, derive the corresponding coefficients $a_i$ and contamination ratios $\eta_i$. The question is whether a specified large class has a controlled regime in which $\eta_i$ tends to zero, or instead retains nonvanishing transverse variance relative to its modular-energy component.
++
++A limiting parameter must be identified before an arrow is interpreted as an emergence claim. For example, for a declared family indexed by $\epsilon\to0$, ask whether
++
++$$
++\eta_i(\epsilon)\to0
++$$
++
++uniformly over a specified sector class, or under an explicitly justified meaning of genericity. A genuinely nonvanishing order-one alternative can be expressed as
++
++$$
++0<\liminf_{\epsilon\to0}\eta_i(\epsilon)
++\le\limsup_{\epsilon\to0}\eta_i(\epsilon)<\infty.
++$$
++
++The statement $\eta_i=O(1)$ alone is not the logical alternative to vanishing: a sequence tending to zero is also $O(1)$. Sector labels alone do not specify an asymptotic limit, and no probability measure over physical sectors is assumed here.
++
++A derived tendency to small $\eta_i$ would support an alignment-emergence mechanism in that class. Failure of such a tendency would mean that a stringent one-coordinate reduction needs further physical restrictions, tuning, another retained direction or a higher-dimensional description. Nonvanishing contamination alone is not a proof that every physical completion requires tuning. Physical universality, generic alignment and the mechanisms determining $M_i$ remain open.
++
++### 11.4. Descriptive alignment tiers
+ 
+ The requested qualitative thresholds are made nonoverlapping below; an intermediate interval is included so no score is silently omitted. These are diagnostic labels, not universal physical transitions. All ratio statements are weak-static limits in the commuting benchmark with nonzero covariance.
+ 
+@@ -1041,7 +1215,7 @@
+ 
+ At zero covariance the linear-response/quotient degeneracy must be treated separately. An excellent-tier score just above $0.99$ does not by itself meet a 1% threshold. The exact tolerance threshold, the finite-source remainder and the history domain remain separate checks.
+ 
+-### 11.2. T4E: source classification
++### 11.5. Diagnostic source classes
+ 
+ | Class | Definition and interpretation | What is actually established |
+ |---|---|---|
+@@ -1463,9 +1637,11 @@
+ 
+ The original papers and long sources retain their recorded coverage limitations. Some bibliographic/priority and source-data provenance questions are unfinished. No author declaration is supplied by this draft, and no new public deposit or DOI is created. Full code means the available research code and notebooks, not third-party installed packages or the Co-scientist hosting service. Three historical app directories contain only dependency records in the current workspace; their missing UI sources are not reconstructed or represented as recovered. The available warp numerical solver is standalone, while its front end still relies on the host components noted in the archive guide.
+ 
+-The monograph rewrite changes the organization and expands the proof presentation. It does not retroactively rerun the historical science commands. The 20 new checks in `monograph_checks.json` are identified separately as synthetic consistency tests of mathematical examples and threshold arithmetic. They do not enlarge the observational evidence base. An archive hash verifies file identity, not the truth of every claim inside the file.
++The monograph rewrite changes the organization and expands the proof presentation. It does not retroactively rerun the historical science commands. The v3.0 record `monograph_checks.json` contains 20 synthetic consistency checks. The incremental v3.1 alignment checks are recorded separately in `alignment_checks.json`; neither record is observational evidence. They do not enlarge the observational evidence base. An archive hash verifies file identity, not the truth of every claim inside the file.
+ 
+ ### 16.3. Archive and execution map
++
++**Incremental-revision boundary.** No new full ZIP is produced for v3.1. The archive paths and execution map below describe the frozen v3.0 package; the current v3.1 manuscript and its focused checks are supplied separately while corrections continue.
+ 
+ The archive root preserves `co-scientist-outputs/` and the available `apps/` source paths. The new manuscript is in `paper/`; the archive README explains dependencies, integrity verification and rerun groups. `MANIFEST.json` records path, byte count and SHA-256 for payload files. `reproduction_report.json` records the isolated reruns of 18 November 2026. Original per-module results are preserved as evidence, with their original dates and scientific limits.
+ 
+@@ -1483,7 +1659,7 @@
+ | Galaxy uncertainty source and all draws | `co-scientist-outputs/hillbilly-uncertainty/` |
+ | Warp solver and available UI source | `apps/refineYourWarpBubbleModel/` |
+ 
+-The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated from semantic HTML with self-contained mathematical SVG; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 3.0 monograph.
++The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated from semantic HTML with self-contained mathematical SVG; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 3.1 monograph.
+ 
+ The 26 reserved measurement bodies are excluded; access declarations remain unsigned. No automatic command is supplied that unblinds those bodies or runs a confirmatory forecast.
+ 
+@@ -1567,9 +1743,9 @@
+ 
+ ## 19. Proof obligations and gated empirical testing
+ 
+-### 19.1. The next T4 construction
+-
+-The next candidate should specify its microscopic interaction and admissible controls before computing reduction performance. It should fix a reference from a physical protocol, derive $M$ and the effective generator, calculate $B_J$, and determine whether ordinary commuting covariance or a different response geometry is applicable. Noncommuting extensions must not inherit the commuting susceptibility/ratio formulas without a new derivation.
++### 19.1. Priority: T4E matter-to-source mapping
++
++The next candidate should prioritize T4E: derive the physical matter-to-source map and specify its microscopic interaction and admissible controls before computing reduction performance. It should fix a reference from a physical protocol, derive $M$ and the effective generator, calculate $B_J$, and determine whether ordinary commuting covariance or a different response geometry is applicable. Noncommuting extensions must not inherit the commuting susceptibility/ratio formulas without a new derivation.
+ 
+ A successful submission to the T4 program should report the source-frequency domain of bath validity, the resulting alignment and susceptibility, finite-source remainders, initial-state restrictions and any state/trajectory error bounds. An unaligned or source-blind answer is a legitimate negative result. Changing $K$ or $M$ after examining the outcome defines another model and requires a new recorded test.
+ 
+@@ -1600,7 +1776,7 @@
+ 
+ Derived source selection, a derived alignment mechanism, a joint state–metric–reference theory, variational emergence, gravity derived from information and observational validation are not yet supported. The conditional gravitational branch remains useful as a later matching target, without changing that conclusion.
+ 
+-The Hillbilly Frontier Physics Framework is therefore a coherent theorem-development program rather than a list of mutually confirming applications. Its present advance is to separate an exactly predictable informational observable from the stronger claim that it represents the whole state. The alignment theorem makes that distinction quantitative. Its primary frontier is now **T4 Source Selection**:
++The Hillbilly Frontier Physics Framework is therefore a coherent theorem-development program rather than a list of mutually confirming applications. Its present advance is to separate an exactly predictable informational observable from the stronger claim that it represents the whole state. T4C makes alignment an exact function of orthogonal/aligned source variance, and T4D proves the weak-static threshold criterion. The dominant remaining physical target is **T4E Matter-to-Source Mapping**, within the broader **T4 Source Selection** frontier:
+ 
+ $$
+ \boxed{\begin{gathered}

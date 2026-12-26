@@ -1,0 +1,81 @@
+{
+  "author_function_v2_max_abs_difference": 3.552713678800501e-15,
+  "author_rho_Pi_rescaling_max_abs_difference": 7.105427357601002e-15,
+  "paper_force_zero_kpc": {
+    "spiral_toy": 4.9879963583965585,
+    "dwarf_toy": 1.378120275580711
+  },
+  "author_theta_with_CSV_baryons_chi2_MW": 3136.446255555536,
+  "paper_analytic_derivative_relative_max_error": 4.910268855058932e-11,
+  "spiral_paper_anchor_kms": 200.00000000000003,
+  "spiral_NFW_anchor_kms": 200.0,
+  "dwarf_NFW_anchor_kms": 18.0,
+  "paper_asymptotic_speed_ratio_2r_over_r": 0.5000000000400312,
+  "Newton_Plummer_sigma_R04_numeric": 0.6451518586051174,
+  "Newton_Plummer_sigma_R04_analytic": 0.6451518586051174,
+  "rounded_author_theta_chi2_MW": 57.37856915423514,
+  "rounded_author_theta_chi2_Draco": 305.1524205244536,
+  "rounded_author_theta_chi2_joint": 362.53098967868874,
+  "author_code_peak_halo_speed_003_to_300_kms": 4.468673880019469,
+  "paper_A_Pi0_over_E0": 2.167562239149429e-06,
+  "paper_scan_admissible": 512,
+  "paper_scan_total": 512,
+  "NFW_rho_s_Msun_kpc3": {
+    "spiral_toy": 5554618.933323826,
+    "dwarf_toy": 56525381.862464
+  },
+  "python": "3.14.4",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.1.1",
+  "systems": {
+    "spiral_toy": {
+      "M": 60000000000.0,
+      "a": 3.0,
+      "rs": 20.0,
+      "r_anchor": 10.0,
+      "v_anchor": 200.0
+    },
+    "dwarf_toy": {
+      "M": 300000.0,
+      "a": 0.22,
+      "rs": 1.0,
+      "r_anchor": 0.3,
+      "v_anchor": 18.0
+    }
+  },
+  "paper_parameters": {
+    "alpha": 0.5,
+    "rc": 10.0,
+    "rs": 10.0,
+    "gamma": 2.0,
+    "delta": 0.5,
+    "eta": 2.0,
+    "zeta": 0.5,
+    "lambda": 1.0,
+    "s": 0.0,
+    "M0": 60000000000.0,
+    "r0": 10.0
+  },
+  "code_theta": [
+    1.719,
+    1.462,
+    0.5,
+    0.9258,
+    1.872,
+    1.0,
+    0.748,
+    14.09,
+    1.672,
+    54.04,
+    0.3062,
+    14.85,
+    229.9,
+    2.002
+  ],
+  "warnings": [
+    "Printed potential and lapse have opposite Newtonian weak-field signs.",
+    "Code halo formula differs from printed Pi/E formula.",
+    "Jeans comparison uses toy spherical isolated isotropic systems, not observed galaxies."
+  ]
+}

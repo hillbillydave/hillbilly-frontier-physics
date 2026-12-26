@@ -1,0 +1,38 @@
+check,status,expected,observed,scope
+real_rejects_negative_reference,FAIL,Explicit invalid-parameter exception,exception=None; ratio=-1.0; warnings=,"actual real-data helper; adversarial input, not current defaults"
+real_rejects_negative_boost,FAIL,Explicit invalid-parameter exception,exception=None; ratio=-0.5; warnings=,"actual real-data helper; adversarial input, not current defaults"
+real_rejects_zero_width,FAIL,Explicit invalid-parameter exception,exception=None; ratio=nan; warnings=invalid value encountered in divide,"actual real-data helper; adversarial input, not current defaults"
+real_rejects_infinite_reference,FAIL,Explicit invalid-parameter exception,exception=None; ratio=inf; warnings=invalid value encountered in scalar subtract,"actual real-data helper; adversarial input, not current defaults"
+real_rejects_zero_floor,FAIL,Explicit invalid-parameter exception,exception=None; ratio=inf; warnings=divide by zero encountered in divide; invalid value encountered in scalar subtract,"actual real-data helper; adversarial input, not current defaults"
+synthetic_rejects_negative_reference,PASS,ValueError,ValueError,separate synthetic helper
+synthetic_rejects_negative_boost,PASS,ValueError,ValueError,separate synthetic helper
+synthetic_rejects_zero_width,PASS,ValueError,ValueError,separate synthetic helper
+synthetic_rejects_infinite_reference,PASS,ValueError,ValueError,separate synthetic helper
+synthetic_rejects_zero_floor,PASS,ValueError,ValueError,separate synthetic helper
+real_rejects_zero_halfwidth,FAIL,Explicit positive-halfwidth validation,exception=None; finite=False; warnings=divide by zero encountered in divide; invalid value encountered in divide; invalid value encountered in divide,actual real-data smoother; adversarial input
+negative_S_normal_python,PASS,Reject negative smoothed values,AssertionError,real helper compiled normally
+negative_S_optimized_python,FAIL,Reject negative smoothed values even under Python -O,exception=None; ratio=1000000.0,actual real helper compiled with optimize=2
+conflicting_duplicate_times,FAIL,Reject conflicting duplicates or apply explicit order-independent aggregation,ratios 1.0 and 0.505 after swapping equal-time records,"real summarize helper; latent, not reproduced in current smoothed catalog"
+wideband_parser_bad_mjd,FAIL,Explicit invalid-row error or invalid metadata not counted as valid,active count=0; recorded as directives=['obs.ff 1400 not_an_mjd 1 ao -pp_dm 1 -pp_dme .1'],actual wideband parser loop on fixture; not a report of malformed uploaded data
+wideband_parser_nan_frequency,FAIL,Explicit invalid-row error or invalid metadata not counted as valid,active count=1; frequency=nan,actual wideband parser loop on fixture; not a report of malformed uploaded data
+wideband_parser_missing_dm_value,FAIL,Explicit invalid-row error or invalid metadata not counted as valid,dmcomplete=1; pp_dm=-pp_dme,actual wideband parser loop on fixture; not a report of malformed uploaded data
+rerun_real,PASS,Original script finishes against current inputs with outputs redirected to scratch,completed without changing original output files,whole-script execution
+rerun_synthetic,PASS,Original script finishes against current inputs with outputs redirected to scratch,completed without changing original output files,whole-script execution
+rerun_wideband,PASS,Original script finishes against current inputs with outputs redirected to scratch,completed without changing original output files,whole-script execution
+reproduce_qstf_catalog.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_qstf_sensitivity.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_source_inventory.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_candidate_window_records.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_real-data-report.md,FAIL,Byte-identical regenerated artifact,different,artifact reproducibility; images not byte-compared
+reproduce_test_results.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_synthetic_scenarios.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_synthetic-test-report.md,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_wideband_input_inventory.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_wideband_candidate_window.csv,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+reproduce_wideband-readiness-report.md,PASS,Byte-identical regenerated artifact,identical,artifact reproducibility; images not byte-compared
+independent_all_real_ratios,PASS,All setting ratios agree to relative tolerance 1e-11,728/728; max relative difference=5.95487e-16,independent local-neighbor smoother and explicit interval sum
+current_wideband_numeric_metadata,PASS,"Finite frequency, uncertainty and numerical MJD in supplied timing rows",30393 active/commented rows scanned,"current uploaded collection, including overlapping variants"
+current_wideband_dm_metadata,PASS,Finite numeric DM and positive DM uncertainty in active supplied rows,0 invalid active rows,"current uploaded collection, including overlapping variants"
+current_wideband_unhandled_directives,PASS,No unhandled directives in this supplied collection,0,actual inventory; this is not a general parser test
+current_model_ntoa_checks,PASS,All associated models match active TOA counts,76/76,count check only; not timing-model validation
+interpolation_operator_distinction,INFO,Distinguish linear weight from weight of linear S,"two endpoints S/S_ref=1,100: mean trapezoid weight=0.505; integral mean for linearly interpolated S=0.04651687056553628; quotient=10.856276311376536",method sensitivity illustration; current report explicitly chooses weight interpolation

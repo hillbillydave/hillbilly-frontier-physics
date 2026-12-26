@@ -1,0 +1,29 @@
+{
+  "revision": "4.7",
+  "base_SHA256": "66b6b79269ff4dc7b69fed036f3aa9fdb9de63f8bfd7e62a9081743d0dbfaac2",
+  "manuscript_SHA256": "d1b3a7ea053386229f134d5c6550287221ad4a44f4cede89a70f026702933517",
+  "funding_author_confirmed": true,
+  "competing_interests_author_confirmed": false,
+  "public_deposit": false,
+  "license_selected": false,
+  "abstract_prose_unchanged": true,
+  "title_and_authorship_unchanged": true,
+  "chapter22_byte_identical": true,
+  "preregistration_template_byte_identical": true,
+  "frontier_register_byte_identical": true,
+  "display_math_blocks": 373,
+  "display_reflows_only": [
+    133
+  ],
+  "numbered_equations_1_through_32_preserved": true,
+  "scope_contracts": 275,
+  "all_seven_fields": true,
+  "compacted_contracts": 186,
+  "physical_T4F_T5_T6_T7_completed": false,
+  "protocol_registered": false,
+  "cohort_accessed": false,
+  "empirical_test_performed": false,
+  "full_visual_review_complete": false,
+  "verification_numerical_payload_unchanged": true,
+  "postpass": "Appendix O contraction notation, kernel-fixture notation, and three named References inheritances."
+}

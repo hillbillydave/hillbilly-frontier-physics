@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-11-18T07:13:45.562006+00:00",
+  "archive_bytes": 78281828,
+  "archive_sha256": "453ed6c57ee5f973e2987f5f878fec0d4c4f4d11e5291483eee28b2ee83af371",
+  "payload_files": 263,
+  "zip_entries": 265,
+  "direct_code_or_notebook_files": 59,
+  "CRC_check_pass": true,
+  "all_payload_hashes_match": true,
+  "extracted_integrity_check": {
+    "files_checked": 263,
+    "all_match": true,
+    "mismatches": []
+  },
+  "reserved_bodies_included": false,
+  "source_PDF_SHA256": "aea5a62a124052d1d0562bf34b4e5210ff366214ba9745fca6662ef430691991"
+}

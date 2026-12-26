@@ -1,0 +1,252 @@
+{
+  "revision": "4.8.1",
+  "scope": "Synthetic component/counterexample checks, not proof of a physical reference principle or metric PDE",
+  "checks_passed": 38,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "max_entropy_qubit_Gibbs_form",
+      "passed": true
+    },
+    {
+      "name": "max_entropy_qubit_feasible_grid",
+      "passed": true,
+      "states": 63
+    },
+    {
+      "name": "canonical_partition_one",
+      "passed": true
+    },
+    {
+      "name": "identity_shift_gauge",
+      "passed": true
+    },
+    {
+      "name": "redundant_constraints_do_not_change_state",
+      "passed": true
+    },
+    {
+      "name": "strict_feasible_entropy_increase_from_boundary",
+      "passed": true
+    },
+    {
+      "name": "log_reference_derivative_unbounded_at_boundary",
+      "passed": true
+    },
+    {
+      "name": "original_L2_three_fixed_points",
+      "passed": true
+    },
+    {
+      "name": "original_L2_outputs_full_rank",
+      "passed": true
+    },
+    {
+      "name": "wrong_argument_Lipschitz_product_zero",
+      "passed": true,
+      "L_U_rho": 0.0,
+      "L_F": 1.0
+    },
+    {
+      "name": "one_step_fixed_point_holds",
+      "passed": true
+    },
+    {
+      "name": "one_step_is_not_joint_equilibrium",
+      "passed": true,
+      "mismatch": 0.12061835346224371
+    },
+    {
+      "name": "joint_small_gain_less_than_one",
+      "passed": true,
+      "q": 0.26
+    },
+    {
+      "name": "joint_invariant_closed_state_interval",
+      "passed": true
+    },
+    {
+      "name": "joint_two_fixed_point_equations",
+      "passed": true
+    },
+    {
+      "name": "joint_iterate_contraction",
+      "passed": true
+    },
+    {
+      "name": "parameter_fixed_point_bound",
+      "passed": true,
+      "observed": 0.0013513378959893116,
+      "bound": 0.0013513513513513514
+    },
+    {
+      "name": "norm_at_least_one_does_not_imply_instability",
+      "passed": true
+    },
+    {
+      "name": "degenerate_reference_no_uniform_alignment_Lipschitz",
+      "passed": true
+    },
+    {
+      "name": "identity_source_variance_zero",
+      "passed": true
+    },
+    {
+      "name": "eta_bound_requires_positive_alignment_floor",
+      "passed": true
+    },
+    {
+      "name": "noncommuting_Gibbs_Frechet_derivative",
+      "passed": true,
+      "error": 5.874075342682916e-11
+    },
+    {
+      "name": "Gibbs_derivative_trace_zero",
+      "passed": true
+    },
+    {
+      "name": "Gibbs_derivative_Hermitian",
+      "passed": true
+    },
+    {
+      "name": "relaxation_does_not_preserve_moving_target",
+      "passed": true,
+      "error": -0.688338794853473
+    },
+    {
+      "name": "constant_target_not_automatically_frozen_reference",
+      "passed": true
+    },
+    {
+      "name": "finite_feedback_ODE_integrates",
+      "passed": true
+    },
+    {
+      "name": "reset_trajectory_positivity",
+      "passed": true,
+      "min_eigenvalue": 0.3129171306613029
+    },
+    {
+      "name": "reset_full_rank_lower_bound",
+      "passed": true,
+      "uniform_lower_bound": 0.019028510312017344
+    },
+    {
+      "name": "initial_reference_constraint_satisfied",
+      "passed": true
+    },
+    {
+      "name": "relaxation_reference_constraint_later_violated",
+      "passed": true,
+      "max_error": 0.05503087847629168
+    },
+    {
+      "name": "chosen_geometric_chart_Lorentzian_only",
+      "passed": true
+    },
+    {
+      "name": "state_feedback_is_not_generally_affine_CPTP_map",
+      "passed": true,
+      "affinity_defect": 0.00023335562680128208
+    },
+    {
+      "name": "moving_reference_instantaneous_coherent_entropy_split",
+      "passed": true,
+      "max_error": 2.220446049250313e-16
+    },
+    {
+      "name": "moving_reference_scalar_has_extra_terms",
+      "passed": true,
+      "phidot": 0.13127959346825868,
+      "frozen_reference_prediction": 0.0
+    },
+    {
+      "name": "trace_only_MaxEnt_reference_can_be_modular_degenerate",
+      "passed": true
+    },
+    {
+      "name": "informationally_complete_policy_can_erase_relative_entropy",
+      "passed": true
+    },
+    {
+      "name": "canonical_gauge_not_preserved_by_linear_relaxation",
+      "passed": true
+    }
+  ],
+  "results": {
+    "wrong_argument_counterexample_roots": [
+      -0.9575040240772688,
+      0.0,
+      0.9575040240772688
+    ],
+    "valid_feedback_fixture": {
+      "a": 0.2,
+      "b": 0.15,
+      "c": 0.4,
+      "d": 0.1,
+      "T": 0.2,
+      "q": 0.26,
+      "r_star": 0.027026941660292556,
+      "K_Z": 0.010810776664117023,
+      "state_interval": [
+        -0.7,
+        0.7
+      ],
+      "parameter_interval": [
+        -0.3,
+        0.3
+      ]
+    },
+    "alignment_degeneracy_fixture": [
+      {
+        "epsilon": 0.01,
+        "r2_Z": 0.9999999999999999,
+        "r2_X": 0.0,
+        "operator_distance": 0.014142135623730952
+      },
+      {
+        "epsilon": 0.0001,
+        "r2_Z": 1.0000000000000002,
+        "r2_X": 0.0,
+        "operator_distance": 0.0001414213562373095
+      },
+      {
+        "epsilon": 1e-06,
+        "r2_Z": 1.0,
+        "r2_X": 0.0,
+        "operator_distance": 1.4142135623730952e-06
+      }
+    ],
+    "finite_feedback_ODE": {
+      "initial": [
+        0.2,
+        0.1,
+        0.3,
+        0.005,
+        0.0,
+        0.12,
+        0.1
+      ],
+      "time_interval": [
+        0,
+        4
+      ],
+      "solver": "DOP853",
+      "rtol": 1e-11,
+      "atol": 1e-13,
+      "min_state_eigenvalue": 0.3129171306613029,
+      "full_rank_lower_bound": 0.019028510312017344,
+      "max_reference_compatibility_error": 0.05503087847629168,
+      "nonlinear_affinity_defect": 0.00023335562680128208
+    }
+  },
+  "environment": {
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "script_sha256": "a5921b809657935d6bd61c81acb3a66195f98f52a067ebbb2aa21e9583088e27",
+  "cohort_accessed": false,
+  "protocol_registered": false,
+  "empirical_test_performed": false
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the working monograph supplied in paper/full_paper.pdf when using this research package."
+type: software
+title: "The Hillbilly Frontier Physics Framework: Unified Theorem Program Edition"
+version: "4.8.1"
+authors:
+  - family-names: "Blackwell"
+    given-names: "David E."
+    orcid: "https://orcid.org/0009-0001-8447-9113"
+abstract: "Working research monograph and available research code. Mathematical and synthetic verification results retain their stated hypotheses; physical source selection and empirical validation remain open."

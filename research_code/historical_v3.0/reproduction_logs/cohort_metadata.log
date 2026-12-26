@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Record integrity, not independent historical exposure certification",
+  "checks": {
+    "parent_has_32_sources": true,
+    "13_unique_sorted_sources": true,
+    "selection_unchanged_after_transfers": true,
+    "pretransfer_intent_digest": true,
+    "local_snapshot_digest": true,
+    "parent_metadata_digest": true,
+    "cohort_matches_metadata_rule": true,
+    "no_selected_local_identifier_hits": true,
+    "19_local_overlap_exclusions": true,
+    "26_unique_input_files": true,
+    "each_source_has_tim_and_par": true,
+    "all_input_digest_records_complete": true,
+    "26_successful_logged_transfers": true,
+    "ledger_digests_equal_manifest": true,
+    "byte_count_agrees": true,
+    "no_parsing_or_saved_bodies_recorded": true,
+    "no_certification_or_analysis_permission": true,
+    "source_lock_precedes_every_transfer": true
+  }
+}

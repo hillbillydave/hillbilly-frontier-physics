@@ -1,0 +1,43 @@
+{
+  "manuscript_SHA256": "66b6b79269ff4dc7b69fed036f3aa9fdb9de63f8bfd7e62a9081743d0dbfaac2",
+  "bibliographic_labels": 37,
+  "citation_occurrences": 37,
+  "unique_DOIs": 32,
+  "DOI_labels": 34,
+  "unknown_citation_labels": [],
+  "uncited_labels": [
+    "W03",
+    "W04",
+    "W06",
+    "W11",
+    "W13",
+    "W14",
+    "W17",
+    "W19",
+    "W27"
+  ],
+  "retrieved": 31,
+  "unresolved_DOIs": [],
+  "non_DOI_labels": [
+    "W14",
+    "W23",
+    "W28"
+  ],
+  "full_bibliographic_priority_audit_complete": false,
+  "crossref_datacite_retrieved_unique_DOIs": 31,
+  "independently_verified_OpenAlex_DOIs": [
+    "10.1007/BF01609396"
+  ],
+  "unique_DOIs_with_bibliographic_index_evidence": 32,
+  "failed_initial_registry_attempts": [
+    "10.1007/BF01609396"
+  ],
+  "non_DOI_HTTP403": [
+    "W14",
+    "W23",
+    "W28"
+  ],
+  "retrieved_field_scope": "The historical retrieved=31 field counts Crossref/DataCite responses only; OpenAlex independently resolves the remaining DOI.",
+  "citation_scan_limit": "Bracketed label/range syntax only; source inventory entries may intentionally lack in-text citations.",
+  "all_DOI_landing_pages_or_deposited_fulltexts_checked": false
+}

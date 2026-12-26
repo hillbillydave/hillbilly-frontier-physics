@@ -1,0 +1,15 @@
+{
+  "prepared_at_UTC": "2026-11-20T05:34:25+00:00",
+  "previous_delivery_source": "co-scientist-outputs/github-release-v4.8.1/repository",
+  "manuscript_unchanged": true,
+  "main_line_versions": 18,
+  "loose_code_occurrences": 254,
+  "archive_code_occurrences": 419,
+  "unique_research_code_payloads": 185,
+  "distinct_archive_payloads_scanned": 28,
+  "all_discovered_code_payloads_have_unpacked_copy": true,
+  "candidate_C1_included_as_unadopted_supplement": true,
+  "all_historical_suites_rerun": false,
+  "private_raw_uploads_included": false,
+  "public_upload_performed": false
+}

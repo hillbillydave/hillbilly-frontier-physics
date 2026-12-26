@@ -1,0 +1,834 @@
+{
+  "checks": {
+    "bitflip Fisher contraction identity": true,
+    "uninformative channel has zero Fisher": true,
+    "common mixing channel decreases KL": true,
+    "nonlinear Hessian differs from pullback": true,
+    "QSTF map rank two": true,
+    "QSTF graph curvature": true,
+    "constant diagnostic duration": true,
+    "conflicting duplicate rejected": true,
+    "Foundry square-versus-ratio discrepancy": true,
+    "normal ADM observer rate": true,
+    "coordinate-static lapse with shift differs": true,
+    "written scalar EL sign": true,
+    "old homogeneous kinetic Hamiltonian negative": true,
+    "Part II normalization error": true,
+    "ratio-only entropy can be negative": true,
+    "Part II radial gradient block indefinite": true,
+    "Part II Pi variation": true,
+    "Part II E variation": true,
+    "Part II M variation": true,
+    "printed Part III stencil tends to wrong operator": true,
+    "printed stencil continuum mismatch": true,
+    "appendix operator consistent on radial square": true,
+    "double-centered derivative checkerboard blind spot": true,
+    "repaired radial square Laplacian": true,
+    "repaired backward Euler energy dissipates": true,
+    "Part III rounded coefficients Gaussian": true,
+    "Part III sampled dissipation Gaussian": true,
+    "Part III rounded coefficients PowerLaw": true,
+    "Part III sampled dissipation PowerLaw": true,
+    "Part III rounded coefficients Exponential": true,
+    "Part III sampled dissipation Exponential": true,
+    "Part III rounded coefficients Flat": true,
+    "Part III sampled dissipation Flat": true,
+    "screened exterior mode": true,
+    "solar ratio target cancels": true,
+    "solar internal alpha not identifiable from imposed ratio": true,
+    "printed material point Tc discrepancy": true,
+    "printed material point Jc discrepancy": true,
+    "repaired inverse matches Tc": true,
+    "repaired inverse matches Jc": true,
+    "material controls have a null direction": true,
+    "20kW ideal photon force": true,
+    "one newton requires roughly 150MW in this model": true,
+    "coherent versus incoherent sum are distinct": true
+  },
+  "named_check_count": 44,
+  "superconductor_point": {
+    "L": 1.6197599999999999,
+    "C": 2.9062,
+    "unused_I": -1.0059999999999998,
+    "A": 0.38828,
+    "Ceff": 3.3011467676,
+    "Tc": 299.3518710930644,
+    "Jc": 29461485.04894542
+  },
+  "inverse_fixed_L": {
+    "A": 0.29860088962991377,
+    "Ceff": 2.805298236146452,
+    "C": 2.539856991163491,
+    "L": 0.0
+  },
+  "part3_reconstructed": [
+    {
+      "observer": "Gaussian",
+      "field_final_time": 5.001,
+      "last_logged": {
+        "time": 5.0,
+        "C0": 0.9978808179892115,
+        "C1": 0.045640534960455045,
+        "energy": 0.009820055763225585,
+        "maxdev": 0.017793521270622392,
+        "minE": 0.9972794042633412
+      },
+      "max_sampled_energy_increment": -5.507126821430175e-06,
+      "log": [
+        {
+          "time": 0.0,
+          "C0": 0.9996086723057097,
+          "C1": 0.008047812659118702,
+          "energy": 0.010996775102715265,
+          "maxdev": 0.02499999999999991,
+          "minE": 0.9925
+        },
+        {
+          "time": 0.2,
+          "C0": 0.9994611161906424,
+          "C1": 0.011251282132690315,
+          "energy": 0.010832552429365155,
+          "maxdev": 0.024279417497253153,
+          "minE": 0.9928150117209323
+        },
+        {
+          "time": 0.4,
+          "C0": 0.9993242249347231,
+          "C1": 0.01422397339689915,
+          "energy": 0.010691048368177185,
+          "maxdev": 0.023640528750321188,
+          "minE": 0.9931115972072073
+        },
+        {
+          "time": 0.6,
+          "C0": 0.9991972288787229,
+          "C1": 0.01698248811550009,
+          "energy": 0.010569065537558452,
+          "maxdev": 0.02305900875705369,
+          "minE": 0.993394161477743
+        },
+        {
+          "time": 0.8,
+          "C0": 0.99907941381116,
+          "C1": 0.01954223564241365,
+          "energy": 0.01046386147736244,
+          "maxdev": 0.022527831739963533,
+          "minE": 0.9936641218319493
+        },
+        {
+          "time": 1.0,
+          "C0": 0.998970116981784,
+          "C1": 0.02191751848727224,
+          "energy": 0.010373083465970935,
+          "maxdev": 0.022042269571517892,
+          "minE": 0.9939222541224999
+        },
+        {
+          "time": 1.2,
+          "C0": 0.9988687234010075,
+          "C1": 0.024121611668428068,
+          "energy": 0.010294712717659388,
+          "maxdev": 0.02159832838947584,
+          "minE": 0.9941691594471262
+        },
+        {
+          "time": 1.4000000000000001,
+          "C0": 0.9987746624048424,
+          "C1": 0.026166836389313376,
+          "energy": 0.010227016610585364,
+          "maxdev": 0.021192463685586693,
+          "minE": 0.9944053685050264
+        },
+        {
+          "time": 1.6,
+          "C0": 0.998687404466325,
+          "C1": 0.028064628443450423,
+          "energy": 0.010168507785663314,
+          "maxdev": 0.020821478580361763,
+          "minE": 0.9946313705235202
+        },
+        {
+          "time": 1.8,
+          "C0": 0.9986064582358022,
+          "C1": 0.02982560172407171,
+          "energy": 0.01011790912422806,
+          "maxdev": 0.020482468829864375,
+          "minE": 0.9948476240068199
+        },
+        {
+          "time": 2.0,
+          "C0": 0.9985313677936875,
+          "C1": 0.03145960718802488,
+          "energy": 0.01007412375607054,
+          "maxdev": 0.020172786011587895,
+          "minE": 0.9950545620037836
+        },
+        {
+          "time": 2.2,
+          "C0": 0.9984617101004837,
+          "C1": 0.03297578759824972,
+          "energy": 0.010036209372262135,
+          "maxdev": 0.019890009686119647,
+          "minE": 0.9952525952554254
+        },
+        {
+          "time": 2.4,
+          "C0": 0.9983970926299196,
+          "C1": 0.034382628346757226,
+          "energy": 0.010003356222192188,
+          "maxdev": 0.019631924758694685,
+          "minE": 0.9954421143387229
+        },
+        {
+          "time": 2.6,
+          "C0": 0.9983371511721153,
+          "C1": 0.03568800463756693,
+          "energy": 0.009974868264006358,
+          "maxdev": 0.019396502248100633,
+          "minE": 0.9956234912653855
+        },
+        {
+          "time": 2.8000000000000003,
+          "C0": 0.998281547794568,
+          "C1": 0.03689922529006175,
+          "energy": 0.009950147014378775,
+          "maxdev": 0.01918188251120756,
+          "minE": 0.9957970807553451
+        },
+        {
+          "time": 3.0,
+          "C0": 0.9982299689496594,
+          "C1": 0.03802307340407449,
+          "energy": 0.009928677709167975,
+          "maxdev": 0.018986360366992416,
+          "minE": 0.9959632213014302
+        },
+        {
+          "time": 3.2,
+          "C0": 0.9981821237181767,
+          "C1": 0.03906584411113905,
+          "energy": 0.009910017442612166,
+          "maxdev": 0.018808371766125598,
+          "minE": 0.9961222360915503
+        },
+        {
+          "time": 3.4,
+          "C0": 0.9981377421790971,
+          "C1": 0.04003337962009705,
+          "energy": 0.009893785000696766,
+          "maxdev": 0.018646481763120004,
+          "minE": 0.9962744338281545
+        },
+        {
+          "time": 3.6,
+          "C0": 0.9980965738965826,
+          "C1": 0.04093110175066202,
+          "energy": 0.009879652145359514,
+          "maxdev": 0.018499373613577674,
+          "minE": 0.9964201094700343
+        },
+        {
+          "time": 3.8000000000000003,
+          "C0": 0.9980583865157711,
+          "C1": 0.04176404213450169,
+          "energy": 0.00986733614128846,
+          "maxdev": 0.01836583885955001,
+          "minE": 0.9965595449128868
+        },
+        {
+          "time": 4.0,
+          "C0": 0.9980229644595661,
+          "C1": 0.042536870250761714,
+          "energy": 0.00985659334708378,
+          "maxdev": 0.018244768293080194,
+          "minE": 0.99669300961983
+        },
+        {
+          "time": 4.2,
+          "C0": 0.9979901077191767,
+          "C1": 0.04325391945085964,
+          "energy": 0.009847213718229142,
+          "maxdev": 0.018135143706598633,
+          "minE": 0.9968207612097355
+        },
+        {
+          "time": 4.4,
+          "C0": 0.997959630731665,
+          "C1": 0.043919211116737446,
+          "energy": 0.00983901609128151,
+          "maxdev": 0.01803603035254442,
+          "minE": 0.9969430460091521
+        },
+        {
+          "time": 4.6000000000000005,
+          "C0": 0.9979313613382826,
+          "C1": 0.044536477085642366,
+          "energy": 0.009831844137479543,
+          "maxdev": 0.01794657004495681,
+          "minE": 0.9970600995721474
+        },
+        {
+          "time": 4.8,
+          "C0": 0.9979051398177624,
+          "C1": 0.04510918046622335,
+          "energy": 0.009825562890047015,
+          "maxdev": 0.017865974843937593,
+          "minE": 0.9971721471714153
+        },
+        {
+          "time": 5.0,
+          "C0": 0.9978808179892115,
+          "C1": 0.045640534960455045,
+          "energy": 0.009820055763225585,
+          "maxdev": 0.017793521270622392,
+          "minE": 0.9972794042633412
+        }
+      ]
+    },
+    {
+      "observer": "PowerLaw",
+      "field_final_time": 5.001,
+      "last_logged": {
+        "time": 5.0,
+        "C0": 0.9998444877555538,
+        "C1": 0.004290338056244625,
+        "energy": 0.00028327535154868723,
+        "maxdev": 0.025394725271572494,
+        "minE": 0.9972794042633412
+      },
+      "max_sampled_energy_increment": -1.1018405065839711e-05,
+      "log": [
+        {
+          "time": 0.0,
+          "C0": 0.9996086723057097,
+          "C1": 0.008047812659118702,
+          "energy": 0.0029684373147005716,
+          "maxdev": 0.02499999999999991,
+          "minE": 0.9925
+        },
+        {
+          "time": 0.2,
+          "C0": 0.9996265891438464,
+          "C1": 0.007772175901934589,
+          "energy": 0.00258465655219453,
+          "maxdev": 0.02487118530564869,
+          "minE": 0.9928150117209323
+        },
+        {
+          "time": 0.4,
+          "C0": 0.9996434546315015,
+          "C1": 0.007511502841152767,
+          "energy": 0.0022549389575869387,
+          "maxdev": 0.024675360175443695,
+          "minE": 0.9931115972072073
+        },
+        {
+          "time": 0.6,
+          "C0": 0.9996593277044461,
+          "C1": 0.007265057838977593,
+          "energy": 0.0019715846508291967,
+          "maxdev": 0.02445608288700951,
+          "minE": 0.993394161477743
+        },
+        {
+          "time": 0.8,
+          "C0": 0.9996742642190919,
+          "C1": 0.007032134571411562,
+          "energy": 0.0017280058736586184,
+          "maxdev": 0.02423613366721744,
+          "minE": 0.9936641218319493
+        },
+        {
+          "time": 1.0,
+          "C0": 0.9996883170944708,
+          "C1": 0.006812055531936877,
+          "energy": 0.001518561428534256,
+          "maxdev": 0.024028863637646003,
+          "minE": 0.9939222541224999
+        },
+        {
+          "time": 1.2,
+          "C0": 0.9997015364493648,
+          "C1": 0.00660417146264551,
+          "energy": 0.0013384179953069718,
+          "maxdev": 0.023842387147611444,
+          "minE": 0.9941691594471262
+        },
+        {
+          "time": 1.4000000000000001,
+          "C0": 0.999713969734571,
+          "C1": 0.006407860725231007,
+          "energy": 0.001183432763961047,
+          "maxdev": 0.023681622681893666,
+          "minE": 0.9944053685050264
+        },
+        {
+          "time": 1.6,
+          "C0": 0.9997256618603383,
+          "C1": 0.006222528622638489,
+          "energy": 0.0010500536561535293,
+          "maxdev": 0.023549428914125814,
+          "minE": 0.9946313705235202
+        },
+        {
+          "time": 1.8,
+          "C0": 0.9997366553189881,
+          "C1": 0.006047606681378876,
+          "energy": 0.0009352342829020996,
+          "maxdev": 0.023447290706591906,
+          "minE": 0.9948476240068199
+        },
+        {
+          "time": 2.0,
+          "C0": 0.9997469903028067,
+          "C1": 0.005882551902918026,
+          "energy": 0.0008363613460562351,
+          "maxdev": 0.023375757373832906,
+          "minE": 0.9950545620037836
+        },
+        {
+          "time": 2.2,
+          "C0": 0.9997567048172479,
+          "C1": 0.005726845992129732,
+          "energy": 0.0007511925960524953,
+          "maxdev": 0.02333473441949563,
+          "minE": 0.9952525952554254
+        },
+        {
+          "time": 2.4,
+          "C0": 0.9997658347895548,
+          "C1": 0.005579994569172024,
+          "energy": 0.000677803770528819,
+          "maxdev": 0.023323683766866,
+          "minE": 0.9954421143387229
+        },
+        {
+          "time": 2.6,
+          "C0": 0.9997744141728776,
+          "C1": 0.005441526371155889,
+          "energy": 0.0006145431880874783,
+          "maxdev": 0.02334176436894375,
+          "minE": 0.9956234912653855
+        },
+        {
+          "time": 2.8000000000000003,
+          "C0": 0.9997824750459942,
+          "C1": 0.005310992448542372,
+          "energy": 0.0005599928758490658,
+          "maxdev": 0.02338793264155492,
+          "minE": 0.9957970807553451
+        },
+        {
+          "time": 3.0,
+          "C0": 0.9997900477087484,
+          "C1": 0.005187965360862565,
+          "energy": 0.0005129352790456893,
+          "maxdev": 0.02346101507694298,
+          "minE": 0.9959632213014302
+        },
+        {
+          "time": 3.2,
+          "C0": 0.9997971607733118,
+          "C1": 0.0050720383757898784,
+          "energy": 0.00047232474294932997,
+          "maxdev": 0.023559761164601234,
+          "minE": 0.9961222360915503
+        },
+        {
+          "time": 3.4,
+          "C0": 0.9998038412513903,
+          "C1": 0.0049628246750335605,
+          "energy": 0.0004372630771240629,
+          "maxdev": 0.023682882119150372,
+          "minE": 0.9962744338281545
+        },
+        {
+          "time": 3.6,
+          "C0": 0.9998101146375067,
+          "C1": 0.004859956569653854,
+          "energy": 0.0004069786132706137,
+          "maxdev": 0.023829079228322447,
+          "minE": 0.9964201094700343
+        },
+        {
+          "time": 3.8000000000000003,
+          "C0": 0.9998160049884709,
+          "C1": 0.004763084727738884,
+          "energy": 0.00038080825388093874,
+          "maxdev": 0.02399706451934347,
+          "minE": 0.9965595449128868
+        },
+        {
+          "time": 4.0,
+          "C0": 0.9998215349991775,
+          "C1": 0.004671877416150198,
+          "energy": 0.00035818208201956705,
+          "maxdev": 0.02418557568729618,
+          "minE": 0.99669300961983
+        },
+        {
+          "time": 4.2,
+          "C0": 0.9998267260748477,
+          "C1": 0.004586019758358831,
+          "energy": 0.00033861016481460363,
+          "maxdev": 0.024393386706519582,
+          "minE": 0.9968207612097355
+        },
+        {
+          "time": 4.4,
+          "C0": 0.9998315983998476,
+          "C1": 0.004505213009663676,
+          "energy": 0.000321671236344251,
+          "maxdev": 0.024619315177467405,
+          "minE": 0.9969430460091521
+        },
+        {
+          "time": 4.6000000000000005,
+          "C0": 0.9998361710032132,
+          "C1": 0.004429173850983744,
+          "energy": 0.00030700299093543555,
+          "maxdev": 0.024862227197351983,
+          "minE": 0.9970600995721474
+        },
+        {
+          "time": 4.8,
+          "C0": 0.9998404618209933,
+          "C1": 0.004357633702318239,
+          "energy": 0.00029429375661452694,
+          "maxdev": 0.025121040350364554,
+          "minE": 0.9971721471714153
+        },
+        {
+          "time": 5.0,
+          "C0": 0.9998444877555538,
+          "C1": 0.004290338056244625,
+          "energy": 0.00028327535154868723,
+          "maxdev": 0.025394725271572494,
+          "minE": 0.9972794042633412
+        }
+      ]
+    },
+    {
+      "observer": "Exponential",
+      "field_final_time": 5.001,
+      "last_logged": {
+        "time": 5.0,
+        "C0": 0.9978953385672222,
+        "C1": 0.06948345582558539,
+        "energy": 0.018526112102230353,
+        "maxdev": 0.020436073450332604,
+        "minE": 0.9972794042633412
+      },
+      "max_sampled_energy_increment": -2.171549438241896e-05,
+      "log": [
+        {
+          "time": 0.0,
+          "C0": 0.9996086723057097,
+          "C1": 0.008047812659118702,
+          "energy": 0.02379891397225785,
+          "maxdev": 0.02499999999999991,
+          "minE": 0.9925
+        },
+        {
+          "time": 0.2,
+          "C0": 0.9994608896023424,
+          "C1": 0.013303785927707042,
+          "energy": 0.023052173556505032,
+          "maxdev": 0.02448762357225709,
+          "minE": 0.9928150117209323
+        },
+        {
+          "time": 0.4,
+          "C0": 0.9993239551081986,
+          "C1": 0.018178633885808943,
+          "energy": 0.022409325626402667,
+          "maxdev": 0.024024033097818087,
+          "minE": 0.9931115972072073
+        },
+        {
+          "time": 0.6,
+          "C0": 0.9991970733498908,
+          "C1": 0.022699979783853685,
+          "energy": 0.021855676674682085,
+          "maxdev": 0.023599495923496194,
+          "minE": 0.993394161477743
+        },
+        {
+          "time": 0.8,
+          "C0": 0.9990795071125407,
+          "C1": 0.026893445971344715,
+          "energy": 0.021378741901641737,
+          "maxdev": 0.023211645489718435,
+          "minE": 0.9936641218319493
+        },
+        {
+          "time": 1.0,
+          "C0": 0.9989705731790351,
+          "C1": 0.0307827987295512,
+          "energy": 0.020967818249711303,
+          "maxdev": 0.022858527455460242,
+          "minE": 0.9939222541224999
+        },
+        {
+          "time": 1.2,
+          "C0": 0.9988696383804027,
+          "C1": 0.03439008262946668,
+          "energy": 0.02061371212476844,
+          "maxdev": 0.02253814160143719,
+          "minE": 0.9941691594471262
+        },
+        {
+          "time": 1.4000000000000001,
+          "C0": 0.9987761159346258,
+          "C1": 0.037735745172012565,
+          "energy": 0.020308520147433444,
+          "maxdev": 0.02224847304019595,
+          "minE": 0.9944053685050264
+        },
+        {
+          "time": 1.6,
+          "C0": 0.9986894620528627,
+          "C1": 0.04083875241264664,
+          "energy": 0.02004544509619973,
+          "maxdev": 0.021987539046397275,
+          "minE": 0.9946313705235202
+        },
+        {
+          "time": 1.8,
+          "C0": 0.99860917279359,
+          "C1": 0.0437166962216683,
+          "energy": 0.019818639428974348,
+          "maxdev": 0.021753420011300983,
+          "minE": 0.9948476240068199
+        },
+        {
+          "time": 2.0,
+          "C0": 0.9985347811465783,
+          "C1": 0.04638589378493136,
+          "energy": 0.019623071562119364,
+          "maxdev": 0.021544277816949675,
+          "minE": 0.9950545620037836
+        },
+        {
+          "time": 2.2,
+          "C0": 0.9984658543299302,
+          "C1": 0.04886147990587225,
+          "energy": 0.019454411308658336,
+          "maxdev": 0.021358365911056554,
+          "minE": 0.9952525952554254
+        },
+        {
+          "time": 2.4,
+          "C0": 0.9984019912846578,
+          "C1": 0.051157492628850464,
+          "energy": 0.019308931593625827,
+          "maxdev": 0.021194034007929297,
+          "minE": 0.9954421143387229
+        },
+        {
+          "time": 2.6,
+          "C0": 0.9983428203523613,
+          "C1": 0.05328695266710254,
+          "energy": 0.019183424062507677,
+          "maxdev": 0.02104972929889848,
+          "minE": 0.9956234912653855
+        },
+        {
+          "time": 2.8000000000000003,
+          "C0": 0.9982879971226649,
+          "C1": 0.05526193708287726,
+          "energy": 0.01907512657884361,
+          "maxdev": 0.0209239953908813,
+          "minE": 0.9957970807553451
+        },
+        {
+          "time": 3.0,
+          "C0": 0.9982372024380057,
+          "C1": 0.05709364763552755,
+          "energy": 0.018981660912110426,
+          "maxdev": 0.020815469774999373,
+          "minE": 0.9959632213014302
+        },
+        {
+          "time": 3.2,
+          "C0": 0.9981901405442974,
+          "C1": 0.05879247418309473,
+          "energy": 0.018900979168588346,
+          "maxdev": 0.020722880362152862,
+          "minE": 0.9961222360915503
+        },
+        {
+          "time": 3.4,
+          "C0": 0.998146537376822,
+          "C1": 0.06036805349497201,
+          "energy": 0.018831317728569406,
+          "maxdev": 0.020645041450550128,
+          "minE": 0.9962744338281545
+        },
+        {
+          "time": 3.6,
+          "C0": 0.9981061389714734,
+          "C1": 0.06182932380754356,
+          "energy": 0.018771157631298878,
+          "maxdev": 0.020580849376119703,
+          "minE": 0.9964201094700343
+        },
+        {
+          "time": 3.8000000000000003,
+          "C0": 0.9980687099922121,
+          "C1": 0.06318457543057318,
+          "energy": 0.018719190500278867,
+          "maxdev": 0.020529278019419284,
+          "minE": 0.9965595449128868
+        },
+        {
+          "time": 4.0,
+          "C0": 0.9980340323662411,
+          "C1": 0.06444149768998725,
+          "energy": 0.018674289230552553,
+          "maxdev": 0.02048937428950759,
+          "minE": 0.99669300961983
+        },
+        {
+          "time": 4.2,
+          "C0": 0.9980019040190492,
+          "C1": 0.06560722247178805,
+          "energy": 0.01863548276979999,
+          "maxdev": 0.020460253667877737,
+          "minE": 0.9968207612097355
+        },
+        {
+          "time": 4.4,
+          "C0": 0.9979721377020229,
+          "C1": 0.0666883646131337,
+          "energy": 0.01860193441943814,
+          "maxdev": 0.02044109586925069,
+          "minE": 0.9969430460091521
+        },
+        {
+          "time": 4.6000000000000005,
+          "C0": 0.9979445599058724,
+          "C1": 0.0676910593685003,
+          "energy": 0.018572923162774316,
+          "maxdev": 0.02043114065709739,
+          "minE": 0.9970600995721474
+        },
+        {
+          "time": 4.8,
+          "C0": 0.997919009853604,
+          "C1": 0.06862099716246922,
+          "energy": 0.018547827596612772,
+          "maxdev": 0.020429683838156354,
+          "minE": 0.9971721471714153
+        },
+        {
+          "time": 5.0,
+          "C0": 0.9978953385672222,
+          "C1": 0.06948345582558539,
+          "energy": 0.018526112102230353,
+          "maxdev": 0.020436073450332604,
+          "minE": 0.9972794042633412
+        }
+      ]
+    },
+    {
+      "observer": "Flat",
+      "field_final_time": 1.5010000000000001,
+      "last_logged": {
+        "time": 1.4000000000000001,
+        "C0": 0.9997523593671354,
+        "C1": 0.005097091780384993,
+        "energy": 0.001253354386001796,
+        "maxdev": 0.014661763604224776,
+        "minE": 0.9944053685050264
+      },
+      "max_sampled_energy_increment": -0.00020085631348898815,
+      "log": [
+        {
+          "time": 0.0,
+          "C0": 0.9996086723057097,
+          "C1": 0.008047812659118702,
+          "energy": 0.0035706437029111027,
+          "maxdev": 0.02499999999999991,
+          "minE": 0.9925
+        },
+        {
+          "time": 0.2,
+          "C0": 0.999633348452838,
+          "C1": 0.007541236638900016,
+          "energy": 0.003072056453329569,
+          "maxdev": 0.023123646782137408,
+          "minE": 0.9928150117209323
+        },
+        {
+          "time": 0.4,
+          "C0": 0.9996564958115184,
+          "C1": 0.007065988035002125,
+          "energy": 0.0026437595622492427,
+          "maxdev": 0.021413017153943503,
+          "minE": 0.9931115972072073
+        },
+        {
+          "time": 0.6,
+          "C0": 0.9996782070503593,
+          "C1": 0.006620171499973964,
+          "energy": 0.0022757848784630413,
+          "maxdev": 0.019837384614810993,
+          "minE": 0.993394161477743
+        },
+        {
+          "time": 0.8,
+          "C0": 0.9996985693746469,
+          "C1": 0.006202003204040566,
+          "energy": 0.001959583189355783,
+          "maxdev": 0.018383952916230184,
+          "minE": 0.9936641218319493
+        },
+        {
+          "time": 1.0,
+          "C0": 0.9997176648368413,
+          "C1": 0.005809804511082398,
+          "energy": 0.0016878217431760018,
+          "maxdev": 0.017042676224968023,
+          "minE": 0.9939222541224999
+        },
+        {
+          "time": 1.2,
+          "C0": 0.9997355706303115,
+          "C1": 0.0054419959950647015,
+          "energy": 0.0014542106994907841,
+          "maxdev": 0.015804644360714493,
+          "minE": 0.9941691594471262
+        },
+        {
+          "time": 1.4000000000000001,
+          "C0": 0.9997523593671354,
+          "C1": 0.005097091780384993,
+          "energy": 0.001253354386001796,
+          "maxdev": 0.014661763604224776,
+          "minE": 0.9944053685050264
+        }
+      ]
+    }
+  ],
+  "repair_core_sha256": "91215a688a69e7b9c309c41cba7d424293be96bb806940ccb8a6045035d59d60",
+  "limits": [
+    "Not all pages, references or original repositories are audited",
+    "No physical clock, gravity, superconducting material or propulsion validation",
+    "Repaired radial evolution is a new finite-volume/backward-Euler discretization"
+  ],
+  "unit_tests": {
+    "run": 40,
+    "success": true,
+    "log": "test_01_constant_weight (test_repair_core.RepairTests.test_01_constant_weight) ... ok\ntest_02_weight_decreasing (test_repair_core.RepairTests.test_02_weight_decreasing) ... ok\ntest_03_negative_reference (test_repair_core.RepairTests.test_03_negative_reference) ... ok\ntest_04_negative_boost (test_repair_core.RepairTests.test_04_negative_boost) ... ok\ntest_05_zero_width (test_repair_core.RepairTests.test_05_zero_width) ... ok\ntest_06_infinite_reference (test_repair_core.RepairTests.test_06_infinite_reference) ... ok\ntest_07_zero_floor (test_repair_core.RepairTests.test_07_zero_floor) ... ok\ntest_08_negative_magnitude (test_repair_core.RepairTests.test_08_negative_magnitude) ... ok\ntest_09_nan_magnitude (test_repair_core.RepairTests.test_09_nan_magnitude) ... ok\ntest_10_extreme_logistic (test_repair_core.RepairTests.test_10_extreme_logistic) ... ok\ntest_11_smoothing_constant (test_repair_core.RepairTests.test_11_smoothing_constant) ... ok\ntest_12_zero_halfwidth (test_repair_core.RepairTests.test_12_zero_halfwidth) ... ok\ntest_13_unsorted_smoother (test_repair_core.RepairTests.test_13_unsorted_smoother) ... ok\ntest_14_bad_length (test_repair_core.RepairTests.test_14_bad_length) ... ok\ntest_15_constant_duration (test_repair_core.RepairTests.test_15_constant_duration) ... ok\ntest_16_identical_duplicate (test_repair_core.RepairTests.test_16_identical_duplicate) ... ok\ntest_17_conflicting_duplicate (test_repair_core.RepairTests.test_17_conflicting_duplicate) ... ok\ntest_18_zero_span (test_repair_core.RepairTests.test_18_zero_span) ... ok\ntest_19_reference_scaling (test_repair_core.RepairTests.test_19_reference_scaling) ... ok\ntest_20_gap_denominators (test_repair_core.RepairTests.test_20_gap_denominators) ... ok\ntest_21_no_support (test_repair_core.RepairTests.test_21_no_support) ... ok\ntest_22_zero_boost_not_zero_weight (test_repair_core.RepairTests.test_22_zero_boost_not_zero_weight) ... ok\ntest_23_roundtrip_inverse (test_repair_core.RepairTests.test_23_roundtrip_inverse) ... ok\ntest_24_printed_point_discrepancy (test_repair_core.RepairTests.test_24_printed_point_discrepancy) ... ok\ntest_25_unavailable_inverse_branch (test_repair_core.RepairTests.test_25_unavailable_inverse_branch) ... ok\ntest_26_fv_equilibrium (test_repair_core.RepairTests.test_26_fv_equilibrium) ... ok\ntest_27_fv_symmetry (test_repair_core.RepairTests.test_27_fv_symmetry) ... ok\ntest_28_fv_positive_hessian (test_repair_core.RepairTests.test_28_fv_positive_hessian) ... ok\ntest_29_fv_volume (test_repair_core.RepairTests.test_29_fv_volume) ... ok\ntest_30_fv_manufactured_radial_square (test_repair_core.RepairTests.test_30_fv_manufactured_radial_square) ... ok\ntest_31_fv_dissipation_small_step (test_repair_core.RepairTests.test_31_fv_dissipation_small_step) ... ok\ntest_32_fv_dissipation_large_step (test_repair_core.RepairTests.test_32_fv_dissipation_large_step) ... ok\ntest_33_fv_positive_field (test_repair_core.RepairTests.test_33_fv_positive_field) ... ok\ntest_34_negative_dt (test_repair_core.RepairTests.test_34_negative_dt) ... ok\ntest_35_invalid_grid (test_repair_core.RepairTests.test_35_invalid_grid) ... ok\ntest_36_negative_kappa (test_repair_core.RepairTests.test_36_negative_kappa) ... ok\ntest_37_invalid_source (test_repair_core.RepairTests.test_37_invalid_source) ... ok\ntest_38_bad_observer_name (test_repair_core.RepairTests.test_38_bad_observer_name) ... ok\ntest_39_sort_invariance (test_repair_core.RepairTests.test_39_sort_invariance) ... ok\ntest_40_scalar_nonfinite (test_repair_core.RepairTests.test_40_scalar_nonfinite) ... ok\n\n----------------------------------------------------------------------\nRan 40 tests in 0.020s\n\nOK\n"
+  },
+  "environment": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "coverage_manifest_sha256": "5c80614d75973a9f19dd2487dd6fc4c04101928a6666cf815452cb9c90760286"
+}

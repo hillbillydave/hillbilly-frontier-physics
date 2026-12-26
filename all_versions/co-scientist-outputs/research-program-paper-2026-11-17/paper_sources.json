@@ -1,0 +1,392 @@
+{
+  "document_type": "Full working methods/reconstruction paper; not a confirmatory results report",
+  "created_at": "2026-11-17T22:02:32.636913+00:00",
+  "source_records": [
+    {
+      "path": "co-scientist-outputs/unified-research-audit/unified_manuscript.md",
+      "sha256": "52c07b11dc015e4539bccd0e010e524605a9a1235e7ad2a29bf1ef0d5bd3a2a9",
+      "bytes": 58868
+    },
+    {
+      "path": "co-scientist-outputs/unified-research-audit/corpus_inventory.md",
+      "sha256": "dbf54e5f8c9e6efcb80915715996053be7a1a0da3861ed4cae1b4b7fa5695f57",
+      "bytes": 26064
+    },
+    {
+      "path": "co-scientist-outputs/unified-research-audit/audit_and_change_ledger.md",
+      "sha256": "a02e1f39574b206ce6d451c3d59b62f8eac62a3896733522f3b1399714ae1029",
+      "bytes": 13859
+    },
+    {
+      "path": "co-scientist-outputs/unified-research-audit/cross_paper_results.json",
+      "sha256": "0d3103c4e8271cb8dcf79811a85b5a8e0e882dda5e4919dc94966b196544a96d",
+      "bytes": 29231
+    },
+    {
+      "path": "co-scientist-outputs/unified-research-audit/v1.1/bridge_verification.json",
+      "sha256": "f3a2b76591a589b1a1c3d540e4f618acbc4efa803f4dc95eeffe968245259f13",
+      "bytes": 4467
+    },
+    {
+      "path": "co-scientist-outputs/qstf-workflow-v2/closure_report.md",
+      "sha256": "c4851ff9c55390d691ab4fb668ebf52f0ff6050b39168fd9eb1a1a883a33a13c",
+      "bytes": 8065
+    },
+    {
+      "path": "co-scientist-outputs/qstf-workflow-v2/validation_results.json",
+      "sha256": "ac948a140109cef7b07a7e5f9f77f5321d019d369b09deeb7697285e76bd1667",
+      "bytes": 2429
+    },
+    {
+      "path": "co-scientist-outputs/qstf-workflow-v2/software_freeze.json",
+      "sha256": "6f5d49b29674f08ebe02afd92f6c2445a3481dd495b633ba520bae0d6ca0dba1",
+      "bytes": 1327
+    },
+    {
+      "path": "co-scientist-outputs/qstf-workflow-v2/next_test_gate.md",
+      "sha256": "98fd1a731518baff6d0310659a7c271a070cfbc43af85f8e80777a3094a96a32",
+      "bytes": 4301
+    },
+    {
+      "path": "co-scientist-outputs/qstf-workflow-v2/software/qstf_core.py",
+      "sha256": "3785dcfa280ddd84ce113255682400ce2737e113d7a28ce6a2a0cdbe82f23467",
+      "bytes": 3416
+    },
+    {
+      "path": "co-scientist-outputs/qstf-workflow-v2/software/legacy_reproduction.json",
+      "sha256": "1886d7c8945a2d7e509cfd35853996b61d6ce82c52e071c69b6e475e30b1bbd1",
+      "bytes": 981
+    },
+    {
+      "path": "co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_selection.md",
+      "sha256": "74eb664563949619510c1ea7f3547fcb1f49a7ed0c72b726c550b3862a1b559c",
+      "bytes": 7918
+    },
+    {
+      "path": "co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_manifest.json",
+      "sha256": "773275ab672d8d6fe55ac2209dea0241f5c7d0e3f8778b2cb7ca4645cc4df839",
+      "bytes": 87781
+    },
+    {
+      "path": "co-scientist-outputs/qstf-confirmatory-cohort-v1/outcome_access_history.json",
+      "sha256": "ddacef5dcb539c43ad601a963a7cc8624d0b9388d160024b6f560db2027c91c7",
+      "bytes": 24830
+    },
+    {
+      "path": "co-scientist-outputs/qstf-confirmatory-cohort-v1/selection_before_transfer.json",
+      "sha256": "e70307053c727283baaa37d5e7b77bfa9f50069c0e93ac95e1cd891c7c6a2670",
+      "bytes": 58574
+    },
+    {
+      "path": "co-scientist-outputs/qstf-confirmatory-cohort-v1/local_source_audit.json",
+      "sha256": "a93f532392ac342956823d70cf7abb607aced6af554263165b4a74087a041353",
+      "bytes": 318120
+    },
+    {
+      "path": "co-scientist-outputs/qstf-confirmatory-cohort-v1/author_access_declaration.md",
+      "sha256": "c9982203c0957fa1e6bc5b1f4f03e14dc7bcf68f4ad9effb55e490aceac94b31",
+      "bytes": 3099
+    }
+  ],
+  "outputs": [
+    {
+      "path": "co-scientist-outputs/research-program-paper-2026-11-17/research_program_paper.md",
+      "sha256": "6635cc608dddaec4d1cae815b6b1eab18ff3fc2f5ac5d34a181345d5c0c2d1a1",
+      "bytes": 60824
+    },
+    {
+      "path": "co-scientist-outputs/research-program-paper-2026-11-17/research_program_paper.docx",
+      "sha256": "296a042e5d74bfc2cd566738acfaabaa11211f24e8b6ef2261c44d9fc6a07199",
+      "bytes": 45291
+    },
+    {
+      "path": "co-scientist-outputs/research-program-paper-2026-11-17/research_program_paper.pdf",
+      "sha256": "1eb6215a4bb83fe6c859d67f06052bdbbb52ef6cb1d3f54ebf154ff1739d0c47",
+      "bytes": 268254
+    }
+  ],
+  "document_checks": {
+    "words_including_references": 8071,
+    "authored_source_references": 29,
+    "additional_foundational_references": 4,
+    "primary_dataset_identifiers": 2,
+    "native_word_math_objects": 35,
+    "pdf_pages": 24,
+    "word_schema_validation": "Passed office/validate.py after removing matrix-layout markup rejected by the validator; mathematical components preserved",
+    "pdf_checks": "Opens as an unencrypted PDF with a nonempty page tree; no image-based layout certification claimed",
+    "reserved_cohort_offline_record_checks": 18,
+    "reserved_cohort_offline_record_checks_pass": true,
+    "original_frozen_software_files_unchanged": true,
+    "original_frozen_software_git_clean": true
+  },
+  "scientific_status": {
+    "new_confirmatory_scores_computed": false,
+    "investigator_declaration_received": false,
+    "cohort_certified_untouched": false,
+    "original_joint_action_variation_completed": false,
+    "earlier_checks": "The 44/40/56/20 mathematical and numerical records are carried forward from their named sources, not represented as all rerun during manuscript drafting.",
+    "software_workflow": "76-test verification and 728-ratio reproduction are carried forward from the frozen release; no new raw candidate measurements were opened to write the paper."
+  },
+  "reserved_cohort_inputs": [
+    {
+      "source": "J0711-6830",
+      "filename": "J0711-6830.tim",
+      "repository_file_id": 65419554,
+      "expected_bytes": 2111823,
+      "bytes_consumed": 2111823,
+      "status": "digest_verified_length",
+      "sha256": "e011de1f8fee4802239ff10026f4557dfc75ff339c8554ee17f4ced83da6bcd2"
+    },
+    {
+      "source": "J0711-6830",
+      "filename": "J0711-6830.par",
+      "repository_file_id": 65419552,
+      "expected_bytes": 3267,
+      "bytes_consumed": 3267,
+      "status": "digest_verified_length",
+      "sha256": "251de1d49beb9daf310415f27283a66ec8cd11c902579ec9cce89fc68c466af8"
+    },
+    {
+      "source": "J0900-3144",
+      "filename": "J0900-3144.tim",
+      "repository_file_id": 65419582,
+      "expected_bytes": 646855,
+      "bytes_consumed": 646855,
+      "status": "digest_verified_length",
+      "sha256": "ed9526cf6f22feca05e870ae3cec41136c73b7ee5dbe17509f30956bfffc476f"
+    },
+    {
+      "source": "J0900-3144",
+      "filename": "J0900-3144.par",
+      "repository_file_id": 65419522,
+      "expected_bytes": 1774,
+      "bytes_consumed": 1774,
+      "status": "digest_verified_length",
+      "sha256": "57db31f01b9a045390f567a5786ae3121377c8896823d92cd6d16d7a4c0c44c0"
+    },
+    {
+      "source": "J1017-7156",
+      "filename": "J1017-7156.tim",
+      "repository_file_id": 65419544,
+      "expected_bytes": 2186038,
+      "bytes_consumed": 2186038,
+      "status": "digest_verified_length",
+      "sha256": "05eb23da1e7163067afd37dcf6503b6f174b74ea280d7d7d6fb7f8d529fb90af"
+    },
+    {
+      "source": "J1017-7156",
+      "filename": "J1017-7156.par",
+      "repository_file_id": 65419570,
+      "expected_bytes": 2698,
+      "bytes_consumed": 2698,
+      "status": "digest_verified_length",
+      "sha256": "9d8448774abf78ab3facb5a748ba66e91e831ceda55fda1595101c50fe249b0e"
+    },
+    {
+      "source": "J1045-4509",
+      "filename": "J1045-4509.tim",
+      "repository_file_id": 65419532,
+      "expected_bytes": 1675969,
+      "bytes_consumed": 1675969,
+      "status": "digest_verified_length",
+      "sha256": "035410fd0c80e804e93407510c06e7120bf3c08c4992f7cff9c3dc5d85b35b60"
+    },
+    {
+      "source": "J1045-4509",
+      "filename": "J1045-4509.par",
+      "repository_file_id": 65419563,
+      "expected_bytes": 3599,
+      "bytes_consumed": 3599,
+      "status": "digest_verified_length",
+      "sha256": "91a0bc8bdee4c0014614fe88623a6518fdbae4822583f2966c5add2311257a8b"
+    },
+    {
+      "source": "J1125-6014",
+      "filename": "J1125-6014.tim",
+      "repository_file_id": 65419525,
+      "expected_bytes": 1029677,
+      "bytes_consumed": 1029677,
+      "status": "digest_verified_length",
+      "sha256": "b02202c17c51a55f3d714d1fd3a9ec84d0342a48a43a1a6c20a830190a6f4af8"
+    },
+    {
+      "source": "J1125-6014",
+      "filename": "J1125-6014.par",
+      "repository_file_id": 65419567,
+      "expected_bytes": 2876,
+      "bytes_consumed": 2876,
+      "status": "digest_verified_length",
+      "sha256": "53029a2d0d92ac8418c101876aa5c88216993c76c3c18936ea56e885665b685c"
+    },
+    {
+      "source": "J1446-4701",
+      "filename": "J1446-4701.tim",
+      "repository_file_id": 65419505,
+      "expected_bytes": 274123,
+      "bytes_consumed": 274123,
+      "status": "digest_verified_length",
+      "sha256": "b7452b1092d1399eb2eed2fa97b3f18020ec7a4b4a10c5efa76070959ecbf0e1"
+    },
+    {
+      "source": "J1446-4701",
+      "filename": "J1446-4701.par",
+      "repository_file_id": 65419591,
+      "expected_bytes": 2416,
+      "bytes_consumed": 2416,
+      "status": "digest_verified_length",
+      "sha256": "470e89998fa165f8bd0be37539aef66510e8967e93f4152014565aafad6b7280"
+    },
+    {
+      "source": "J1545-4550",
+      "filename": "J1545-4550.tim",
+      "repository_file_id": 65419549,
+      "expected_bytes": 917815,
+      "bytes_consumed": 917815,
+      "status": "digest_verified_length",
+      "sha256": "b1e8b83e974296508a2dfcef7bf9fc09e771c035db3c6f55d91925c7480e100b"
+    },
+    {
+      "source": "J1545-4550",
+      "filename": "J1545-4550.par",
+      "repository_file_id": 65419575,
+      "expected_bytes": 2497,
+      "bytes_consumed": 2497,
+      "status": "digest_verified_length",
+      "sha256": "cc6a129442d70442d64d1ec42e2b8b50f8f4b632d4be00604340daa51b38a9b4"
+    },
+    {
+      "source": "J1603-7202",
+      "filename": "J1603-7202.tim",
+      "repository_file_id": 65419537,
+      "expected_bytes": 1937129,
+      "bytes_consumed": 1937129,
+      "status": "digest_verified_length",
+      "sha256": "d9d470300e697a67b0741122396e4befa2bb0c2f9b82dc7ca64d7dfe132e9fd1"
+    },
+    {
+      "source": "J1603-7202",
+      "filename": "J1603-7202.par",
+      "repository_file_id": 65419504,
+      "expected_bytes": 3577,
+      "bytes_consumed": 3577,
+      "status": "digest_verified_length",
+      "sha256": "ef018efde0ec598730dd717e267455eaa60377b03766db8413f2e987993ec754"
+    },
+    {
+      "source": "J1824-2452A",
+      "filename": "J1824-2452A.tim",
+      "repository_file_id": 65419584,
+      "expected_bytes": 507880,
+      "bytes_consumed": 507880,
+      "status": "digest_verified_length",
+      "sha256": "93557f3fe05b36da8f9571c3bd84f28bd722d868e8cbb550431baa4352b58c98"
+    },
+    {
+      "source": "J1824-2452A",
+      "filename": "J1824-2452A.par",
+      "repository_file_id": 65419583,
+      "expected_bytes": 3190,
+      "bytes_consumed": 3190,
+      "status": "digest_verified_length",
+      "sha256": "5c2f5565270442e3e4dabb47de80b289a364270780d54ccab26771ea6e6927f3"
+    },
+    {
+      "source": "J1902-5105",
+      "filename": "J1902-5105.tim",
+      "repository_file_id": 65419518,
+      "expected_bytes": 177822,
+      "bytes_consumed": 177822,
+      "status": "digest_verified_length",
+      "sha256": "1a5d4594e4206c4630923190ad1d59b475f2388e5c93754f57c84fcda0bcd678"
+    },
+    {
+      "source": "J1902-5105",
+      "filename": "J1902-5105.par",
+      "repository_file_id": 65419559,
+      "expected_bytes": 1774,
+      "bytes_consumed": 1774,
+      "status": "digest_verified_length",
+      "sha256": "8702110b654a6ebdf8610897d723fe957624ea1a69e8bbf04c637df27f483053"
+    },
+    {
+      "source": "J1933-6211",
+      "filename": "J1933-6211.tim",
+      "repository_file_id": 65419558,
+      "expected_bytes": 312000,
+      "bytes_consumed": 312000,
+      "status": "digest_verified_length",
+      "sha256": "d4ca90cb01888d6bfaf7ebfc4a7fb0a1dce45044e1cd6a8361c213dfde092cb3"
+    },
+    {
+      "source": "J1933-6211",
+      "filename": "J1933-6211.par",
+      "repository_file_id": 65419529,
+      "expected_bytes": 1727,
+      "bytes_consumed": 1727,
+      "status": "digest_verified_length",
+      "sha256": "e8cb62670fa8506df374d0050adc954063201bbaa8372fdb81a9637af86dae3b"
+    },
+    {
+      "source": "J2129-5721",
+      "filename": "J2129-5721.tim",
+      "repository_file_id": 65419515,
+      "expected_bytes": 1103440,
+      "bytes_consumed": 1103440,
+      "status": "digest_verified_length",
+      "sha256": "2d64e763fe82000d78531f3bf1815a2b9340ba6f99b8412d01ca7b7dd17011dd"
+    },
+    {
+      "source": "J2129-5721",
+      "filename": "J2129-5721.par",
+      "repository_file_id": 65419546,
+      "expected_bytes": 3627,
+      "bytes_consumed": 3627,
+      "status": "digest_verified_length",
+      "sha256": "5ed23e5570e9acf1760392689d14f982257663927bc284766ef09a0be8fec8ca"
+    },
+    {
+      "source": "J2241-5236",
+      "filename": "J2241-5236.tim",
+      "repository_file_id": 65419586,
+      "expected_bytes": 2345434,
+      "bytes_consumed": 2345434,
+      "status": "digest_verified_length",
+      "sha256": "d67f16b0c1e6c3e54fa1fbcdc8a02800f9f61048e8e7f6e54a07eacf3d1bec4e"
+    },
+    {
+      "source": "J2241-5236",
+      "filename": "J2241-5236.par",
+      "repository_file_id": 65419550,
+      "expected_bytes": 3359,
+      "bytes_consumed": 3359,
+      "status": "digest_verified_length",
+      "sha256": "532105761bd26773c498fa955a08b552e0153193e5919b7df27e85b8f6caa07c"
+    }
+  ],
+  "access_during_manuscript_preparation": "Reserved-cohort metadata/manifests and the unsigned declaration were read. No candidate measurement-file URLs were requested, bodies inspected, fitted parameters interpreted or forecasts computed.",
+  "external_reference_verification": {
+    "citeright_report_id": 1889643,
+    "R1": {
+      "doi": "10.1109/18.669301",
+      "openalex_id": "W2171801319",
+      "year": 1998
+    },
+    "R2": {
+      "doi": "10.1007/BF01609396",
+      "openalex_id": "W2027561650",
+      "year": 1975,
+      "publisher_abstract_checked": "https://link.springer.com/article/10.1007/BF01609396"
+    },
+    "R3": {
+      "doi": "10.1007/978-3-642-24525-1",
+      "openalex_id": "W2489724854",
+      "year": 2012
+    },
+    "R4": {
+      "doi": "10.1002/jcpy.1208",
+      "openalex_id": "W3110946289",
+      "year_note": "2020 online-publication year; journal issue formatting remains for submission-style review"
+    },
+    "scope": "Foundational background only. No source-specific PPTA outcome literature was searched. The 29 authored-source citations are inherited from the version-resolved inventory, not a completed priority/bibliography audit."
+  }
+}

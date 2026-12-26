@@ -1,0 +1,16 @@
+{
+  "prepared_at_UTC": "2026-11-20T05:19:12+00:00",
+  "manuscript_version": "4.8.1",
+  "manuscript_unchanged": true,
+  "PDF_SHA256": "945027822349df9c6d9a480dc11deb3cb54d1ad92511290463b009ef48c29319",
+  "Markdown_SHA256": "980dac23df0773d20f61e4fbfd4fa5cae1ae0821911bd2c8f05a14f713d8bc5d",
+  "historical_source_archive": "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip",
+  "historical_source_archive_SHA256": "e7c5d5f744d105079ee2e313d0ea768813704f8f326ddad40164b26d6fefa8b7",
+  "historical_member_count": 348,
+  "historical_members_preserved_byte_for_byte": true,
+  "candidate_C1_proposed_supplement_included": false,
+  "licenses_unchanged": true,
+  "public_upload_performed": false,
+  "full_historical_analyses_rerun": false,
+  "clean_install_performed": false
+}

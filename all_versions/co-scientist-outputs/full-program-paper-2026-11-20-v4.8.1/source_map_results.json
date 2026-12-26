@@ -1,0 +1,40 @@
+{
+  "scope": "Synthetic three-level oscillator geometry only; not a derived physical source map, weak-static entropy prediction or pulsar result.",
+  "fixture": {
+    "levels": 3,
+    "frequency": 1,
+    "beta": 1,
+    "coefficients": [
+      1,
+      0.25,
+      0.5
+    ],
+    "covariance_rank": 2
+  },
+  "maps": [
+    {
+      "map": "A: aligned control",
+      "raw_r_squared": 1.0,
+      "projected_r_squared": 1.0000000000000002,
+      "discarded_source_variance_fraction": 3.901099920850169e-31
+    },
+    {
+      "map": "B: energy channel",
+      "raw_r_squared": 1.0,
+      "projected_r_squared": 1.0000000000000002,
+      "discarded_source_variance_fraction": 3.901099920850169e-31
+    },
+    {
+      "map": "C: trace channel",
+      "raw_r_squared": 0.11100981173951607,
+      "projected_r_squared": 1.0000000000000002,
+      "discarded_source_variance_fraction": 0.8889901882604839
+    },
+    {
+      "map": "D: fixed multi-channel",
+      "raw_r_squared": 0.28804576121290526,
+      "projected_r_squared": 1.0,
+      "discarded_source_variance_fraction": 0.7119542387870947
+    }
+  ]
+}

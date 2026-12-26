@@ -1,0 +1,114 @@
+{
+  "revision": "3.0",
+  "date": "2026-11-19T19:26:47.101308+00:00",
+  "scope": "New synthetic monograph consistency checks only; no observational data, historical reruns or microscopic validation.",
+  "seed": 20261119,
+  "checks_passed": 20,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "Coherent-state exact projection identity: 24 generated states",
+      "pass": true,
+      "max_abs_error": 9.992007221626409e-15
+    },
+    {
+      "name": "Response envelope with arbitrary affine candidates: 24 fixtures",
+      "pass": true,
+      "max_ratio": 0.39990282978240854,
+      "note": "Checks valid candidate envelopes, not a numerical proof of the infimum."
+    },
+    {
+      "name": "Reset adjoint closure on 24 coherent states",
+      "pass": true,
+      "max_abs_error": 2.220446049250313e-16
+    },
+    {
+      "name": "Nonaffine witness is a positive normalized state",
+      "pass": true
+    },
+    {
+      "name": "Nonaffine witness has matched modular expectation",
+      "pass": true
+    },
+    {
+      "name": "Nonaffine observable has a nonzero residual witness",
+      "pass": true,
+      "residual": 0.031003799758219666
+    },
+    {
+      "name": "Centered modular-energy optimizer has unit variance",
+      "pass": true
+    },
+    {
+      "name": "Optimizer saturates covariance bound",
+      "pass": true
+    },
+    {
+      "name": "Covariance bound on 30 generated Hermitian competitors",
+      "pass": true
+    },
+    {
+      "name": "Inherited source is Class C with positive susceptibility",
+      "pass": true,
+      "r_squared": 0.020089136261770932,
+      "limiting_entropy_ratio": 48.77814809803308
+    },
+    {
+      "name": "Weak-source stationary ratio approaches alignment prediction",
+      "pass": true,
+      "source_values": [
+        0.02,
+        0.01,
+        0.005,
+        0.0025
+      ],
+      "ratios": [
+        49.93910714532113,
+        49.35326105924605,
+        49.06437845745969,
+        48.92093062904608
+      ],
+      "predicted_limit": 48.77814809803308
+    },
+    {
+      "name": "Susceptibility mean derivative matches covariance",
+      "pass": true,
+      "derivative": -0.013867688522517517,
+      "prediction": -0.0138676885189266
+    },
+    {
+      "name": "Nonconstant affine energy source has squared alignment one",
+      "pass": true
+    },
+    {
+      "name": "Identity source is excluded from normalized alignment",
+      "pass": true
+    },
+    {
+      "name": "One-percent asymptotic threshold is 1/1.01",
+      "pass": true
+    },
+    {
+      "name": "Squared alignment .99 alone misses one percent",
+      "pass": true
+    },
+    {
+      "name": "Class A lower threshold allows about 5.26 percent",
+      "pass": true
+    },
+    {
+      "name": "Weak alignment below .5 exceeds unit entropy ratio",
+      "pass": true
+    },
+    {
+      "name": "Retained one-sided certificate coefficient arithmetic",
+      "pass": true,
+      "coefficient": 0.0010950246325725896
+    },
+    {
+      "name": "Stable forced-error fixture obeys Gronwall envelope",
+      "pass": true
+    }
+  ],
+  "script_sha256": "7f3f5950f11f150c8f469f65525bcb8f2b4dd8d7cfa36d1586998cf812908afa"
+}

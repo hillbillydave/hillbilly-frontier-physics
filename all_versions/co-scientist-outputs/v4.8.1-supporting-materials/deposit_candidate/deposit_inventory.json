@@ -1,0 +1,102 @@
+{
+  "version": "4.8.1",
+  "not_publicly_deposited": true,
+  "files": [
+    {
+      "path": "full_paper.pdf",
+      "role": "Current reading monograph: 170 manuscript +23 original-license pages",
+      "bytes": 4282649,
+      "sha256": "945027822349df9c6d9a480dc11deb3cb54d1ad92511290463b009ef48c29319"
+    },
+    {
+      "path": "full_paper.docx",
+      "role": "Matching editable manuscript; original license remains separate",
+      "bytes": 247076,
+      "sha256": "43db2ae5f1e720a25afd60b73000cc16dde8b8d4d15c5ef8259ea98ccbf54b75"
+    },
+    {
+      "path": "full_paper.md",
+      "role": "Matching source master",
+      "bytes": 533676,
+      "sha256": "980dac23df0773d20f61e4fbfd4fa5cae1ae0821911bd2c8f05a14f713d8bc5d"
+    },
+    {
+      "path": "full_paper.tex",
+      "role": "Matching standalone TeX export, parsed but not compiled",
+      "bytes": 584975,
+      "sha256": "7e473dce1ab70441fce5de94577e35dc8899759232cf705616a380b1ac5fa491"
+    },
+    {
+      "path": "LICENSE_IBPUL-X.1_original.pdf",
+      "role": "Complete unchanged original custom license",
+      "bytes": 111149,
+      "sha256": "ece1ccfe9064cde501091d69e9d63ad9b87a86b20a8a912c909ada946a1d2e29"
+    },
+    {
+      "path": "RIGHTS_NOTICE.md",
+      "role": "Rights-limited application; prior/third-party exclusions",
+      "bytes": 3984,
+      "sha256": "ef191e4b94527a64dd041d2d7c5e6faa9ac9f7a1c322a9c2e0913ca1e5e38ac5"
+    },
+    {
+      "path": "license_review.md",
+      "role": "Preserved v4.8 legal-risk review, not a legal opinion or amendment",
+      "bytes": 13915,
+      "sha256": "ecba90b1fd001ff389bb8df333cabfdf820e109814123894a941332a01426500"
+    },
+    {
+      "path": "revision_summary.md",
+      "role": "Current correction and audit-scope summary",
+      "bytes": 3910,
+      "sha256": "42351e5e1912c28aaca8aa949e0c812f923092fce77a60e62f9af0c2dbea06d8"
+    },
+    {
+      "path": "technical_audit.md",
+      "role": "Current first-stage notation/rendering audit with explicit remaining coverage",
+      "bytes": 12343,
+      "sha256": "d4fcfe9b272fe03ea53797a1963edd442c627861518f711a9f745675c3fc27b8"
+    },
+    {
+      "path": "frontier_register.csv",
+      "role": "Unchanged 104-row research frontier register",
+      "bytes": 28773,
+      "sha256": "64175a21b48b939d18741447ff1ed7da34e6757c90b297e43bcf47396f6f0b0f"
+    },
+    {
+      "path": "pulsar_preregistration_template.md",
+      "role": "Unchanged draft protocol, not a registration",
+      "bytes": 13816,
+      "sha256": "72fa00fec70eab792b8a59c03ca22b297196ae34a3e863a300c2b8316440e8d3"
+    },
+    {
+      "path": "verification_supplement_v4.8.1.zip",
+      "role": "Current limited six-suite verification supplement",
+      "bytes": 302207,
+      "sha256": "419d259783f4103ddf9ce093528583157b11bf36f9861ab91082727e5d2753f2"
+    },
+    {
+      "path": "source_format_build_kit_v4.8.1.zip",
+      "role": "Current independent format-build kit",
+      "bytes": 277885,
+      "sha256": "4d2815133d80dfd18198c675abf65e35813f9c7d154aeb902bfdf4bd046d98ec"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "role": "Explicit third-party/prior-rights boundaries; clearance remains incomplete",
+      "bytes": 1923,
+      "sha256": "d04d85f01899cd13b94453861cbcbecaf2b3a076aacb51c567e63ee8ad3a3ce0"
+    },
+    {
+      "path": "deposit_metadata_draft.json",
+      "role": "Descriptive metadata draft and historical/current relationship",
+      "bytes": 1998,
+      "sha256": "aae0f4720c386053cb2bdde5b5d4e37a98d244560e3efdb2ce1c63f1c0604354"
+    },
+    {
+      "path": "README.md",
+      "role": "Artifact roles, historical boundary and open release gates",
+      "bytes": 2958,
+      "sha256": "1be37d1d4c4aa6fe3496a2cd600f2cf6dedfad163a2d1721295b8a0c1c55cd04"
+    }
+  ]
+}

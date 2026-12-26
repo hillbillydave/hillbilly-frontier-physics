@@ -1,0 +1,9 @@
+{
+  "main_manuscript_pages": 170,
+  "original_license_pages": 23,
+  "total_PDF_pages": 193,
+  "attachment_starts_at_PDF_page": 171,
+  "original_license_SHA256": "ece1ccfe9064cde501091d69e9d63ad9b87a86b20a8a912c909ada946a1d2e29",
+  "appended_page_content_streams_unchanged": true,
+  "standalone_license_is_byte_identical_copy": true
+}

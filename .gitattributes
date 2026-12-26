@@ -1,0 +1,8 @@
+# Preserve frozen bytes and SHA-256 across Git checkouts; do not normalize line endings.
+* -text
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.npz binary
+*.png binary
+*.zip binary

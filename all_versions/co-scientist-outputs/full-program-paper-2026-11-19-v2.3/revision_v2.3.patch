@@ -1,0 +1,139 @@
+--- v2.2/full_paper.md
++++ v2.3/full_paper.md
+@@ -4,7 +4,7 @@
+ Hillbilly Storm Chasers Research Division  
+ ORCID: 0009-0001-8447-9113
+ 
+-**Full working manuscript · 19 November 2026 · Version 2.2**
++**Full working manuscript · 19 November 2026 · Version 2.3**
+ 
+ *Single-author working manuscript. David E. Blackwell is the author and developer of the Hillbilly Frontier Physics Framework and its associated ODIM-based research program. Formal source credits and tool-use disclosure are stated separately below. Funding and competing-interest statements require author completion before submission. One framework is presented with distinct evidentiary layers; no established unified physical mechanism is claimed.*
+ 
+@@ -15,6 +15,8 @@
+ **Keywords:** information geometry; relative entropy; modular energy; GKSL dynamics; observable closure; scalar–tensor models; reproducibility; Hillbilly Frontier Physics.
+ 
+ 
++
++# Part I. Framework foundations and controlled response
+ 
+ ## 1. Introduction
+ 
+@@ -1880,7 +1882,7 @@
+ 
+ For nonzero β_Tg_J, nonzero linear source response is therefore equivalent to nonzero covariance. The response is not generated merely by the existence of an information metric: the coupling operator M and the source-dependent bath law remain inputs.
+ 
+-#### Explicit three-level fixtures
++#### Three-level response examples
+ 
+ Use H = K = diag(0,1,2) and β_T = g_J = γ = 1. All numerical quantities are dimensionless synthetic fixture values.
+ 
+@@ -1942,10 +1944,12 @@
+ 
+ #### General convex-mixture statement
+ 
++**Certificate—instantaneous-rate reset model.** This statement takes the time-local reset generator of Section 12.1 as the defining dynamics. Its allowance for arbitrary measurable model-input histories does not establish that a microscopic Markovian bath can follow arbitrarily rapid physical source variations; the validity of that microscopic approximation must be established separately.
++
+ Write F(u) = ρ_*(u), using u for the normalized modular-energy coordinate. Assume:
+ 
+ 1. Every driven target is F(u_J) with u_J in [0,a], and the initial state is also on that segment.
+-2. On the segment, ||F''(u)||_HS ≤ B and every state's minimum eigenvalue is at least μ > 0.
++2. On the segment, $\|F''(u)\|_{\mathrm{HS}}\le B$ and every state's minimum eigenvalue is at least μ > 0.
+ 3. D_red''(u) ≥ c > 0.
+ 
+ For diagonal targets and initial state, the exact reset solution is a convex mixture of F(u) values, with weights e⁻ᵞᵗ for the initial state and γe⁻ᵞ⁽ᵗ⁻ˢ⁾ds for the targets. Treat these weights as a probability distribution W_t over u. Linearity of mean K gives
+@@ -2011,7 +2015,7 @@
+ 
+ This source domain has a nonzero source susceptibility and a maintained fixed reference. It is a conditional many-state case where responsiveness, exact observable closure and certified state control coexist.
+ 
+-The theorem applies to the instantaneous-rate model. It does not establish that a microscopic Markovian bath can follow arbitrarily rapid physical source variations; that validity domain still needs independent justification.
++The instantaneous-rate restriction is part of the certificate statement above, not a derived property of an unspecified microscopic bath.
+ 
+ #### Numerical illustrations, not the proof
+ 
+@@ -2029,9 +2033,9 @@
+ 
+ An aligned source with both signs is outside the one-sided certificate. Under a sign-changing periodic drive, the state can contain a mixture of positive- and negative-contrast Gibbs targets even when their mean contrast crosses zero. Then φ = 0 does not force ρ = σ.
+ 
+-For the explicit probe J(t) = 0.01 cos(0.7t), a late-time scalar zero occurs near t = 65.9467. At that zero, Δ is approximately 8.31 × 10⁻¹² while D_red = 0 analytically. The relative criterion cannot hold there, despite exact observable closure and a small absolute state error.
+-
+-This is not a claim that sign-changing sources always invalidate useful scalar prediction. It shows that a uniform relative state-reconstruction certificate needs its own domain or a suitable absolute-error convention near scalar zeros. Arbitrary initial coherent states are likewise not covered by the diagonal Gibbs-segment certificate.
++For the explicit probe J(t) = 0.01 cos(0.7t), a late-time scalar zero occurs near t = 65.9467. At that zero, Δ is approximately 8.31 × 10⁻¹² while D_red = 0 analytically. The relative criterion cannot hold at that crossing, although observable closure remains exact and the absolute state error is small.
++
++This is not a claim that sign-changing sources always invalidate useful scalar prediction. A nonsingular alternative is the prespecified mixed convention $\Delta(t)\le\delta_{\mathrm{rel}}D_{\mathrm{red}}(\phi(t))+\varepsilon_{\mathrm{abs}}$, with ε_abs > 0 fixed in relative-entropy units before evaluation. At φ = 0 it reduces to Δ ≤ ε_abs; satisfying it on a neighborhood or full history must be demonstrated separately, since the one-sided theorem does not certify this sign-changing example. Arbitrary initial coherent states are likewise not covered by the diagonal Gibbs-segment certificate.
+ 
+ ### 12.7 What has and has not advanced
+ 
+@@ -2043,12 +2047,15 @@
+ | Inherited M has weak-source state reduction? | No at the illustrative 1% tolerance; limiting ratio ≈48.778 |
+ | A responsive, state-controlled many-state regime exists? | Yes, under the aligned one-sided weak-source and initial-state assumptions |
+ | Universal entropy contraction or arbitrary-source state reduction? | Not established and not implied |
++| Source operator selected by a physical mechanism? | No; M is an input |
+ | Physical matter coupling or microscopic bath law derived? | No |
+ | Effective action or gravity derived? | No; outside T3's scope |
+ 
+ Failure of one coupling/rate prescription is not a no-go theorem for a broad class of information-to-physics constructions. Success here establishes a conditional expectation-level response benchmark. It does not demonstrate a noise-free single-run field, a physical source-selection mechanism or a generally covariant gravity theory.
+ 
+ The new physical question is sharper: **what selects the source operator and bath law, and why should their response lie sufficiently close to the chosen modular-energy direction?** Choosing M = H supplies that alignment as an assumption, not a derivation.
++
++**What would count as a derivation of alignment?** A microscopic matter–bath model would have to fix M through the source interaction and fix K through an independently specified reference construction. The resulting rate law and Cov_σ(K,M) would then be computed, rather than choosing M = H to obtain alignment. Within the commuting benchmark class used here, the calculation would need to establish the directional threshold of Section 12.4 and, if claiming the finite-history certificate, the Gibbs-segment and microscopic-validity assumptions stated in Section 12.5. A derived model outside that class requires its own response and state-reduction analysis.
+ 
+ ### 12.8 Reproducibility
+ 
+@@ -2062,6 +2069,10 @@
+ 
+ 
+ 
++# Part II. Supplementary checkpoint material: reproducibility and provenance
++
++Sections 13–15 retain the checkpoint's radial-model corrections, software reproduction and archival access-history records. They are not additional premises or continuations of the controlled-response argument in Sections 10–12. Section 13 states formal variations and explicitly adopted replacements; Section 14 records software verification; Section 15 records a cohort reservation and its unresolved access-history conditions. None supplies the physical source-selection mechanism or derives an action for the reduced observable. Section numbering is retained to keep earlier cross-references usable.
++
+ ## 13. Radial models: exact variation and conservative replacement
+ 
+ 
+@@ -2077,7 +2088,7 @@
+ 
+ (20)
+ 
+-Here M is the third field of Part II, not an independently normalized gravitating mass. For constant γ, E ≠ 0 and compatible boundary variations, let Q = (r² f′)′. The accepted variations are
++Here M is the third field of Part II, not an independently normalized gravitating mass. For constant γ, $E\ne0$ and compatible boundary variations, let Q = (r² f′)′. The accepted variations are
+ 
+ $$
+ (r^2\Pi')'+r^2V_\Pi+\frac{2\gamma}{E}Q=0,
+@@ -2206,8 +2217,8 @@
+ | Full-export rows | 676,472 |
+ | Baseline source/residual-field summaries | 91 |
+ | Sensitivity ratios compared | 728 |
+-| Maximum relative discrepancy from previously verified ratios | 1.8705076748 × 10⁻¹⁴ |
+-| Software comparison tolerance | 10⁻¹¹ relative |
++| Maximum relative discrepancy from previously verified ratios | $1.8705076748\times10^{-14}$ |
++| Software comparison tolerance | $10^{-11}$ relative |
+ | Wideband timing files inspected | 76 |
+ | Active / commented TOA-shaped rows | 24,057 / 6,336 |
+ | Associated active-row/NTOA count matches | 76 of 76 |
+@@ -2280,6 +2291,8 @@
+ 
+ 
+ 
++# Part III. Applications, research agenda and synthesis
++
+ ## 16. Application results retained within their demonstrated scope
+ 
+ 
+@@ -2408,7 +2421,7 @@
+ 
+ The five recent verifiers contain 31 gravity, 40 thermal, 28 T2, 33 fixed-rate many-state and 30 source-dependent checks. These are separate component records, not independent evidence units or a pooled physical-validation score. The final archive also carries the historical 44-check cross-paper record, 40-test shared core, 56-test CMS package, 20-check bridge record, 76-test QSTF workflow and 18 cohort-record checks. A passing counterexample check verifies a negative conclusion.
+ 
+-All ten selected commands completed successfully in the isolated rerun recorded on 18 November 2026. The 19 November editorial revisions clarify authorship, framework scope and narrative prose, not the mathematical models or executable research code. Their exact commands, component check counts, exit statuses and logs are recorded in `reproduction_report.json`. Those runs use a temporary extracted copy to preserve the historical records in the workspace. The large galaxy stress ensembles, all legacy application simulations and the original long GPU calculation are not silently claimed to have been rerun. The archive integrity manifest hashes every payload member before execution; scientific verifiers may intentionally rewrite their result JSON files in a reproduced copy.
++All ten selected commands completed successfully in the isolated rerun recorded on 18 November 2026. The 19 November revisions clarify authorship, framework scope, the certificate assumptions and error-reporting convention without changing the benchmark dynamics or executable research code. Their exact commands, component check counts, exit statuses and logs are recorded in `reproduction_report.json`. Those runs use a temporary extracted copy to preserve the historical records in the workspace. The large galaxy stress ensembles, all legacy application simulations and the original long GPU calculation are not silently claimed to have been rerun. The archive integrity manifest hashes every payload member before execution; scientific verifiers may intentionally rewrite their result JSON files in a reproduced copy.
+ 
+ The original papers and long sources retain their recorded coverage limitations. Some bibliographic/priority and source-data provenance questions are unfinished. No author declaration is supplied by this draft, and no new public deposit or DOI is created. Full code means the available research code and notebooks, not third-party installed packages or the Co-scientist hosting service. Three historical app directories contain only dependency records in the current workspace; their missing UI sources are not reconstructed or represented as recovered. The available warp numerical solver is standalone, while its front end still relies on the host components noted in the archive guide.
+ 
+@@ -2476,7 +2489,7 @@
+ | Galaxy uncertainty source and all draws | `co-scientist-outputs/hillbilly-uncertainty/` |
+ | Warp solver and available UI source | `apps/refineYourWarpBubbleModel/` |
+ 
+-The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated through the Word/LibreOffice pipeline; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 2.2 manuscript.
++The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated from semantic HTML with self-contained mathematical SVG; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 2.3 manuscript.
+ 
+ The 26 reserved measurement bodies are excluded; access declarations remain unsigned. No automatic command is supplied that unblinds those bodies or runs a confirmatory forecast.
+ 

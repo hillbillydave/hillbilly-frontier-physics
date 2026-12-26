@@ -1,0 +1,48 @@
+{
+  "name": "Source-dependent thermal-reset T3 benchmark",
+  "version": "1.0",
+  "status": "User-requested model family; numerical couplings and tolerances below are declared synthetic fixtures, not physical calibration",
+  "reference_protocol": "FIXED K=beta_T H, sigma=exp(-K)/Z; pi_J is the driven bath target, not a replacement reference",
+  "generator": "-i[H_J,rho] + gamma*(pi_J*Tr(rho)-rho)",
+  "jump_convention": "Gamma_mn(J)=gamma*pi_J,m for ALL m,n INCLUDING diagonal jumps; omitting m=n changes the coherence sector",
+  "H_J": "H+g_J J M; H and M diagonal in the same fixed basis",
+  "N": 3,
+  "energies": [0.0, 1.0, 2.0],
+  "beta_T": 1.0,
+  "gamma": 1.0,
+  "g_J": 1.0,
+  "units": "hbar=k_B=1; numerical energies, source and model time are dimensionless fixture quantities",
+  "couplings": {
+    "inherited_unaligned": [0.0, 0.3, -0.2],
+    "energy_aligned": [0.0, 1.0, 2.0]
+  },
+  "unaligned_static_source_values": [-0.1, -0.01, -0.001, 0.001, 0.01, 0.1],
+  "linear_susceptibility_probe": {
+    "source": "J(t)=0.001*cos(0.7*t)",
+    "amplitude": 0.001,
+    "omega": 0.7,
+    "total_periods": 12,
+    "fit_periods": 4,
+    "fit": "constant + cos + sin; report relative complex susceptibility error",
+    "relative_tolerance": 0.00005
+  },
+  "certified_energy_aligned_regime": {
+    "source_domain": "any prescribed measurable J(t) in [-0.001,0]",
+    "initial_state_domain": "Gibbs projection state with lambda_i in [0,0.001]",
+    "numerical_initial_state": "sigma",
+    "illustrative_relative_entropy_tolerance": 0.01,
+    "tolerance_status": "Illustrative mathematical threshold, not user-approved physical accuracy",
+    "source_profiles": ["constant step J=-0.001", "J=-0.0005*(1+sin(0.7*t))", "pulses J=-0.001 on [0,2) and [4,6), zero otherwise"],
+    "sample_time_window": [0.0, 12.0],
+    "sample_points": 601,
+    "certificate": "Analytic convex-mixture/curvature bound applies to the entire declared source and initial-state domain, not only sampled profiles"
+  },
+  "zero_crossing_probe": {
+    "coupling": "energy_aligned",
+    "source": "J(t)=0.01*cos(0.7*t)",
+    "role": "Illustrate exclusion of sign-changing histories from the one-sided relative-entropy certificate",
+    "total_periods": 8
+  },
+  "seed": 202611180632,
+  "scope_limits": ["Chosen rates are a Markovian bath assumption, not derived from microscopic matter", "Chosen source operator M is an input, not selected by information geometry", "No conserved matter-probe-bath stress tensor is derived", "No spacetime scalar action, Zeff, Veff, FR coupling, gravity prediction or observational validation"]
+}

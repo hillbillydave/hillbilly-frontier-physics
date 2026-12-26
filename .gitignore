@@ -1,0 +1,11 @@
+# Runtime/dependency caches are not part of the frozen research payload.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+.env
+.env.*
+verification/run_logs/
+verification/verification_run.json

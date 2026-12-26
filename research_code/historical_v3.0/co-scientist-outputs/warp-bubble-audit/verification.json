@@ -1,0 +1,105 @@
+{
+  "parameters": {
+    "L_m": 300.0,
+    "sigma_m": 30.0,
+    "amplitude": 1e-07,
+    "cI_m_per_s": 89937737.39999999,
+    "beta_per_s": 300.0,
+    "omega_rad_per_s": 6.283185307179586,
+    "T_s": 1e-06
+  },
+  "continuum": {
+    "q": -0.36930780161893245,
+    "energy": 10131.186708399651
+  },
+  "semidiscrete_N64": {
+    "q": -0.3707263975163189,
+    "energy": 10100.331521440914
+  },
+  "richardson": {
+    "grid": {
+      "status": "monotone; last three levels",
+      "order": 2.0274464172222584,
+      "extrapolated_q": -0.36931487231571825,
+      "fine_error_estimate": 0.00034623139855488594,
+      "gci_percent": 0.11707730238454538
+    },
+    "appendix": {
+      "status": "monotone; last three levels",
+      "order": 1.0203419622462298,
+      "extrapolated_q": -0.3707135850412889,
+      "fine_error_estimate": 0.000685847712270593,
+      "gci_percent": 0.23168793953842048
+    },
+    "verlet": {
+      "status": "monotone; last three levels",
+      "order": 1.9998911356486344,
+      "extrapolated_q": -0.3707263977842623,
+      "fine_error_estimate": 3.3281684859165495e-06,
+      "gci_percent": 0.0011221882176653854
+    },
+    "midpoint": {
+      "status": "monotone; last three levels",
+      "order": 2.0003150483540284,
+      "extrapolated_q": -0.37072639906616195,
+      "fine_error_estimate": 6.65433659613468e-06,
+      "gci_percent": 0.0022436415282701817
+    }
+  },
+  "checks": [
+    {
+      "test": "exact vs scipy.expm",
+      "w2": 40.0,
+      "beta": 300.0,
+      "time": 0.0625,
+      "relative_error": 6.660944021228498e-16
+    },
+    {
+      "test": "exact vs scipy.expm",
+      "w2": 40.0,
+      "beta": 1.0,
+      "time": 0.1,
+      "relative_error": 3.0421454258986726e-17
+    },
+    {
+      "test": "exact vs scipy.expm",
+      "w2": 4.0,
+      "beta": 4.0,
+      "time": 0.2,
+      "relative_error": 1.027167686604497e-16
+    },
+    {
+      "test": "exact vs scipy.expm",
+      "w2": 10000000000000.0,
+      "beta": 300.0,
+      "time": 1e-06,
+      "relative_error": 3.56025138768847e-15
+    },
+    {
+      "test": "real-space stencil vs modal appendix",
+      "w2": null,
+      "beta": 300.0,
+      "time": 1e-06,
+      "relative_error": 5.298511493110733e-16
+    },
+    {
+      "test": "undamped analytic energy conservation",
+      "w2": null,
+      "beta": 0,
+      "time": 1e-06,
+      "relative_error": 0.0
+    }
+  ],
+  "uniform_mode_at_paper_duration": {
+    "g": 0.992241106310318,
+    "v": -0.13063102124428888,
+    "damping_ratio": 23.8732414637843
+  },
+  "series_check": 1.6653345369377348e-16,
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}

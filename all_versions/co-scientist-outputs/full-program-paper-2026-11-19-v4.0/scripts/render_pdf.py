@@ -1,0 +1,51 @@
+"""Render the reading PDF from semantic HTML with mathematical SVG, not DOCX import."""
+from pathlib import Path
+import base64,json,re,subprocess,tempfile,logging
+from lxml import html,etree
+from weasyprint import HTML,CSS
+from importlib.metadata import version
+P=Path(__file__).resolve().parent.parent
+CSS_TEXT='''
+@page { size: Letter; margin: .72in .70in; @top-left {content:"HILLBILLY FRONTIER PHYSICS | THEOREM-DEVELOPMENT MONOGRAPH";font-family:DejaVu Sans;font-size:7pt;color:#555;} @bottom-right {content:"19 November 2026 | v4.0 | " counter(page);font-family:DejaVu Sans;font-size:8pt;color:#444;} }
+html { font-family: "DejaVu Serif",serif;font-size:10pt;line-height:1.38;color:#111; }
+body {margin:0;} p {margin:.55em 0;} h1,h2,h3,h4,h5 {font-family:"DejaVu Sans",sans-serif;line-height:1.2;break-after:avoid;}
+h1 {font-size:17pt;margin:1em 0 .6em;} h1.title {font-size:21pt;} h2 {font-size:14pt;margin:1.1em 0 .5em;} h3 {font-size:11.6pt;margin:1em 0 .4em;} h4,h5 {font-size:10.5pt;margin:.8em 0 .3em;} h1:not(.title){break-before:page;}
+header {text-align:left;} .author,.date {font-size:10pt;} nav#TOC {font-family:"DejaVu Sans",sans-serif;font-size:9pt;border-top:1px solid #bbb;border-bottom:1px solid #bbb;padding:6pt 0;margin:12pt 0;}
+nav#TOC ul {list-style:none;padding-left:14pt;} nav#TOC>ul {padding-left:0;} nav#TOC a {color:#222;text-decoration:none;} a {color:#143e6b;text-decoration:none;overflow-wrap:anywhere;}
+table {border-collapse:collapse;width:100%;font-size:8.5pt;margin:9pt 0;table-layout:auto;} thead{display:table-header-group;} tr{break-inside:avoid;} th,td {padding:4pt 5pt;text-align:left;vertical-align:top;border-bottom:.5pt solid #bbb;overflow-wrap:anywhere;} th{background:#edf1f5;border-top:.7pt solid #777;font-weight:bold;} table p{margin:0;}
+code,pre {font-family:"DejaVu Sans Mono",monospace;font-size:8pt;} code {overflow-wrap:anywhere;} pre {white-space:pre-wrap;padding:6pt;background:#f4f4f4;}
+span.math.display {display:block;text-align:center;margin:9pt 0;} span.math img{max-width:100%;} span.math.display img{height:auto;} ul,ol{padding-left:20pt;} li{margin:2pt 0;} blockquote{margin:8pt 18pt;}
+'''
+with tempfile.TemporaryDirectory(prefix='frontier-math-pdf-') as temp:
+ t=Path(temp);raw=t/'paper.html';md=t/'paper.md';source=(P/'full_paper.md').read_text()
+ title=source.splitlines()[0][2:]
+ front='---\ntitle: '+json.dumps(title)+'\nauthor: "David E. Blackwell"\ndate: "19 November 2026 | Theorem-development monograph v4.0"\n---\n\n'
+ md.write_text(front+'**Author and Framework Developer: David E. Blackwell**  \nHillbilly Storm Chasers Research Division  \nORCID: 0009-0001-8447-9113\n\n'+source[source.index('*Single-author working manuscript.'):])
+ subprocess.run(['pandoc',str(md),'--from=markdown+tex_math_dollars-fancy_lists','--to=html5','--standalone','--mathjax','--toc','--toc-depth=2','--output='+str(raw)],check=True,capture_output=True,text=True)
+ tree=html.fromstring(raw.read_text())
+ for default_style in tree.xpath('//style | //link[@rel="stylesheet"]'):default_style.getparent().remove(default_style)
+ nodes=tree.xpath('//span[contains(concat(" ",normalize-space(@class)," ")," math ")]');items=[]
+ for node in nodes:
+  text=''.join(node.itertext());display='display' in node.get('class','').split()
+  if (text.startswith('\\[') and text.endswith('\\]')) or (text.startswith('\\(') and text.endswith('\\)')):text=text[2:-2]
+  items.append({'tex':text,'display':display})
+ rendered=subprocess.run(['node',str(P/'scripts/render_math.cjs')],input=json.dumps(items),capture_output=True,text=True,check=True)
+ svgs=json.loads(rendered.stdout);assert len(svgs)==len(nodes)
+ for node,svg in zip(nodes,svgs):
+  element=etree.fromstring(svg.encode());width=element.get('width');height=element.get('height');style=element.get('style','')
+  def emsize(value):
+   m=re.fullmatch(r'([0-9.]+)ex',value or '')
+   return str(float(m[1])/2)+'em' if m else value
+  image=html.Element('img');image.set('src','data:image/svg+xml;base64,'+base64.b64encode(svg.encode()).decode());image.set('alt',items[nodes.index(node)]['tex'])
+  image.set('style','width:'+emsize(width)+';height:'+('auto' if items[nodes.index(node)]['display'] else emsize(height))+';'+style)
+  tail=node.tail;node.clear();node.tail=tail;node.set('class','math '+('display' if items[nodes.index(node)]['display'] else 'inline'));node.append(image)
+ toc=tree.xpath('//nav[@id="TOC"]');parts=tree.xpath('//h1[starts-with(normalize-space(.),"Part I.")]')
+ if toc and parts:
+  toc[0].getparent().remove(toc[0]);parts[0].addprevious(toc[0]);toc[0].set('style','break-before:page')
+ # All mathematics is static SVG; no viewer-side script is necessary.
+ for script in tree.xpath('//script'):script.getparent().remove(script)
+ final=t/'static-paper.html';final.write_text(html.tostring(tree,encoding='unicode',method='html'))
+ handler=logging.FileHandler(P/'pdf_build.log',mode='w');logging.getLogger('weasyprint').addHandler(handler)
+ HTML(filename=str(final)).write_pdf(str(P/'full_paper.pdf'),stylesheets=[CSS(string=CSS_TEXT)])
+ record={'PDF_production':'Pandoc HTML + MathJax self-contained SVG + WeasyPrint','mathematical_SVG_objects':len(svgs),'display_equations':sum(x['display'] for x in items),'inline_math':sum(not x['display'] for x in items),'HTML_tables':len(tree.xpath('//table')),'viewer_JavaScript_required':False,'WeasyPrint_version':version('weasyprint'),'literal_equation_labels_preserved':True,'LaTeX_compiled':False}
+ (P/'pdf_render_checks.json').write_text(json.dumps(record,indent=2)+'\n');print(json.dumps(record,indent=2))

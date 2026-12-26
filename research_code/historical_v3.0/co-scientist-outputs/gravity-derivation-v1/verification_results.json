@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-11-17T22:27:29.853080+00:00",
+  "scope": "Exact formal identities and controlled branch checks; no physical or observational validation",
+  "source": {
+    "path": ".academia-profile/pdfs/academia-164986777.pdf",
+    "sha256": "aea5a62a124052d1d0562bf34b4e5210ff366214ba9745fca6662ef430691991",
+    "pages_read": "All 20 text pages; action/equation images on pages 6 and 7"
+  },
+  "conventions": {
+    "signature": "(-,+,+,+)",
+    "curvature": "R_ab = d_c Gamma^c_ab - d_b Gamma^c_ac + Gamma^c_cd Gamma^d_ab - Gamma^c_bd Gamma^d_ac",
+    "units": "c=hbar=1"
+  },
+  "check_count": 31,
+  "checks": {
+    "Ricci_xx_independent_coordinate_formula": true,
+    "gamma_metric_time_variation": true,
+    "gamma_metric_radial_variation": true,
+    "gamma_metric_transverse_variation": true,
+    "gamma_scalar_variation": true,
+    "gamma_diffeomorphism_identity": true,
+    "full_base_metric_time_variation": true,
+    "full_base_metric_radial_variation": true,
+    "full_base_metric_transverse_variation": true,
+    "full_base_scalar_variation": true,
+    "linear_trace_eliminates_curvature": true,
+    "linear_scalar_mixing_coefficient": true,
+    "Einstein_frame_kinetic_coefficient": true,
+    "exterior_scalar_Helmholtz": true,
+    "point_source_flux_normalization": true,
+    "linear_00_equation_outside_source": true,
+    "off_diagonal_metric_constraint": true,
+    "lensing_potential_cancels_scalar": true,
+    "point_metric_flux_matches_total_mass": true,
+    "force_has_range_derivative": true,
+    "decoupled_scalar_GR_limit": true,
+    "long_range_potential_ratio": true,
+    "original_action_canonical_identification": true,
+    "positive_alpha_not_sufficient_for_positive_kinetic": true,
+    "kinetic_mixing_can_make_negative_bare_Z_positive": true,
+    "four_dimensional_Fisher_piece_not_traceless": true,
+    "gamma_absent_from_quadratic_action": true,
+    "relative_entropy_first_order_zero_at_equal_states": true,
+    "relative_entropy_quadratic_difference": true,
+    "uniform_sphere_scalar_charge": true,
+    "finite_source_charge_massless_limit": true
+  },
+  "verification_script_sha256": "524d30e6367bf3880c9d41b2b08e150e26c0f516a02c3bb16243bd794450a986",
+  "derivation_note_sha256": "52a3ccf5e3db79b4c69b4f4f6523de5245fbfb0c97edbc974bb773e43e26dc2e",
+  "limits": [
+    "Original scalar/gravity bulk variations, including gamma, independently checked on arbitrary static plane-symmetric A(x),B(x),C(x),phi(x), not a proof-assistant-certified arbitrary-manifold calculation",
+    "Potential solution assumes an independent scalar, minimal coupling of matter to g, constant background and no first-order Fisher source",
+    "No constrained metric/state/modular-reference solution, no generic-background degree-of-freedom proof, no observations, no metric ratio imposed"
+  ],
+  "symbolic_results": {
+    "F_original": "1/(8*pi*G_bare)+2*beta*phi",
+    "Z_original": "-2*alpha",
+    "D": "Z0+3*F1**2/(2*F0)",
+    "mu_squared": "V2/D",
+    "yukawa_strength": "F1**2/(2*F0*D)",
+    "Phi": "-M/(8*pi*F0*r)*(1+yukawa_strength*exp(-mu*r))",
+    "Psi": "-M/(8*pi*F0*r)*(1-yukawa_strength*exp(-mu*r))"
+  },
+  "sympy_version": "1.14.0"
+}

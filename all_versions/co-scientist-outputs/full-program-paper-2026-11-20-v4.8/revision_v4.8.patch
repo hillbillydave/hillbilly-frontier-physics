@@ -1,0 +1,52 @@
+--- v4.7/full_paper.md
++++ v4.8/full_paper.md
+@@ -4,7 +4,7 @@
+ Hillbilly Storm Chasers Research Division  
+ ORCID: 0009-0001-8447-9113
+ 
+-**Working monograph · November 2026 · Version 4.7 · 20 November 2026**
++**Working monograph · November 2026 · Version 4.8 · 20 November 2026**
+ 
+ *Single-author working manuscript. The framework architecture, theorem ladder, benchmark structure, adopted assumptions, interpretations and conclusions are the work and responsibility of David E. Blackwell. Established mathematical methods retain their source credits. Computational and editorial assistance is disclosed separately. This is a structured research program, not a completed theory of nature.*
+ 
+@@ -2763,11 +2763,17 @@
+ 
+ **Funding.** This work was self-funded by the author. No external funding or financial support was received.
+ 
+-**Competing interests.** Author confirmation remains required before submission. Self-funding does not establish the absence of competing interests; no declaration is inferred here.
+-
+-**Data and software.** Primary datasets retain their institutional attribution and licensing. The clean software commit, machine-readable verification records and cohort manifest are identified in Appendix J. A local Git freeze and workspace archive are not a public software deposit. The accompanying v4.7 verification supplement contains the six edition-local finite suites, expected reports, an integrity-checking runner and execution instructions; it does not reproduce every historical computation. A separate source-format build kit contains the Markdown and format builders without a sibling-edition assembly dependency. Public deposition and author-approved release licensing remain pending. No new public DOI is asserted for the research packages.
+-
+-**Ethical scope.** Peaceful-use intent [W23] is retained as an author preference. It does not revoke existing licenses, establish legal enforceability or supply scientific evidence for a device. No new human-exposure experiment is proposed.
++**Competing interests.** The author reports no financial or nonfinancial competing interests to disclose. For transparency, the author is the licensor of IBPUL-X.1 [W23]. Article VIII provides for potential no-cost prototype deliveries to the author, immediate family and descendants. This potential in-kind benefit is disclosed separately from the author’s assessment; no receipt of prototypes or other benefits is asserted here.
++
++**Data and software.** Primary datasets retain their institutional attribution and licensing. The clean software commit, machine-readable verification records and cohort manifest are identified in Appendix J. A local Git freeze and workspace archive are not a public software deposit. The accompanying v4.8 verification supplement contains the six edition-local finite suites, expected reports, an integrity-checking runner and execution instructions; it does not reproduce every historical computation. A separate source-format build kit contains the Markdown and format builders without a sibling-edition assembly dependency. Public deposition remains pending. The author has selected IBPUL-X.1 as the peaceful-use licensing instrument for this edition’s author-controlled contributions, subject to the rights and review boundaries below. No new public DOI is asserted for the research packages.
++
++**Peaceful-use licensing and application.** At the author’s request on 20 November 2026, this edition includes the *Information-Bubble Peaceful-Use License (IBPUL-X.1)*, version X.1, dated 22 April 2026 [W23], as the selected licensing instrument for copyrightable contributions in this manuscript and its accompanying edition-local verification and format-build scripts, only to the extent that David E. Blackwell owns or is authorized to license the relevant rights. The complete original 23-page license is supplied as `LICENSE_IBPUL-X.1_original.pdf` and appended after the references in the reading PDF. The editable Word, Markdown and TeX editions contain this notice and must be kept with that separate license file. The original license text, effective date and historical execution block have not been altered or newly signed.
++
++**Rights boundaries.** This application notice does not claim ownership of mathematical ideas, physical laws, discoveries, independently created implementations or third-party contributions. Existing permissions already granted to recipients are not revoked. Dataset licenses, software-dependency licenses and source-specific coauthor rights remain separate and are not replaced by IBPUL-X.1. Inclusion in a package does not establish that every item has author-owned copyright or can lawfully receive the same restrictions. Package notices identify these exclusions; no patent ownership or patent grant is certified.
++
++**License status and review.** IBPUL-X.1 is a custom use-restricted license, not an asserted OSI-approved open-source license. Its restrictions include military and government uses, and its commercial provisions include prototype deliveries and hardware/firmware obligations; it is not merely an attribution or peaceful-intent statement. Inclusion records the author’s choice, not a legal opinion that every clause is enforceable or compatible with prior releases or third-party software. The companion licensing review identifies unresolved scope, benefit, institutional-access and enforcement issues. No modified X.2 license or waiver is silently substituted for the original.
++
++**Ethical and scientific scope.** Peaceful use remains the author’s stated intent. Neither this notice nor the attached historical license is evidence that a proposed device exists or works. A private license cannot itself determine whether conduct constitutes an international crime; applicable law and competent authorities determine that question. No legal enforcement, public deposit, physical validation or new human-exposure experiment is asserted by this inclusion.
+ 
+ ## Acknowledgments
+ 
+@@ -4853,7 +4859,7 @@
+ **Assumptions.** Inherited from Appendix J; local restrictions below apply. **Definitions.** Inherited from Appendix J. **Theorem Statement.** Inherited from Appendix J. **Proof or Proof Obligation.** Inherited from Appendix J. **Success Criteria.** Inherited from Appendix J. **Failure Criteria.** Inherited from Appendix J. **Current Status.** Documentary verification record.
+ 
+ 
+-**Version boundary.** No new full research-program ZIP is produced for v4.7. The archive paths and execution map below describe the frozen v3.0 package. Subsequent manuscript versions, including the present v4.7 edition, are supplied separately while revision continues; the current manuscript is not asserted to be inside that earlier archive.
++**Version boundary.** No new full research-program ZIP is produced for v4.8. The archive paths and execution map below describe the frozen v3.0 package. Subsequent manuscript versions, including the present v4.8 edition, are supplied separately while revision continues; the current manuscript is not asserted to be inside that earlier archive.
+ 
+ The archive root preserves `co-scientist-outputs/` and the available `apps/` source paths. The v3.0 packaged manuscript is in `paper/`; the archive README explains dependencies, integrity verification and rerun groups. `MANIFEST.json` records path, byte count and SHA-256 for payload files. `reproduction_report.json` records the isolated reruns of 18 November 2026. Original per-module results are preserved as evidence, with their original dates and scientific limits.
+ 
+@@ -5796,7 +5802,7 @@
+ 
+ **[W22]** Blackwell, D. E. (2026, April 22). *Quiet–Scalar Control on a 4–D ODIM–Foundry Manifold: A Virtual Vehicle–Bubble Simulation Framework with Hardware–in–the–Loop Abstractions*. https://doi.org/10.5281/zenodo.19701159. Title follows the deposited PDF. The earlier inventory label *Quiet Scalar Vehicle Bubble Engine* is an alias, not the deposited paper title.
+ 
+-**[W23]** Blackwell, D. E. (2026, April 22). *Information-Bubble Peaceful-Use License (IBPUL-X.1)*, version X.1. Academia record 165954367. https://www.academia.edu/165954367. Local title page verified; public record access was not verified (HTTP403). This historical document does not automatically license the new verification/build supplements.
++**[W23]** Blackwell, D. E. (2026, April 22). *Information-Bubble Peaceful-Use License (IBPUL-X.1)*, version X.1. Academia record 165954367. https://www.academia.edu/165954367. Local title page verified; public record access was not verified (HTTP403). The complete original license accompanies v4.8; the edition-specific application notice limits the author’s licensing assertion to rights owned or authorized and preserves third-party and prior permissions. Legal review remains pending.
+ 
+ **[W24]** Blackwell, D. E. (2026). *Holagraph Slab v2.0: Wide-Footprint, Max-Stable Volumetric Light Bowl With Full 3D TIM Solidification and STL Export*. https://doi.org/10.5281/zenodo.19807411.
+ 

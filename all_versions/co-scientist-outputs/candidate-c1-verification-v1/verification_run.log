@@ -1,0 +1,221 @@
+{
+  "lock": {
+    "inputs_sha256": "c63ba2f049b69406214d11edfeea24bb8ed758ead0c8abf9502eb58a38b2c4ca",
+    "timestamp_utc": "2026-11-20T05:00:34+00:00",
+    "purpose": "Fix deterministic computational settings before evaluation; not investigator sign-off, scientific registration or author approval of corrections."
+  },
+  "3L": [
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "energy",
+      "coefficients": "[1, 0, 0]",
+      "raw_r2": 1.0,
+      "projected_r2": 1.0000000000000002,
+      "retained_fraction": 1.000000000000008,
+      "discarded_fraction": -7.993605777301127e-15,
+      "a": 1.0,
+      "raw_variance": 0.4244045446892544,
+      "projected_variance": 0.4244045446892578,
+      "orthogonal_variance": 0.0,
+      "eta_geometry": 0.0,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.0,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "trace",
+      "coefficients": "[0, 1, 0]",
+      "raw_r2": 0.11100981173951614,
+      "projected_r2": 1.0000000000000002,
+      "retained_fraction": 0.11100981173951702,
+      "discarded_fraction": 0.8889901882604829,
+      "a": -1.0,
+      "raw_variance": 3.8231264249426635,
+      "projected_variance": 0.4244045446892578,
+      "orthogonal_variance": 3.39872188025341,
+      "eta_geometry": 8.00821273660471,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 5.999999999999998,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "mixed",
+      "coefficients": "[1, 0.25, 0.5]",
+      "raw_r2": 0.2880457612129053,
+      "projected_r2": 1.0000000000000002,
+      "retained_fraction": 0.28804576121290887,
+      "discarded_fraction": 0.7119542387870912,
+      "a": 0.75,
+      "raw_variance": 0.8287834383761448,
+      "projected_variance": 0.23872755638770857,
+      "orthogonal_variance": 0.5900558819884392,
+      "eta_geometry": 2.4716705977175026,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 2.499999999999999,
+      "degeneracy": "none"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "zero_cancellation_corrected",
+      "coefficients": "[1, 1, -3]",
+      "raw_r2": null,
+      "projected_r2": null,
+      "retained_fraction": null,
+      "discarded_fraction": null,
+      "a": 0.0,
+      "raw_variance": 0.0,
+      "projected_variance": 0.0,
+      "orthogonal_variance": 0.0,
+      "eta_geometry": null,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 0.0,
+      "degeneracy": "raw_zero_variance"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "transverse_control",
+      "coefficients": "[1, 1, 0]",
+      "raw_r2": 0.0,
+      "projected_r2": null,
+      "retained_fraction": 0.0,
+      "discarded_fraction": 1.0,
+      "a": 0.0,
+      "raw_variance": 3.39872188025341,
+      "projected_variance": 0.0,
+      "orthogonal_variance": 3.39872188025341,
+      "eta_geometry": null,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 5.999999999999998,
+      "degeneracy": "projected_zero_variance"
+    },
+    {
+      "fixture": "FIXTURE-C1-3L",
+      "case": "as_written_positive_three_control",
+      "coefficients": "[1, 1, 3]",
+      "raw_r2": 0.0,
+      "projected_r2": null,
+      "retained_fraction": 0.0,
+      "discarded_fraction": 1.0,
+      "a": 0.0,
+      "raw_variance": 13.59488752101364,
+      "projected_variance": 0.0,
+      "orthogonal_variance": 13.59488752101364,
+      "eta_geometry": null,
+      "projection_gram_rank": 2,
+      "commutator_frobenius": 11.999999999999996,
+      "degeneracy": "projected_zero_variance"
+    }
+  ],
+  "synthetic_uniform_Gram": {
+    "profile": "uniform",
+    "profile_amplitudes": [
+      1,
+      1,
+      1
+    ],
+    "normalized_cell_probabilities": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "Gram": [
+      [
+        0.4410363174526172,
+        -0.4344473160160098,
+        -0.04910316761009795
+      ],
+      [
+        -0.4344473160160098,
+        0.921168684983191,
+        -0.1438785658846318
+      ],
+      [
+        -0.04910316761009795,
+        -0.1438785658846318,
+        0.3606292720508474
+      ]
+    ],
+    "eigenvalues": [
+      0.12571229312301682,
+      0.4076462778518958,
+      1.189475703511743
+    ],
+    "determinant": 0.06095604838684289,
+    "rank": 3
+  },
+  "ranges": [
+    {
+      "case": "energy",
+      "raw_Rw": 0.22669659241157458,
+      "projected_Rw": 0.2412882217884813,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    },
+    {
+      "case": "trace",
+      "raw_Rw": 0.16145413820149057,
+      "projected_Rw": 0.2412882217884813,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    },
+    {
+      "case": "shear_named_synthetic",
+      "raw_Rw": 0.03202606221156811,
+      "projected_Rw": 0.05500453703893993,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    },
+    {
+      "case": "mixed",
+      "raw_Rw": 0.32366742616201905,
+      "projected_Rw": 0.29985736566209,
+      "class_size": 3,
+      "scope": "exact maximum over the declared finite profile set, up to floating-point evaluation"
+    }
+  ],
+  "ODE_parameters": {
+    "tau": 0.05,
+    "a": 0.5,
+    "d": 0.9486832980505138,
+    "M1": 0.16787468840223468,
+    "M2_numerical": 0.14,
+    "M2_analytic_bound": 0.13999999999999999,
+    "acceleration_envelope_cut": 1.1907748242507659
+  },
+  "ODE": [
+    {
+      "case": "A_matched",
+      "velocity_offset": 0.0,
+      "M1_sup_first_derivative": 0.16787468840223468,
+      "M2_sup_second_derivative": 0.13999999999999999,
+      "position_bound": 0.013999999999999999,
+      "maximum_position_error": 0.006873845120074523,
+      "time_of_maximum_position_error": 9.465883839556058,
+      "derivative_bound_at_zero": 0.014757295747452437,
+      "derivative_bound_at_T": 0.014757295747452437,
+      "nondecaying_bound_term": 0.014757295747452437,
+      "maximum_derivative_error": 0.0060741849684048995,
+      "time_of_maximum_derivative_error": 0.15586158557820015,
+      "exact_derivative_error_at_zero": -1.734723475976807e-18
+    },
+    {
+      "case": "B_mismatched",
+      "velocity_offset": 0.5,
+      "M1_sup_first_derivative": 0.16787468840223468,
+      "M2_sup_second_derivative": 0.13999999999999999,
+      "position_bound": 0.0403523138347365,
+      "maximum_position_error": 0.022384529336565494,
+      "time_of_maximum_position_error": 0.17069227779039317,
+      "derivative_bound_at_zero": 0.5681558862769188,
+      "derivative_bound_at_T": 0.041109609582188934,
+      "nondecaying_bound_term": 0.041109609582188934,
+      "maximum_derivative_error": 0.49999999999999994,
+      "time_of_maximum_derivative_error": 0.0,
+      "exact_derivative_error_at_zero": 0.49999999999999994
+    }
+  ],
+  "checks": 185,
+  "quoted_claim_disagreements": 10
+}

@@ -1,0 +1,92 @@
+{
+  "revision": "3.1",
+  "date": "2026-11-19T19:56:05.340872+00:00",
+  "scope": "Focused synthetic algebra/asymptotic checks; no physical source derivation, empirical data or archive build.",
+  "seed": 202611191,
+  "checks_passed": 16,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "100 Hermitian-source orthogonal decompositions",
+      "pass": true,
+      "max_covariance_residual": 1.6653345369377348e-16
+    },
+    {
+      "name": "T4C exact alignment identity on 100 fixtures",
+      "pass": true,
+      "max_abs_error": 2.220446049250313e-16
+    },
+    {
+      "name": "Identity-shift invariance on 100 fixtures",
+      "pass": true,
+      "max_abs_error": 5.551115123125783e-16
+    },
+    {
+      "name": "Identity is a covariance null direction",
+      "pass": true
+    },
+    {
+      "name": "Symmetrization resolves the complex-covariance counterexample",
+      "pass": true,
+      "raw_imaginary_part": 0.39999999999999997
+    },
+    {
+      "name": "Inherited entropy limit equals its orthogonal/aligned variance ratio",
+      "pass": true,
+      "eta": 48.77814809803307,
+      "r_squared": 0.020089136261770932
+    },
+    {
+      "name": "Aligned nonconstant source has zero contamination",
+      "pass": true
+    },
+    {
+      "name": "Zero-aligned-component source has r squared zero and nonzero variance",
+      "pass": true
+    },
+    {
+      "name": "Small-contamination expansion has the stated exact remainder",
+      "pass": true
+    },
+    {
+      "name": "Asymptotic threshold for delta=0.01",
+      "pass": true,
+      "threshold": 0.9900990099009901
+    },
+    {
+      "name": "Asymptotic threshold for delta=0.05",
+      "pass": true,
+      "threshold": 0.9523809523809523
+    },
+    {
+      "name": "Asymptotic threshold for delta=0.1",
+      "pass": true,
+      "threshold": 0.9090909090909091
+    },
+    {
+      "name": "Finite-source ratio is not identically eta",
+      "pass": true,
+      "finite_source_ratio": 49.93910717417456,
+      "asymptotic_eta": 48.77814809803307
+    },
+    {
+      "name": "Finite-source ratios converge toward eta",
+      "pass": true,
+      "ratios": [
+        49.93910717417456,
+        49.35326114885741,
+        49.0643785112401,
+        48.92093200395393
+      ]
+    },
+    {
+      "name": "Threshold equivalence on a grid",
+      "pass": true
+    },
+    {
+      "name": "O(1) alone does not exclude a vanishing sequence",
+      "pass": true
+    }
+  ],
+  "script_sha256": "5c8e20928e51a0ca4f08afe236451df527a22171bd12a8b3b1b7aaedb6080227"
+}

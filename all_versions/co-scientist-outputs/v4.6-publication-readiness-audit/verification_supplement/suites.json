@@ -1,0 +1,32 @@
+[
+  [
+    "verify_theorems.py",
+    "theorem_checks.json",
+    32
+  ],
+  [
+    "verify_source_maps.py",
+    "source_map_checks.json",
+    24
+  ],
+  [
+    "verify_reconciliation.py",
+    "reconciliation_checks.json",
+    61
+  ],
+  [
+    "verify_restoration.py",
+    "restoration_checks.json",
+    22
+  ],
+  [
+    "verify_reference_coupling.py",
+    "reference_coupling_checks.json",
+    38
+  ],
+  [
+    "verify_precision_closures.py",
+    "precision_closure_checks.json",
+    41
+  ]
+]

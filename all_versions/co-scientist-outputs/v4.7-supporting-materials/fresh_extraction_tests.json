@@ -1,0 +1,95 @@
+[
+  {
+    "archive": "verification_supplement_v4.7.zip",
+    "archive_SHA256": "e241025ede318de50fe5a30c827ae18b477958ddb92be4ce470a8d8302ee1068",
+    "returncode": 0,
+    "manifest_verified": true,
+    "existing_dependencies_used": true,
+    "clean_install_tested": false,
+    "sibling_manuscript_present": false,
+    "report": {
+      "scope": "Limited synthetic verification only; not empirical replication",
+      "input_manifest_verified": true,
+      "numeric_relative_tolerance": 1e-08,
+      "numeric_absolute_tolerance": 1e-08,
+      "all_pass": true,
+      "suites": [
+        {
+          "script": "verify_theorems.py",
+          "report": "theorem_checks.json",
+          "expected_checks": 32,
+          "passed": true
+        },
+        {
+          "script": "verify_source_maps.py",
+          "report": "source_map_checks.json",
+          "expected_checks": 24,
+          "passed": true
+        },
+        {
+          "script": "verify_reconciliation.py",
+          "report": "reconciliation_checks.json",
+          "expected_checks": 61,
+          "passed": true
+        },
+        {
+          "script": "verify_restoration.py",
+          "report": "restoration_checks.json",
+          "expected_checks": 22,
+          "passed": true
+        },
+        {
+          "script": "verify_reference_coupling.py",
+          "report": "reference_coupling_checks.json",
+          "expected_checks": 38,
+          "passed": true
+        },
+        {
+          "script": "verify_precision_closures.py",
+          "report": "precision_closure_checks.json",
+          "expected_checks": 41,
+          "passed": true
+        }
+      ],
+      "publicly_deposited": false
+    }
+  },
+  {
+    "archive": "source_format_build_kit_v4.7.zip",
+    "archive_SHA256": "5a915a8b1933b822fd1bf22c0f043301caddd2efad4c36b3cb2c239fdeb65eaa",
+    "returncode": 0,
+    "manifest_verified": true,
+    "existing_dependencies_used": true,
+    "clean_install_tested": false,
+    "sibling_manuscript_present": false,
+    "report": {
+      "revision": "4.7",
+      "words_including_references": 66776,
+      "parts": 7,
+      "main_chapters": 25,
+      "appendices": 15,
+      "markdown_display_math_blocks": 373,
+      "native_Word_math_objects": 1132,
+      "native_Word_display_math_objects": 373,
+      "native_Word_inline_math_objects": 759,
+      "all_math_native_in_Word": true,
+      "Word_explanatory_prose_callouts": 0,
+      "Word_matrix_property_order_repairs": 6,
+      "Word_redundant_plain_text_property_repairs": 6,
+      "Word_schema_validation_pass": null,
+      "Word_schema_validator_optional": true,
+      "pandoc_math_warnings": "",
+      "PDF_pages": 169,
+      "LaTeX_standalone": true,
+      "LaTeX_Pandoc_parse_pass": true,
+      "LaTeX_roundtrip_display_math_count": 373,
+      "LaTeX_roundtrip_total_math_count": 1132,
+      "LaTeX_compiled": false,
+      "LaTeX_engine_recommended": "LuaLaTeX",
+      "LaTeX_bibliography": "Embedded; no separate BibTeX database required.",
+      "PDF_production": "Pandoc HTML + self-contained MathJax SVG + WeasyPrint; no viewer-side JavaScript.",
+      "layout_limit": "Schema, structure and mathematical conversion checked; not a full page-by-page visual certification.",
+      "full_research_code_zip_created": false
+    }
+  }
+]

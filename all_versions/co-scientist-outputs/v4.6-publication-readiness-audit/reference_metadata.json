@@ -1,0 +1,1497 @@
+{
+  "audited_at": "2026-11-20T01:52:19.686456+00:00",
+  "scope": "Bibliographic registry metadata only; no cited full-text correctness, priority or dataset-body access implied",
+  "records": [
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.crossref.org/works/10.1002/jcpy.1208",
+      "doi": "10.1002/jcpy.1208",
+      "registry": "Crossref",
+      "title": "Pre‐registration: Why and How",
+      "authors": [
+        "Joseph P. Simmons",
+        "Leif D. Nelson",
+        "Uri Simonsohn"
+      ],
+      "year": 2021,
+      "publisher": "Wiley",
+      "container_title": [
+        "Journal of Consumer Psychology"
+      ],
+      "volume": "31",
+      "issue": "1",
+      "pages": "151-162",
+      "published_online": {
+        "date-parts": [
+          [
+            2021,
+            2,
+            15
+          ]
+        ]
+      },
+      "published_print": {
+        "date-parts": [
+          [
+            2021,
+            1
+          ]
+        ]
+      },
+      "url": "https://doi.org/10.1002/jcpy.1208",
+      "resource_type": "journal-article"
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.crossref.org/works/10.1007/978-3-642-24525-1",
+      "doi": "10.1007/978-3-642-24525-1",
+      "registry": "Crossref",
+      "title": "3+1 Formalism in General Relativity",
+      "authors": [
+        "Eric Gourgoulhon"
+      ],
+      "year": 2012,
+      "publisher": "Springer Berlin Heidelberg",
+      "container_title": [
+        "Lecture Notes in Physics"
+      ],
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "published_online": null,
+      "published_print": {
+        "date-parts": [
+          [
+            2012
+          ]
+        ]
+      },
+      "url": "https://doi.org/10.1007/978-3-642-24525-1",
+      "resource_type": "book"
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.crossref.org/works/10.1007/BF01608499",
+      "doi": "10.1007/BF01608499",
+      "registry": "Crossref",
+      "title": "On the generators of quantum dynamical semigroups",
+      "authors": [
+        "G. Lindblad"
+      ],
+      "year": 1976,
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": [
+        "Communications in Mathematical Physics"
+      ],
+      "volume": "48",
+      "issue": "2",
+      "pages": "119-130",
+      "published_online": null,
+      "published_print": {
+        "date-parts": [
+          [
+            1976,
+            6
+          ]
+        ]
+      },
+      "url": "https://doi.org/10.1007/bf01608499",
+      "resource_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/BF01609396",
+      "status": "unresolved_this_attempt",
+      "metadata_api": "https://api.crossref.org/works/10.1007/BF01609396",
+      "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1007/BF01609396"
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.crossref.org/works/10.1063/1.522979",
+      "doi": "10.1063/1.522979",
+      "registry": "Crossref",
+      "title": "Completely positive dynamical semigroups of\n                    <i>N</i>\n                    -level systems",
+      "authors": [
+        "Vittorio Gorini",
+        "Andrzej Kossakowski",
+        "E. C. G. Sudarshan"
+      ],
+      "year": 1976,
+      "publisher": "AIP Publishing",
+      "container_title": [
+        "Journal of Mathematical Physics"
+      ],
+      "volume": "17",
+      "issue": "5",
+      "pages": "821-825",
+      "published_online": null,
+      "published_print": {
+        "date-parts": [
+          [
+            1976,
+            5,
+            1
+          ]
+        ]
+      },
+      "url": "https://doi.org/10.1063/1.522979",
+      "resource_type": "journal-article"
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.crossref.org/works/10.1109/18.669301",
+      "doi": "10.1109/18.669301",
+      "registry": "Crossref",
+      "title": "A proof of the Fisher information inequality via a data processing argument",
+      "authors": [
+        "R. Zamir"
+      ],
+      "year": 1998,
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "container_title": [
+        "IEEE Transactions on Information Theory"
+      ],
+      "volume": "44",
+      "issue": "3",
+      "pages": "1246-1250",
+      "published_online": null,
+      "published_print": {
+        "date-parts": [
+          [
+            1998,
+            5
+          ]
+        ]
+      },
+      "url": "https://doi.org/10.1109/18.669301",
+      "resource_type": "journal-article"
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.17182/hepdata.156822.v1",
+      "doi": "10.17182/hepdata.156822.v1",
+      "registry": "DataCite",
+      "title": "Measurement of D$^0$ meson photoproduction in ultraperipheral heavy ion collisions",
+      "authors": [
+        "CMS Collaboration"
+      ],
+      "year": 2025,
+      "publisher": "HEPData",
+      "version": "1",
+      "url": "https://www.hepdata.net/record/ins2968597?version=1",
+      "dates": [
+        {
+          "date": "2025-09-16 14:12:16.482383",
+          "dateType": "Updated"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsSupplementTo",
+          "relatedIdentifier": "https://inspirehep.net/literature/2968597",
+          "relatedIdentifierType": "URL"
+        },
+        {
+          "relationType": "IsSupplementTo",
+          "relatedIdentifier": "10.1103/lckg-sdh9",
+          "resourceTypeGeneral": "JournalArticle",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.17182/hepdata.156822",
+          "resourceTypeGeneral": "Collection",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasPart",
+          "relatedIdentifier": "10.17182/hepdata.156822.v1/t1",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasPart",
+          "relatedIdentifier": "10.17182/hepdata.156822.v1/t2",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasPart",
+          "relatedIdentifier": "10.17182/hepdata.156822.v1/t3",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasPart",
+          "relatedIdentifier": "10.17182/hepdata.156822.v1/t4",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [],
+      "state": "findable",
+      "resource_type": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "Collection",
+        "resourceType": "Collection",
+        "resourceTypeGeneral": "Collection"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.25919/j4xr-wp05",
+      "doi": "10.25919/j4xr-wp05",
+      "registry": "DataCite",
+      "title": "Parkes Pulsar Timing Array Third Data Release (part 1 of 2)",
+      "authors": [
+        "Zic, Andrew",
+        "Reardon, Daniel John",
+        "Kapur, Agastya",
+        "Hobbs, George",
+        "Mandow, Rami",
+        "Curylo, Malgorzata",
+        "Shannon, Ryan",
+        "Askew, Jacob",
+        "Bailes, Matthew",
+        "Bhat, Ramesh",
+        "Cameron, Andrew",
+        "Chen, Zu-Cheng",
+        "Dai, Shi",
+        "Di Marco, Valentina",
+        "Feng, Yi",
+        "Kerr, Matthew",
+        "Kulkarni, Atharva",
+        "Lower, Marcus",
+        "Luo, Rui",
+        "Manchester, Dick",
+        "Miles, Matthew",
+        "Nathan, Rowina",
+        "Oslowski, Stefan",
+        "Rogers, Axl",
+        "Russell, Chris",
+        "Shamohamaddi, Mohsen",
+        "Spiewak, Renee",
+        "Thyagarajan, Nithyanandan",
+        "Toomey, Lawrence",
+        "Wang, Shuangqiang",
+        "Zhang, Lei",
+        "Zhang, Songbo",
+        "Zhu, Xingjiang"
+      ],
+      "year": 2023,
+      "publisher": "CSIRO",
+      "version": null,
+      "url": "https://data.csiro.au/collection/csiro%3A59374v2",
+      "dates": [
+        {
+          "date": "2023",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution Share Alike 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-sa-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "Dataset",
+        "resourceTypeGeneral": "Dataset"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.17930969",
+      "doi": "10.5281/zenodo.17930969",
+      "registry": "DataCite",
+      "title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025; The Blackwell Information-Metric Unification (ODIM-U v1.2) Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2025,
+      "publisher": "Zenodo",
+      "version": "12/14/2025",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.17930969",
+      "dates": [
+        {
+          "date": "2025-02-20",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.17930970",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.18766134",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.18240974",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "",
+        "resourceTypeGeneral": "Preprint"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.18240756",
+      "doi": "10.5281/zenodo.18240756",
+      "registry": "DataCite",
+      "title": "Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime and Its Application to Atmospheric Anomaly Prediction",
+      "authors": [
+        "blackwell, david"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.18240756",
+      "dates": [
+        {
+          "date": "2026-01-14",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.18240755",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "Data paper",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.18240974",
+      "doi": "10.5281/zenodo.18240974",
+      "registry": "DataCite",
+      "title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025; The Blackwell Information-Metric Unification (ODIM-U v1.2) Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.18240974",
+      "dates": [
+        {
+          "date": "2026-01-14",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.17930969",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "",
+        "resourceTypeGeneral": "Preprint"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.18766134",
+      "doi": "10.5281/zenodo.18766134",
+      "registry": "DataCite",
+      "title": "The Blackwell Information-Metric Unification (ODIM-U v1.2): Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action 12/14/2025; The Blackwell Information-Metric Unification (ODIM-U v1.2) Observer-Driven Informational Emergence of Spacetime from a Relative Entropy Action",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2025,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.18766134",
+      "dates": [
+        {
+          "date": "2025-02-20",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.17930969",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "",
+        "resourceTypeGeneral": "Preprint"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.18973490",
+      "doi": "10.5281/zenodo.18973490",
+      "registry": "DataCite",
+      "title": "The Quiet Scalar Time Framework Where Proper Time Rises from Estrangement and the Stillness Between Pulses",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.18973490",
+      "dates": [
+        {
+          "date": "2026-03-12",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.18973489",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19013019",
+      "doi": "10.5281/zenodo.19013019",
+      "registry": "DataCite",
+      "title": "The Quiet Scalar Time Framework v2.0",
+      "authors": [
+        "blackwell, david"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19013019",
+      "dates": [
+        {
+          "date": "2026-03-14",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19013018",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19025713",
+      "doi": "10.5281/zenodo.19025713",
+      "registry": "DataCite",
+      "title": "THE OBSERVER-DEPENDENT INFORMATION METRIC",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19025713",
+      "dates": [
+        {
+          "date": "2026-03-14",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19025712",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19117110",
+      "doi": "10.5281/zenodo.19117110",
+      "registry": "DataCite",
+      "title": "The Hillbilly TOE Foundry: A Projection‑Capacity Framework for Emergent Time and Observer‑Dependent Physics",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19117110",
+      "dates": [
+        {
+          "date": "2026-03-19",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19117109",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19198912",
+      "doi": "10.5281/zenodo.19198912",
+      "registry": "DataCite",
+      "title": "The Hillbilly Foundry: How Finite Observers Forge the Universe",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19198912",
+      "dates": [
+        {
+          "date": "2026-03-24",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19198911",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19227817",
+      "doi": "10.5281/zenodo.19227817",
+      "registry": "DataCite",
+      "title": "Storm-Chaser Physics: The Blackwell Channel and the Emergence of Room-Temperature",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19227817",
+      "dates": [
+        {
+          "date": "2026-03-25",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19227816",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19244679",
+      "doi": "10.5281/zenodo.19244679",
+      "registry": "DataCite",
+      "title": "The Boundary‑Regime: A Geometric Reading of CMS UPC Data",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19244679",
+      "dates": [
+        {
+          "date": "2026-03-26",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19244678",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19261796",
+      "doi": "10.5281/zenodo.19261796",
+      "registry": "DataCite",
+      "title": "Holagraph Slabs: Engineering the Geometry of Empty Space (Hillbilly Storm Chasers Research Division)",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19261796",
+      "dates": [
+        {
+          "date": "2026-03-27",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19261795",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19340277",
+      "doi": "10.5281/zenodo.19340277",
+      "registry": "DataCite",
+      "title": "The Stress-Strain of Spacetime: A Comparative Analysis of Ontological Failure in Observer-Dependent Metrics",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19340277",
+      "dates": [
+        {
+          "date": "2026-03-30",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19340276",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19393462",
+      "doi": "10.5281/zenodo.19393462",
+      "registry": "DataCite",
+      "title": "Observer‑Dependent Information Metrics and Emergent Time in CMS D⁰ Production Data",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": "v1.0",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19393462",
+      "dates": [
+        {
+          "date": "2026-04-02",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19393461",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19476487",
+      "doi": "10.5281/zenodo.19476487",
+      "registry": "DataCite",
+      "title": "The Realization Principle: A Projection‑Capacity Framework for Emergent Geometry, Time, and Physical Law",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19476487",
+      "dates": [
+        {
+          "date": "2026-04-08",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19476486",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19503559",
+      "doi": "10.5281/zenodo.19503559",
+      "registry": "DataCite",
+      "title": "The Hybrid Capacity–Expansion Framework for Galactic Dynamics: A Unified Geometric Origin for Dark–Matter Phenomenology",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19503559",
+      "dates": [
+        {
+          "date": "2026-04-10",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19503558",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19531294",
+      "doi": "10.5281/zenodo.19531294",
+      "registry": "DataCite",
+      "title": "The Hillbilly Frontier The Storm-Chaser's Guide to the Observer-Dependent Universe",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19531294",
+      "dates": [
+        {
+          "date": "2026-04-12",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19531293",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19701159",
+      "doi": "10.5281/zenodo.19701159",
+      "registry": "DataCite",
+      "title": "Quiet–Scalar Control on a 4–D ODIM–Foundry Manifold: A Virtual Vehicle–Bubble Simulation",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19701159",
+      "dates": [
+        {
+          "date": "2026-04-22",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19701158",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "Information‑Bubble / Quiet‑Scalar / ODIM–Foundry Systems",
+          "rightsUri": "https://github.com/hillbillydave/quiet-scalar-vehicle-bubble-engine.git"
+        },
+        {
+          "rights": "Peaceful‑Use License (IBPUL‑X",
+          "rightsUri": "https://github.com/hillbillydave/quiet-scalar-vehicle-bubble-engine.git"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19807411",
+      "doi": "10.5281/zenodo.19807411",
+      "registry": "DataCite",
+      "title": "Holagraph Slab v2.0: Wide-Footprint, Max-Stable Volumetric Light Bowl With Full 3D TIM Solidification and STL Export",
+      "authors": [
+        "Blackwell, David E"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19807411",
+      "dates": [
+        {
+          "date": "2026-04-27",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19807410",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1)."
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.19864167",
+      "doi": "10.5281/zenodo.19864167",
+      "registry": "DataCite",
+      "title": "Informational Geometry, the 2π-Hz Resonance,  and Warp-Drive Dynamics Without Exotic Matter",
+      "authors": [
+        "Blackwell, david",
+        "Beardsley, Ian"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.19864167",
+      "dates": [
+        {
+          "date": "2026-04-28",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19864166",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "Information‑Bubble Peaceful‑Use License (IBPUL‑X.1)"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.20028584",
+      "doi": "10.5281/zenodo.20028584",
+      "registry": "DataCite",
+      "title": "Three-Dimensional Simulation of Informational Warp-Bubble Dynamics: A Numerical Exploration of the ODIM-U / Beardsley Unified Framework",
+      "authors": [
+        "Beardsley, Ian",
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.20028584",
+      "dates": [
+        {
+          "date": "2026-05-04",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.20028583",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "Copyright © 2026",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "",
+        "resourceTypeGeneral": "Other"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.21877361",
+      "doi": "10.5281/zenodo.21877361",
+      "registry": "DataCite",
+      "title": "Hillbilly Frontier Physics and the Realized Solar Metric: A Capacity–Expansion Derivation of Mercury's Orbit",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.21877361",
+      "dates": [
+        {
+          "date": "2026-08-10",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.21877360",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "INFORMATION-BUBBLE  PEACEFUL-USE LICENSE (IBPUL-X.1)"
+        },
+        {
+          "rights": "© 2026 David E. Blackwell — All Rights Reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1). Hillbilly Storm Chasers Research Division",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.21881077",
+      "doi": "10.5281/zenodo.21881077",
+      "registry": "DataCite",
+      "title": "Hillbilly Frontier Physics II: Nonlinear Informational Dynamics and the Birth of the Schwarzschild Falloff — A Storm-Chaser's Guide to the Observer-Dependent Universe",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.21881077",
+      "dates": [
+        {
+          "date": "2026-08-10",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19531293",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "https://doi.org/10.5281/zenodo.19929587"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    },
+    {
+      "status": "registry_metadata_retrieved",
+      "http_status": 200,
+      "metadata_api": "https://api.datacite.org/dois/10.5281/zenodo.21973023",
+      "doi": "10.5281/zenodo.21973023",
+      "registry": "DataCite",
+      "title": "Hillbilly Frontier Physics II: Nonlinear Informational Dynamics and the Birth of the Schwarzschild Falloff — A Storm-Chaser's Guide to the Observer-Dependent Universe",
+      "authors": [
+        "Blackwell, David"
+      ],
+      "year": 2026,
+      "publisher": "Zenodo",
+      "version": null,
+      "url": "https://zenodo.org/doi/10.5281/zenodo.21973023",
+      "dates": [
+        {
+          "date": "2026-08-17",
+          "dateType": "Issued"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.19531293",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "rights": [
+        {
+          "rights": "© 2026 David E. Blackwell — All rights reserved. Licensed under the Information‑Bubble Peaceful‑Use License (IBPUL‑X.1).",
+          "rightsUri": "https://doi.org/10.5281/zenodo.19929587"
+        }
+      ],
+      "state": "findable",
+      "resource_type": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "",
+        "resourceTypeGeneral": "Text"
+      }
+    }
+  ]
+}

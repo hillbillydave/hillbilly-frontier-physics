@@ -1,0 +1,17 @@
+{
+  "revision": "2.1",
+  "words_including_references": 21556,
+  "markdown_display_math_blocks": 187,
+  "native_Word_math_objects": 187,
+  "PDF_pages": 58,
+  "Word_schema_validation_pass": true,
+  "pandoc_math_warnings": "",
+  "LaTeX_standalone": true,
+  "LaTeX_Pandoc_parse_pass": true,
+  "LaTeX_roundtrip_display_math_count": 187,
+  "LaTeX_compiled": false,
+  "LaTeX_engine_recommended": "LuaLaTeX",
+  "LaTeX_bibliography": "Embedded in full_paper.tex; no separate BibTeX database needed.",
+  "PDF_production": "Pandoc to DOCX to LibreOffice PDF, not a compiled LaTeX PDF.",
+  "layout_limit": "Schema and structural checks only; no page-image layout certification."
+}

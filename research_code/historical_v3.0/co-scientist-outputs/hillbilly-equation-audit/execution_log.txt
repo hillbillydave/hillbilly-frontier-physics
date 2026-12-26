@@ -1,0 +1,55 @@
+Python 3.14.4 SymPy 1.14.0 NumPy 2.5.4
+
+KL integral 0.0 1.0 0.0
+KL integral 0.7 1.3 0.14497041420118317
+KL integral 2.0 0.8 3.124999999999979
+D01/D04 nonlinear Hessian versus pullback : 2*u**2/sigma**2
+At u=1, sigma=1: raw = 6 pullback = 4
+
+D03 omitted drift term on monotone path : 4
+time second difference 0.01 3.644359076988568 absolute error 0.00012147620755031951
+time second difference 0.001 3.6442388156032735 absolute error 1.214822255679593e-06
+time second difference 0.0001 3.644237622779656 absolute error 2.1998638022324712e-08
+
+D02 Foundry residual : Pi*(1 - E**3)/E
+D02 Gaussian KL minimum counterexample : -7/2
+stationary actual / claimed for Pi=1
+0.1 -0.010000000000000002 -10.0
+0.5 -0.25 -2.0
+1 -1.0 -1.0
+2 -4.0 -0.5
+10 -100.0 -0.1
+
+D05 proportionality constant retained : -3/2
+D05 monotonicity is insufficient : 2 - sqrt(2)/2
+
+D06 phi rescaling with fixed beta : Pi*(q - 1)/(E*q)
+A.7 invariance can require transformation of beta and capacity; none is specified.
+
+compatible extension 0.1 0.1257503295439637 0.1257503295439637
+compatible extension 1.0 0.03894844506802908 0.038948445068028685
+compatible extension 3.0 0.008086136919168041 0.008086136919167701
+
+D07 Schwarzschild circular-velocity sign : -2*m/r
+r=10m, m=1: paper v^2 = -0.1 metric v_coord^2 = 0.1
+
+hybrid r, analytic v^2, finite difference: 0.1 -0.010163176049150131 -0.010163176049175769
+hybrid r, analytic v^2, finite difference: 1.0 -0.012387574114611678 -0.012387574119254728
+hybrid r, analytic v^2, finite difference: 5.0 0.033333313894034586 0.033333313896252714
+hybrid r, analytic v^2, finite difference: 20.0 0.005251763166593855 0.005251763167402057
+
+p=2: v(1), v(10), v(100) = [1.0, 0.1, 0.01]
+central example v^2 at r=.01: -0.0003697725925581975
+At Pi/E=1: g00=-1 and paper potential=0; no singularity in this algebra.
+
+R, projected sigma^2, exact: 0.0 0.14726215563702155 0.14726215563702155
+R, projected sigma^2, exact: 0.1 0.146531321569328 0.14653132156932805
+R, projected sigma^2, exact: 1.0 0.10413006886308669 0.10413006886308672
+
+R, projected sigma^2, exact: 10.0 0.014653132156933443 0.014653132156932805
+
+gradient is zero for every width; Hessian = 2/width**2
+left-tail optimum with arbitrarily small successful fraction epsilon
+
+All assertions completed: 43
+{'verified identity': 29, 'verified example': 1, 'counterexample / discrepancy confirmed': 8, 'verified limit': 1, 'verified discrepancy limit': 2, 'verified numerical examples': 1, 'verified conditional algebra': 1}

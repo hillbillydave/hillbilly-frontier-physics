@@ -1,0 +1,111 @@
+{
+  "revision": "4.8",
+  "date": "2026-11-20T02:36:14.605894+00:00",
+  "scope": "Synthetic geometry/projection fixtures only; not T4E completion or an observational test.",
+  "seed": 2026111941,
+  "checks_passed": 24,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "Identity is a covariance null direction",
+      "pass": true
+    },
+    {
+      "name": "Four polynomial generators have centered rank two, not four",
+      "pass": true,
+      "rank": 2
+    },
+    {
+      "name": "Orthogonalized basis has positive unit norms and zero cross covariance",
+      "pass": true
+    },
+    {
+      "name": "A: aligned control projection residual orthogonal to K and retained source",
+      "pass": true
+    },
+    {
+      "name": "A: aligned control score inflation identity",
+      "pass": true
+    },
+    {
+      "name": "B: energy channel projection residual orthogonal to K and retained source",
+      "pass": true
+    },
+    {
+      "name": "B: energy channel score inflation identity",
+      "pass": true
+    },
+    {
+      "name": "C: trace channel projection residual orthogonal to K and retained source",
+      "pass": true
+    },
+    {
+      "name": "C: trace channel score inflation identity",
+      "pass": true
+    },
+    {
+      "name": "D: fixed multi-channel projection residual orthogonal to K and retained source",
+      "pass": true
+    },
+    {
+      "name": "D: fixed multi-channel score inflation identity",
+      "pass": true
+    },
+    {
+      "name": "Raw trace and multi-channel sources do not commute with H",
+      "pass": true
+    },
+    {
+      "name": "Projection manufactures perfect nondegenerate scores in this fixture",
+      "pass": true
+    },
+    {
+      "name": "Trace and pressure channels are linearly dependent with energy",
+      "pass": true
+    },
+    {
+      "name": "Pure pressure projection has undefined normalized alignment",
+      "pass": true
+    },
+    {
+      "name": "Nonzero scale invariance -3.0",
+      "pass": true
+    },
+    {
+      "name": "Nonzero scale invariance 0.1",
+      "pass": true
+    },
+    {
+      "name": "Nonzero scale invariance 2.0",
+      "pass": true
+    },
+    {
+      "name": "Zero scaling is degenerate, not an evaluated 0/0 score",
+      "pass": true
+    },
+    {
+      "name": "Projection variance decomposition on 100 Hermitian fixtures",
+      "pass": true,
+      "max_abs_error": 3.1086244689504383e-15
+    },
+    {
+      "name": "Same K M sigma has identical geometry but different exact-closure status",
+      "pass": true,
+      "reset_span_residual": 6.4018582627671775e-16,
+      "nonreset_span_residual": 0.15887550193421265
+    },
+    {
+      "name": "Nonreset counterfixture preserves the same reference population",
+      "pass": true
+    },
+    {
+      "name": "Conditional moment-continuity inequality on 100 bounded triples",
+      "pass": true
+    },
+    {
+      "name": "Compressed quadratic energy trace and pressure identities",
+      "pass": true
+    }
+  ],
+  "script_sha256": "b60cc13ec5a7947816fc14d9e19f3893956286d263d26e30877aeedfc1d05906"
+}

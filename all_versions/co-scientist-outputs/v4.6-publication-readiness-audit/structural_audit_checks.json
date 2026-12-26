@@ -1,0 +1,1085 @@
+{
+  "manuscript_SHA256": "66b6b79269ff4dc7b69fed036f3aa9fdb9de63f8bfd7e62a9081743d0dbfaac2",
+  "manuscript_unchanged": true,
+  "PDF_pages": 179,
+  "visual_pages_reviewed": 46,
+  "visual_pages_remaining": 133,
+  "visual_reviewed_pages": [
+    1,
+    2,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    54,
+    55,
+    60,
+    61,
+    64,
+    65,
+    79,
+    80,
+    83,
+    84,
+    93,
+    94,
+    95,
+    136,
+    139,
+    146,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+  ],
+  "whole_document_proof_certificate": false,
+  "heading_count": 276,
+  "scope_contract_count": 275,
+  "non_part_section_count": 268,
+  "sections_with_missing_fields": [],
+  "numbered_equations": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "numbered_equations_unique": true,
+  "numbered_equations_contiguous": true,
+  "cross_reference_scope": "Explicit single target after Section(s), section sign, Chapter(s), Appendix; ranges only check initial target. Does not certify all prose/table/figure references or rendered page links.",
+  "explicit_reference_occurrences": [
+    {
+      "line": 63,
+      "reference": "Section 11.5",
+      "target": "11.5",
+      "heading_exists": true
+    },
+    {
+      "line": 90,
+      "reference": "\u00a712.15",
+      "target": "12.15",
+      "heading_exists": true
+    },
+    {
+      "line": 91,
+      "reference": "\u00a714.3",
+      "target": "14.3",
+      "heading_exists": true
+    },
+    {
+      "line": 92,
+      "reference": "Appendix O.5",
+      "target": "O.5",
+      "heading_exists": true
+    },
+    {
+      "line": 93,
+      "reference": "\u00a715.3",
+      "target": "15.3",
+      "heading_exists": true
+    },
+    {
+      "line": 125,
+      "reference": "Appendix E",
+      "target": "E",
+      "heading_exists": true
+    },
+    {
+      "line": 125,
+      "reference": "Appendix K",
+      "target": "K",
+      "heading_exists": true
+    },
+    {
+      "line": 125,
+      "reference": "Appendix L",
+      "target": "L",
+      "heading_exists": true
+    },
+    {
+      "line": 125,
+      "reference": "Appendix M",
+      "target": "M",
+      "heading_exists": true
+    },
+    {
+      "line": 213,
+      "reference": "Chapters 9",
+      "target": "9",
+      "heading_exists": true
+    },
+    {
+      "line": 238,
+      "reference": "Appendix F",
+      "target": "F",
+      "heading_exists": true
+    },
+    {
+      "line": 249,
+      "reference": "Chapter 22",
+      "target": "22",
+      "heading_exists": true
+    },
+    {
+      "line": 302,
+      "reference": "Appendix A",
+      "target": "A",
+      "heading_exists": true
+    },
+    {
+      "line": 401,
+      "reference": "Appendix A",
+      "target": "A",
+      "heading_exists": true
+    },
+    {
+      "line": 401,
+      "reference": "Chapter 7",
+      "target": "7",
+      "heading_exists": true
+    },
+    {
+      "line": 484,
+      "reference": "Appendix B",
+      "target": "B",
+      "heading_exists": true
+    },
+    {
+      "line": 563,
+      "reference": "\u00a710.1",
+      "target": "10.1",
+      "heading_exists": true
+    },
+    {
+      "line": 675,
+      "reference": "\u00a710.3",
+      "target": "10.3",
+      "heading_exists": true
+    },
+    {
+      "line": 697,
+      "reference": "Section 7.5",
+      "target": "7.5",
+      "heading_exists": true
+    },
+    {
+      "line": 710,
+      "reference": "Section 7.5",
+      "target": "7.5",
+      "heading_exists": true
+    },
+    {
+      "line": 719,
+      "reference": "Section 7.6",
+      "target": "7.6",
+      "heading_exists": true
+    },
+    {
+      "line": 725,
+      "reference": "\u00a76.5",
+      "target": "6.5",
+      "heading_exists": true
+    },
+    {
+      "line": 756,
+      "reference": "\u00a76.3",
+      "target": "6.3",
+      "heading_exists": true
+    },
+    {
+      "line": 756,
+      "reference": "Chapters 5",
+      "target": "5",
+      "heading_exists": true
+    },
+    {
+      "line": 756,
+      "reference": "Appendix N",
+      "target": "N",
+      "heading_exists": true
+    },
+    {
+      "line": 763,
+      "reference": "Appendix E",
+      "target": "E",
+      "heading_exists": true
+    },
+    {
+      "line": 870,
+      "reference": "Chapter 9",
+      "target": "9",
+      "heading_exists": true
+    },
+    {
+      "line": 884,
+      "reference": "Section 7.1",
+      "target": "7.1",
+      "heading_exists": true
+    },
+    {
+      "line": 940,
+      "reference": "Appendix E.5",
+      "target": "E.5",
+      "heading_exists": true
+    },
+    {
+      "line": 1023,
+      "reference": "Chapter 7",
+      "target": "7",
+      "heading_exists": true
+    },
+    {
+      "line": 1081,
+      "reference": "Chapter 11",
+      "target": "11",
+      "heading_exists": true
+    },
+    {
+      "line": 1181,
+      "reference": "Chapter 9",
+      "target": "9",
+      "heading_exists": true
+    },
+    {
+      "line": 1200,
+      "reference": "Chapter 9",
+      "target": "9",
+      "heading_exists": true
+    },
+    {
+      "line": 1208,
+      "reference": "Chapter 9",
+      "target": "9",
+      "heading_exists": true
+    },
+    {
+      "line": 1292,
+      "reference": "Chapter 7",
+      "target": "7",
+      "heading_exists": true
+    },
+    {
+      "line": 1365,
+      "reference": "Chapter 10",
+      "target": "10",
+      "heading_exists": true
+    },
+    {
+      "line": 1389,
+      "reference": "Chapter 10",
+      "target": "10",
+      "heading_exists": true
+    },
+    {
+      "line": 1402,
+      "reference": "Chapter 10",
+      "target": "10",
+      "heading_exists": true
+    },
+    {
+      "line": 1463,
+      "reference": "Chapter 9",
+      "target": "9",
+      "heading_exists": true
+    },
+    {
+      "line": 1623,
+      "reference": "Appendix E",
+      "target": "E",
+      "heading_exists": true
+    },
+    {
+      "line": 1638,
+      "reference": "Chapter 7",
+      "target": "7",
+      "heading_exists": true
+    },
+    {
+      "line": 1704,
+      "reference": "Appendix M.1",
+      "target": "M.1",
+      "heading_exists": true
+    },
+    {
+      "line": 1704,
+      "reference": "Appendix M.2",
+      "target": "M.2",
+      "heading_exists": true
+    },
+    {
+      "line": 1706,
+      "reference": "Appendix M.2",
+      "target": "M.2",
+      "heading_exists": true
+    },
+    {
+      "line": 1712,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 1712,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 1714,
+      "reference": "Appendix O.1",
+      "target": "O.1",
+      "heading_exists": true
+    },
+    {
+      "line": 1716,
+      "reference": "Appendix O.2",
+      "target": "O.2",
+      "heading_exists": true
+    },
+    {
+      "line": 1718,
+      "reference": "Appendix O.3",
+      "target": "O.3",
+      "heading_exists": true
+    },
+    {
+      "line": 1764,
+      "reference": "Appendix O.3",
+      "target": "O.3",
+      "heading_exists": true
+    },
+    {
+      "line": 1784,
+      "reference": "Appendix C",
+      "target": "C",
+      "heading_exists": true
+    },
+    {
+      "line": 1790,
+      "reference": "Appendix M.3",
+      "target": "M.3",
+      "heading_exists": true
+    },
+    {
+      "line": 1790,
+      "reference": "Appendix M.3",
+      "target": "M.3",
+      "heading_exists": true
+    },
+    {
+      "line": 1792,
+      "reference": "Appendix M.3",
+      "target": "M.3",
+      "heading_exists": true
+    },
+    {
+      "line": 1809,
+      "reference": "\u00a714.3",
+      "target": "14.3",
+      "heading_exists": true
+    },
+    {
+      "line": 1811,
+      "reference": "\u00a713.1",
+      "target": "13.1",
+      "heading_exists": true
+    },
+    {
+      "line": 1855,
+      "reference": "Appendix M.4",
+      "target": "M.4",
+      "heading_exists": true
+    },
+    {
+      "line": 1870,
+      "reference": "Appendix M.4",
+      "target": "M.4",
+      "heading_exists": true
+    },
+    {
+      "line": 1967,
+      "reference": "Appendix A.4",
+      "target": "A.4",
+      "heading_exists": true
+    },
+    {
+      "line": 1980,
+      "reference": "Appendix A.4",
+      "target": "A.4",
+      "heading_exists": true
+    },
+    {
+      "line": 1984,
+      "reference": "Appendix M.5",
+      "target": "M.5",
+      "heading_exists": true
+    },
+    {
+      "line": 1984,
+      "reference": "Appendix M.5",
+      "target": "M.5",
+      "heading_exists": true
+    },
+    {
+      "line": 1988,
+      "reference": "Appendix M.5",
+      "target": "M.5",
+      "heading_exists": true
+    },
+    {
+      "line": 1994,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 1994,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 1996,
+      "reference": "Appendix O.4",
+      "target": "O.4",
+      "heading_exists": true
+    },
+    {
+      "line": 1998,
+      "reference": "Appendix O.5",
+      "target": "O.5",
+      "heading_exists": true
+    },
+    {
+      "line": 1998,
+      "reference": "Appendix O.6",
+      "target": "O.6",
+      "heading_exists": true
+    },
+    {
+      "line": 2004,
+      "reference": "Appendix O.5",
+      "target": "O.5",
+      "heading_exists": true
+    },
+    {
+      "line": 2037,
+      "reference": "\u00a715.1",
+      "target": "15.1",
+      "heading_exists": true
+    },
+    {
+      "line": 2060,
+      "reference": "Appendix M.5",
+      "target": "M.5",
+      "heading_exists": true
+    },
+    {
+      "line": 2094,
+      "reference": "Appendix A.4",
+      "target": "A.4",
+      "heading_exists": true
+    },
+    {
+      "line": 2107,
+      "reference": "Appendix M.5",
+      "target": "M.5",
+      "heading_exists": true
+    },
+    {
+      "line": 2107,
+      "reference": "Appendix M.5",
+      "target": "M.5",
+      "heading_exists": true
+    },
+    {
+      "line": 2135,
+      "reference": "Appendix C",
+      "target": "C",
+      "heading_exists": true
+    },
+    {
+      "line": 2141,
+      "reference": "Appendix M.5",
+      "target": "M.5",
+      "heading_exists": true
+    },
+    {
+      "line": 2143,
+      "reference": "Appendix M.6",
+      "target": "M.6",
+      "heading_exists": true
+    },
+    {
+      "line": 2162,
+      "reference": "Appendix M.6",
+      "target": "M.6",
+      "heading_exists": true
+    },
+    {
+      "line": 2166,
+      "reference": "Appendix C",
+      "target": "C",
+      "heading_exists": true
+    },
+    {
+      "line": 2183,
+      "reference": "Appendix M.6",
+      "target": "M.6",
+      "heading_exists": true
+    },
+    {
+      "line": 2185,
+      "reference": "Appendix L",
+      "target": "L",
+      "heading_exists": true
+    },
+    {
+      "line": 2207,
+      "reference": "Appendix I",
+      "target": "I",
+      "heading_exists": true
+    },
+    {
+      "line": 2225,
+      "reference": "Appendix I",
+      "target": "I",
+      "heading_exists": true
+    },
+    {
+      "line": 2227,
+      "reference": "Appendix L",
+      "target": "L",
+      "heading_exists": true
+    },
+    {
+      "line": 2289,
+      "reference": "\u00a722.5",
+      "target": "22.5",
+      "heading_exists": true
+    },
+    {
+      "line": 2289,
+      "reference": "Appendix N",
+      "target": "N",
+      "heading_exists": true
+    },
+    {
+      "line": 2365,
+      "reference": "\u00a722.4",
+      "target": "22.4",
+      "heading_exists": true
+    },
+    {
+      "line": 2387,
+      "reference": "Appendix N",
+      "target": "N",
+      "heading_exists": true
+    },
+    {
+      "line": 2394,
+      "reference": "Appendix N",
+      "target": "N",
+      "heading_exists": true
+    },
+    {
+      "line": 2398,
+      "reference": "Chapter 22",
+      "target": "22",
+      "heading_exists": true
+    },
+    {
+      "line": 2446,
+      "reference": "\u00a71.2.1",
+      "target": "1.2.1",
+      "heading_exists": true
+    },
+    {
+      "line": 2448,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 2450,
+      "reference": "\u00a712.15",
+      "target": "12.15",
+      "heading_exists": true
+    },
+    {
+      "line": 2450,
+      "reference": "\u00a714.3",
+      "target": "14.3",
+      "heading_exists": true
+    },
+    {
+      "line": 2450,
+      "reference": "\u00a715.3",
+      "target": "15.3",
+      "heading_exists": true
+    },
+    {
+      "line": 2450,
+      "reference": "\u00a723.1",
+      "target": "23.1",
+      "heading_exists": true
+    },
+    {
+      "line": 2510,
+      "reference": "\u00a71.2",
+      "target": "1.2",
+      "heading_exists": true
+    },
+    {
+      "line": 2533,
+      "reference": "Appendix O.1",
+      "target": "O.1",
+      "heading_exists": true
+    },
+    {
+      "line": 2547,
+      "reference": "Chapter 12",
+      "target": "12",
+      "heading_exists": true
+    },
+    {
+      "line": 2605,
+      "reference": "\u00a712.7",
+      "target": "12.7",
+      "heading_exists": true
+    },
+    {
+      "line": 2630,
+      "reference": "\u00a712.8",
+      "target": "12.8",
+      "heading_exists": true
+    },
+    {
+      "line": 2642,
+      "reference": "\u00a714.2",
+      "target": "14.2",
+      "heading_exists": true
+    },
+    {
+      "line": 2662,
+      "reference": "Appendix O.5",
+      "target": "O.5",
+      "heading_exists": true
+    },
+    {
+      "line": 2662,
+      "reference": "Appendix O.6",
+      "target": "O.6",
+      "heading_exists": true
+    },
+    {
+      "line": 2688,
+      "reference": "Chapter 22",
+      "target": "22",
+      "heading_exists": true
+    },
+    {
+      "line": 2696,
+      "reference": "Chapter 22",
+      "target": "22",
+      "heading_exists": true
+    },
+    {
+      "line": 2764,
+      "reference": "Appendix J",
+      "target": "J",
+      "heading_exists": true
+    },
+    {
+      "line": 2775,
+      "reference": "Appendix A",
+      "target": "A",
+      "heading_exists": true
+    },
+    {
+      "line": 3194,
+      "reference": "Appendix B",
+      "target": "B",
+      "heading_exists": true
+    },
+    {
+      "line": 3541,
+      "reference": "Appendix C",
+      "target": "C",
+      "heading_exists": true
+    },
+    {
+      "line": 3550,
+      "reference": "Appendix K",
+      "target": "K",
+      "heading_exists": true
+    },
+    {
+      "line": 3923,
+      "reference": "Appendix C.3",
+      "target": "C.3",
+      "heading_exists": true
+    },
+    {
+      "line": 3948,
+      "reference": "Appendix D",
+      "target": "D",
+      "heading_exists": true
+    },
+    {
+      "line": 3988,
+      "reference": "Appendix E",
+      "target": "E",
+      "heading_exists": true
+    },
+    {
+      "line": 4273,
+      "reference": "Chapter 7",
+      "target": "7",
+      "heading_exists": true
+    },
+    {
+      "line": 4335,
+      "reference": "Appendix F",
+      "target": "F",
+      "heading_exists": true
+    },
+    {
+      "line": 4474,
+      "reference": "Appendix G",
+      "target": "G",
+      "heading_exists": true
+    },
+    {
+      "line": 4586,
+      "reference": "Chapters 8",
+      "target": "8",
+      "heading_exists": true
+    },
+    {
+      "line": 4631,
+      "reference": "Appendix H",
+      "target": "H",
+      "heading_exists": true
+    },
+    {
+      "line": 4758,
+      "reference": "Appendix I",
+      "target": "I",
+      "heading_exists": true
+    },
+    {
+      "line": 4818,
+      "reference": "Appendix J",
+      "target": "J",
+      "heading_exists": true
+    },
+    {
+      "line": 4895,
+      "reference": "Section 9.3",
+      "target": "9.3",
+      "heading_exists": true
+    },
+    {
+      "line": 4895,
+      "reference": "Section 7.5",
+      "target": "7.5",
+      "heading_exists": true
+    },
+    {
+      "line": 4928,
+      "reference": "Appendix M",
+      "target": "M",
+      "heading_exists": true
+    },
+    {
+      "line": 4930,
+      "reference": "Appendix N",
+      "target": "N",
+      "heading_exists": true
+    },
+    {
+      "line": 4932,
+      "reference": "Appendix K",
+      "target": "K",
+      "heading_exists": true
+    },
+    {
+      "line": 5007,
+      "reference": "Appendix C",
+      "target": "C",
+      "heading_exists": true
+    },
+    {
+      "line": 5011,
+      "reference": "Appendix C",
+      "target": "C",
+      "heading_exists": true
+    },
+    {
+      "line": 5015,
+      "reference": "Appendix L",
+      "target": "L",
+      "heading_exists": true
+    },
+    {
+      "line": 5020,
+      "reference": "Chapter 22",
+      "target": "22",
+      "heading_exists": true
+    },
+    {
+      "line": 5032,
+      "reference": "Appendix F",
+      "target": "F",
+      "heading_exists": true
+    },
+    {
+      "line": 5034,
+      "reference": "Appendix M",
+      "target": "M",
+      "heading_exists": true
+    },
+    {
+      "line": 5092,
+      "reference": "Chapter 12",
+      "target": "12",
+      "heading_exists": true
+    },
+    {
+      "line": 5098,
+      "reference": "Chapter 10",
+      "target": "10",
+      "heading_exists": true
+    },
+    {
+      "line": 5373,
+      "reference": "Appendix L",
+      "target": "L",
+      "heading_exists": true
+    },
+    {
+      "line": 5379,
+      "reference": "Chapter 22",
+      "target": "22",
+      "heading_exists": true
+    },
+    {
+      "line": 5386,
+      "reference": "Appendix N",
+      "target": "N",
+      "heading_exists": true
+    },
+    {
+      "line": 5394,
+      "reference": "Appendix A",
+      "target": "A",
+      "heading_exists": true
+    },
+    {
+      "line": 5416,
+      "reference": "Chapters 6",
+      "target": "6",
+      "heading_exists": true
+    },
+    {
+      "line": 5430,
+      "reference": "\u00a76.8",
+      "target": "6.8",
+      "heading_exists": true
+    },
+    {
+      "line": 5458,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5460,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5460,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5466,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5466,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5500,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5500,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5536,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5536,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5564,
+      "reference": "\u00a712.6",
+      "target": "12.6",
+      "heading_exists": true
+    },
+    {
+      "line": 5578,
+      "reference": "Chapter 9",
+      "target": "9",
+      "heading_exists": true
+    },
+    {
+      "line": 5584,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5584,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5616,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5616,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5654,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5654,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5666,
+      "reference": "\u00a76.2",
+      "target": "6.2",
+      "heading_exists": true
+    },
+    {
+      "line": 5693,
+      "reference": "Appendix M",
+      "target": "M",
+      "heading_exists": true
+    },
+    {
+      "line": 5697,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    },
+    {
+      "line": 5697,
+      "reference": "Appendix O",
+      "target": "O",
+      "heading_exists": true
+    }
+  ],
+  "unresolved_explicit_heading_targets": [],
+  "frontier_rows": 104,
+  "frontier_classifications": {
+    "Proven Theorem": 17,
+    "Conditional Theorem": 7,
+    "Open Theorem Program": 31,
+    "Robustness Program": 7,
+    "Falsification Program": 20,
+    "Tracked Assumption": 22
+  },
+  "parent_T4F_T5_T6_T7_remain_open": true,
+  "T8_status": "FORMALIZABLE / NOT REGISTERED; no empirical test performed",
+  "documentary_scope_sentence_occurrences": 7,
+  "abstract_prose_approximate_whitespace_words": 424,
+  "abstract_word_count_method": "Prose after scope-contract block, whitespace-separated; journal-specific counting not applied.",
+  "limitations": [
+    "No automatic status-keyword scan proves semantic consistency of every theorem.",
+    "Full rendered-page review remains incomplete.",
+    "No clean dependency installation or independent replication."
+  ]
+}

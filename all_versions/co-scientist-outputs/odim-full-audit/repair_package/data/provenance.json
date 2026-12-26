@@ -1,0 +1,115 @@
+{
+  "dataset_doi": "10.17182/hepdata.156822.v1",
+  "license": "CC0 1.0",
+  "tables": [
+    {
+      "table": 2,
+      "url": "https://www.hepdata.net/record/data/156822/1817168/1/",
+      "sha256": "41f9bc9afd6bdbb3eef2af9935d200f3583c6bad6becca3361a67ca3bb7b7d77"
+    },
+    {
+      "table": 3,
+      "url": "https://www.hepdata.net/record/data/156822/1817169/1/",
+      "sha256": "770a9908c425428bb02fb06893ff0bef9c6b9205ca45812e6c73c9d47a491b4b"
+    },
+    {
+      "table": 4,
+      "url": "https://www.hepdata.net/record/data/156822/1817170/1/",
+      "sha256": "924782dc74cd058350863ab2147c2a638a7919ae68b4c7f584167afd11e00ae1"
+    }
+  ],
+  "actual_measurement_url": "https://cms-results.web.cern.ch/cms-results/public-results/publications/HIN-24-003/",
+  "arxiv": "2509.08626",
+  "actual_measurement_doi": "10.1103/lckg-sdh9",
+  "code_commit": "17d42ab6bdc7b8f73e602de9b0ddccfebcb70652",
+  "audit_scope": "Published corrected binned cross sections, not raw detector events",
+  "original_python_static_audit": [
+    {
+      "file": "stress_phase2.py",
+      "sha256": "0ece2429db05c23becf7e585ebd29a7f070e173cd1b5adf052b67d2cdda29ee5",
+      "syntax_valid": true,
+      "top_level_nodes_outside_definitions_imports_assignments": [
+        "If"
+      ],
+      "imports": [
+        "time_engine_v2"
+      ]
+    },
+    {
+      "file": "time_engine.py",
+      "sha256": "ea74266863a7ab4cebeaeab5a4edd396195a07ce38034dd79764724841fb49d3",
+      "syntax_valid": true,
+      "top_level_nodes_outside_definitions_imports_assignments": [
+        "For",
+        "For",
+        "For",
+        "For"
+      ],
+      "imports": [
+        "sklearn.manifold"
+      ]
+    },
+    {
+      "file": "time_test.py",
+      "sha256": "6db391c5468c699f29d30bc658f34b0244d561de7fd1d0b1542fe20be0a44a9c",
+      "syntax_valid": true,
+      "top_level_nodes_outside_definitions_imports_assignments": [
+        "For",
+        "For"
+      ],
+      "imports": []
+    },
+    {
+      "file": "time_test2.py",
+      "sha256": "1dc16fa34b72b099aaab84d6c97b81787b623fa59180a4d9b0ec162274a9903c",
+      "syntax_valid": true,
+      "top_level_nodes_outside_definitions_imports_assignments": [
+        "For",
+        "For"
+      ],
+      "imports": []
+    },
+    {
+      "file": "time_test3.py",
+      "sha256": "bf274f66f675d8921899fc083cba00794a477d7909e3dcb4c832463eb986dcf7",
+      "syntax_valid": true,
+      "top_level_nodes_outside_definitions_imports_assignments": [
+        "For",
+        "For",
+        "For"
+      ],
+      "imports": [
+        "sklearn.manifold"
+      ]
+    },
+    {
+      "file": "time_test4.py",
+      "sha256": "8e462fb6a48486d97eddfedcfe4e9549126ef9032d5c2e33adbe9e1f3e0351e2",
+      "syntax_valid": true,
+      "top_level_nodes_outside_definitions_imports_assignments": [
+        "For",
+        "For",
+        "For"
+      ],
+      "imports": [
+        "sklearn.manifold"
+      ]
+    },
+    {
+      "file": "time_test5.py",
+      "sha256": "f705686dc4ff8d531e77fdb3b2ea1f1370448e4ee299effa81a0a6ffb863f256",
+      "syntax_valid": true,
+      "top_level_nodes_outside_definitions_imports_assignments": [
+        "For",
+        "For",
+        "For",
+        "For"
+      ],
+      "imports": [
+        "sklearn.manifold"
+      ]
+    }
+  ],
+  "missing_v2_module_confirmed": true,
+  "original_repository_license_file_present": false
+}

@@ -1,0 +1,54 @@
+{
+  "scope": "Assembly provenance, not independent validation of every historical claim.",
+  "base_and_checkpoint_sources": [
+    {
+      "path": "co-scientist-outputs/gravity-derivation-v1/gravity_derivation.md",
+      "sha256": "52a3ccf5e3db79b4c69b4f4f6523de5245fbfb0c97edbc974bb773e43e26dc2e"
+    },
+    {
+      "path": "co-scientist-outputs/many-state-gksl-t3-v1/many_state_gksl.md",
+      "sha256": "a296b09aff34c6d8c20664ddd1a0b050a578099874509b9a4ec88ecb5e451309"
+    },
+    {
+      "path": "co-scientist-outputs/reduction-t2-v1/reduction_theorem.md",
+      "sha256": "e6f9016b89932674fc10ab2a16b30183df098a5ed4736a6b452d90e00af9cf4b"
+    },
+    {
+      "path": "co-scientist-outputs/research-program-paper-2026-11-17/paper_sources.json",
+      "sha256": "9de6c413dd53171b15d9a4c3d02a63c0a850c2d9d24df50dd49060bc0143e6a6"
+    },
+    {
+      "path": "co-scientist-outputs/research-program-paper-2026-11-17/research_program_paper.md",
+      "sha256": "6635cc608dddaec4d1cae815b6b1eab18ff3fc2f5ac5d34a181345d5c0c2d1a1"
+    },
+    {
+      "path": "co-scientist-outputs/source-dependent-gksl-t3-v1/source_dependent_t3.md",
+      "sha256": "813bb65e4ea1a45e4cd418205041559fe331c6d25082b608ac20115324770590"
+    },
+    {
+      "path": "co-scientist-outputs/thermal-closure-c1-v1/thermal_closure.md",
+      "sha256": "47a19bb8a3e4a27315f6cce0b29400dd304c46169dcc717096140574c7026c57"
+    }
+  ],
+  "new_material": "Signed-coordinate bridge, general adjoint observable-closure proof and prediction-error bound, updated synthesis and conclusions.",
+  "foundational_metadata_checks": [
+    {
+      "title": "On the generators of quantum dynamical semigroups",
+      "author": "G\u00f6ran Lindblad",
+      "year": 1976,
+      "doi": "10.1007/BF01608499",
+      "checked_with": "OpenAlex work lookup"
+    },
+    {
+      "title": "Completely positive dynamical semigroups of N-level systems",
+      "authors": [
+        "Vittorio Gorini",
+        "Andrzej Kossakowski",
+        "E. C. G. Sudarshan"
+      ],
+      "year": 1976,
+      "doi": "10.1063/1.522979",
+      "checked_with": "OpenAlex work lookup"
+    }
+  ]
+}

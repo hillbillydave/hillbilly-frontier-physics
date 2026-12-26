@@ -1,0 +1,46 @@
+{
+  "zip_containers_not_recursively_duplicated": [
+    "co-scientist-outputs/candidate-c1-verification-v1/candidate_c1_reproducibility_v1.zip",
+    "co-scientist-outputs/full-program-paper-2026-11-18/full_program_paper_and_code.zip",
+    "co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_program_paper_and_code_v2.1.zip",
+    "co-scientist-outputs/full-program-paper-2026-11-19-v2.2/full_program_paper_and_code_v2.2.zip",
+    "co-scientist-outputs/full-program-paper-2026-11-19-v2.3/full_program_paper_and_code_v2.3.zip",
+    "co-scientist-outputs/full-program-paper-2026-11-19-v3.0/full_program_paper_and_code_v3.0.zip",
+    "co-scientist-outputs/hillbilly-model-comparison/simulation_bundle.zip",
+    "co-scientist-outputs/hillbilly-uncertainty/reproducibility_bundle.zip",
+    "co-scientist-outputs/informational-oscillator-model/reproducible_model.zip",
+    "co-scientist-outputs/odim-full-audit/odim_repair_package.zip",
+    "co-scientist-outputs/qstf-confirmatory-cohort-v1/cohort_audit_bundle.zip",
+    "co-scientist-outputs/qstf-workflow-v2/qstf_workflow_v2_release.zip",
+    "co-scientist-outputs/resonance-rival-models/simulation_bundle.zip",
+    "co-scientist-outputs/unified-research-audit/unified_repair_bundle.zip",
+    "co-scientist-outputs/unified-research-audit/v1.1/unified_repair_v1.1.zip",
+    "co-scientist-outputs/v4.6-publication-readiness-audit/audit_evidence.zip",
+    "co-scientist-outputs/v4.6-publication-readiness-audit/verification_supplement_v4.6.zip",
+    "co-scientist-outputs/v4.7-supporting-materials/revision_evidence_v4.7.zip",
+    "co-scientist-outputs/v4.7-supporting-materials/source_format_build_kit_v4.7.zip",
+    "co-scientist-outputs/v4.7-supporting-materials/verification_supplement_v4.7.zip",
+    "co-scientist-outputs/v4.8-supporting-materials/revision_evidence_v4.8.zip",
+    "co-scientist-outputs/v4.8-supporting-materials/source_format_build_kit_v4.8.zip",
+    "co-scientist-outputs/v4.8-supporting-materials/verification_supplement_v4.8.zip",
+    "co-scientist-outputs/v4.8.1-supporting-materials/audit_evidence_v4.8.1.zip",
+    "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate_v4.8.1.zip",
+    "co-scientist-outputs/v4.8.1-supporting-materials/source_format_build_kit_v4.8.1.zip",
+    "co-scientist-outputs/v4.8.1-supporting-materials/verification_supplement_v4.8.1.zip",
+    "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate/source_format_build_kit_v4.8.1.zip",
+    "co-scientist-outputs/v4.8.1-supporting-materials/deposit_candidate/verification_supplement_v4.8.1.zip",
+    "co-scientist-outputs/warp-bubble-audit/reproducibility.zip"
+  ],
+  "all_discovered_code_variants_covered": true,
+  "excluded": [],
+  "scope_exclusions": [
+    "private/raw uploads",
+    "installed dependencies and caches",
+    "previous/new GitHub delivery folders",
+    "skill-state"
+  ],
+  "missing_history": [
+    "No separate main-line manuscript v1.1\u2013v1.9 was located; antecedent synthesis v1/v1.1 is a different series.",
+    "Three historical app directories retain dependency records but no surviving UI source."
+  ]
+}

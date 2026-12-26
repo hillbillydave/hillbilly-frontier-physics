@@ -1,0 +1,18 @@
+{
+  "revision": "3.2",
+  "base_manuscript_sha256": "eb7af7756edd54194d5c6f4393afd6d9b70dbb022421e6681a4171944c17856f",
+  "revised_manuscript_sha256": "76dd6a36fa028d54b631eea7fa1ef939664c823cae3901a948cf3b6a01dbd65b",
+  "full_zip_created": false,
+  "bibliography_unchanged": true,
+  "six_part_structure_retained": true,
+  "main_chapters": 20,
+  "numbered_equation_labels_unchanged": true,
+  "T3_proofs_unchanged": true,
+  "benchmarks_unchanged": true,
+  "T4_mathematics_unchanged": true,
+  "technical_appendices_unchanged": true,
+  "deferred_empirical_protocol_unchanged": true,
+  "no_new_zip": true,
+  "programs_remain_open": true,
+  "LaTeX_compiled": false
+}

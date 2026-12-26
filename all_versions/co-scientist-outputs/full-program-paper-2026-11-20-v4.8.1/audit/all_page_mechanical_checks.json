@@ -1,0 +1,138 @@
+[
+  {
+    "edition": "4.8",
+    "PDF_SHA256": "ebe769aa181f4f003c122e3efd5503096ce0e9866719ead7e239606cd780e24a",
+    "pages": 193,
+    "all_page_geometry_screen_complete": true,
+    "fonts": {
+      "/UWGIWA+DejaVu-Sans-Bold": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/BAWKYD+DejaVu-Serif": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/KTGASA+DejaVu-Serif-Bold": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/RJOZZM+DejaVu-Serif-Oblique": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/XKQQSR+DejaVu-Sans": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/IKCJUC+DejaVu-Sans-Mono": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/ECYXMQ+WenQuanYi-Zen-Hei-Medium": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/FOLJZL+FreeSerif": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/NJOFJO+DejaVuSerif-Bold": {
+        "subtype": "/TrueType",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/EIWGXY+DejaVuSerif": {
+        "subtype": "/TrueType",
+        "embedded": true,
+        "ToUnicode_present": true
+      }
+    },
+    "font_embedding_metadata_all_true": true,
+    "internal_destination_annotations": 55,
+    "unresolved_internal_destinations": [],
+    "pages_outside_MediaBox": [],
+    "replacement_glyph_candidate_pages": [
+      61
+    ],
+    "sparse_text_pages": [
+      193
+    ]
+  },
+  {
+    "edition": "4.8.1",
+    "PDF_SHA256": "945027822349df9c6d9a480dc11deb3cb54d1ad92511290463b009ef48c29319",
+    "pages": 193,
+    "all_page_geometry_screen_complete": true,
+    "fonts": {
+      "/UWGIWA+DejaVu-Sans-Bold": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/BAWKYD+DejaVu-Serif": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/KTGASA+DejaVu-Serif-Bold": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/RJOZZM+DejaVu-Serif-Oblique": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/XKQQSR+DejaVu-Sans": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/IKCJUC+DejaVu-Sans-Mono": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/ECYXMQ+WenQuanYi-Zen-Hei-Medium": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/FOLJZL+FreeSerif": {
+        "subtype": "/Type0",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/NJOFJO+DejaVuSerif-Bold": {
+        "subtype": "/TrueType",
+        "embedded": true,
+        "ToUnicode_present": true
+      },
+      "/EIWGXY+DejaVuSerif": {
+        "subtype": "/TrueType",
+        "embedded": true,
+        "ToUnicode_present": true
+      }
+    },
+    "font_embedding_metadata_all_true": true,
+    "internal_destination_annotations": 55,
+    "unresolved_internal_destinations": [],
+    "pages_outside_MediaBox": [],
+    "replacement_glyph_candidate_pages": [
+      61
+    ],
+    "sparse_text_pages": [
+      193
+    ]
+  }
+]

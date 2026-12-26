@@ -1,0 +1,219 @@
+{
+  "revision": "4.8",
+  "scope": "Synthetic/algebraic/component checks, not physical or empirical validation",
+  "checks_passed": 22,
+  "checks": [
+    {
+      "name": "reset_adjoint_span",
+      "passed": true
+    },
+    {
+      "name": "reset_span_residual_zero",
+      "passed": true
+    },
+    {
+      "name": "M_affine_residual_LP_success",
+      "passed": true
+    },
+    {
+      "name": "Gibbs_entropy_split_533_states",
+      "passed": true,
+      "max_error": 3.0878077872387166e-16
+    },
+    {
+      "name": "static_M_Pinsker_bound",
+      "passed": true,
+      "max_ratio": 0.6827736133708043,
+      "C_M": 0.900630742353392
+    },
+    {
+      "name": "reset_dynamic_residual_533_states",
+      "passed": true,
+      "max_abs": 4.677776154135177e-16
+    },
+    {
+      "name": "driven_target_susceptibility",
+      "passed": true,
+      "numerical": -0.36400335561539554,
+      "predicted": -0.3640033556197743
+    },
+    {
+      "name": "fixed_target_source_blind",
+      "passed": true
+    },
+    {
+      "name": "affine_tangent_trace",
+      "passed": true
+    },
+    {
+      "name": "affine_tangent_energy",
+      "passed": true
+    },
+    {
+      "name": "affine_reference_orthogonality",
+      "passed": true
+    },
+    {
+      "name": "affine_second_order_coefficient",
+      "passed": true,
+      "estimated": -0.43780429607683835,
+      "analytic": -0.4378816104258184
+    },
+    {
+      "name": "restored_gap_derivative_identity",
+      "passed": true,
+      "numerical": 0.00292439223288643,
+      "identity": 0.002924392232289071
+    },
+    {
+      "name": "memory_example_value",
+      "passed": true,
+      "value": 0.0002323883143526139
+    },
+    {
+      "name": "memory_example_bound",
+      "passed": true,
+      "bound": 0.00125,
+      "finite_bound": 0.00125
+    },
+    {
+      "name": "memory_regime_parameter",
+      "passed": true,
+      "epsilon_memory": 0.1
+    },
+    {
+      "name": "projection_cosine_arithmetic",
+      "passed": true,
+      "variance_fraction": 0.04866436
+    },
+    {
+      "name": "synthetic_array_dimensions",
+      "passed": true
+    },
+    {
+      "name": "paired_scale_ratio",
+      "passed": true
+    },
+    {
+      "name": "unchanged_other_sources",
+      "passed": true
+    },
+    {
+      "name": "synthetic_variance_denominators_positive",
+      "passed": true
+    },
+    {
+      "name": "iid_null_expectation_above_one",
+      "passed": true,
+      "expectation": 1.0129870129870129
+    }
+  ],
+  "benchmark": {
+    "beta": 1.2,
+    "E": [
+      0.0,
+      0.8,
+      1.9
+    ],
+    "K": [
+      0.0,
+      0.96,
+      2.28
+    ],
+    "M": [
+      1.0,
+      -0.4,
+      0.7
+    ],
+    "J_grid": [
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.44999999999999996,
+      0.5,
+      0.5499999999999999,
+      0.6,
+      0.6499999999999999,
+      0.7
+    ],
+    "segment_weights": [
+      0.0,
+      0.025,
+      0.05,
+      0.07500000000000001,
+      0.1,
+      0.125,
+      0.15000000000000002,
+      0.17500000000000002,
+      0.2,
+      0.225,
+      0.25,
+      0.275,
+      0.30000000000000004,
+      0.325,
+      0.35000000000000003,
+      0.375,
+      0.4,
+      0.42500000000000004,
+      0.45,
+      0.47500000000000003,
+      0.5,
+      0.525,
+      0.55,
+      0.5750000000000001,
+      0.6000000000000001,
+      0.625,
+      0.65,
+      0.675,
+      0.7000000000000001,
+      0.7250000000000001,
+      0.75,
+      0.775,
+      0.8,
+      0.8250000000000001,
+      0.8500000000000001,
+      0.875,
+      0.9,
+      0.925,
+      0.9500000000000001,
+      0.9750000000000001,
+      1.0
+    ],
+    "states_tested": 533,
+    "max_entropy_split_error": 3.0878077872387166e-16,
+    "max_static_M_residual_over_sqrt_gap": 0.6827736133708043,
+    "static_M_bound": 0.900630742353392,
+    "max_dynamic_reset_residual": 4.677776154135177e-16,
+    "memory_abs_R10": 0.0002323883143526139,
+    "memory_bound": 0.00125,
+    "synthetic_seed": 20261119,
+    "synthetic_train_epochs": 80,
+    "synthetic_future_epochs": 40,
+    "synthetic_shifted_sources": 6,
+    "synthetic_null_mean_ratio": 1.077731048908621,
+    "synthetic_shift_mean_ratio": 1.7219614353187063,
+    "iid_expected_null_ratio": 1.0129870129870129,
+    "iid_expected_shift_ratio": 1.5284415584415583,
+    "variance_share_from_reported_cosine": 0.04866436
+  },
+  "user_numbers_not_independently_reproduced": {
+    "entropy_split_8.84e-14": "M, state grid and implementation not supplied; own fully specified fixture reported instead",
+    "residual_ratio_0.1411": "M/generator/residual definition missing; reset dynamic residual is exactly zero",
+    "cosine_0.2206": "operator and metric not supplied; squared-cosine arithmetic only is checked",
+    "synthetic_means_0.81_1.24": "seed, exact shifted subset and full algorithm missing; own fixture reported instead"
+  },
+  "cohort_accessed": false,
+  "held_out_outcomes_opened": false,
+  "thresholds_invented": false,
+  "environment": {
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "rng": "NumPy default_rng / PCG64"
+  },
+  "script_sha256": "a496e279239c24b69ad788423c1656cec711367e2ec693e42cbb83111e216fd0"
+}

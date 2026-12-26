@@ -1,0 +1,340 @@
+--- v3.1/full_paper.md
++++ v3.2/full_paper.md
+@@ -4,7 +4,7 @@
+ Hillbilly Storm Chasers Research Division  
+ ORCID: 0009-0001-8447-9113
+ 
+-**Checkpoint monograph · November 2026 · Version 3.1 · 19 November 2026**
++**Checkpoint monograph · November 2026 · Version 3.2 · 19 November 2026**
+ 
+ *Single-author working manuscript. The framework architecture and adoption of definitions, assumptions, benchmarks, theorem statements and interpretations are the author's responsibility. Established mathematical methods and source-specific credits retain their citations. Computational/editorial assistance is disclosed separately. This is an active research program, not an established unified theory of nature.*
+ 
+@@ -57,12 +57,12 @@
+ | Alignment | T4C | Alignment Stability | Proven, exact fixed-reference covariance identity |
+ | Alignment | T4D | Reduction Threshold Theory | Proven, weak-static asymptotic criterion |
+ | Alignment | T4E | Matter-to-Source Mapping | In progress; dominant missing physical link |
+-| Emergence | T5 | Variational Emergence | Future target |
+-| Emergence | T6 | State–Metric Coupling | Future target |
+-| Emergence | T7 | Information-to-Gravity Matching | Future target |
+-| Validation | T8 | Empirical Validation | Future target; no confirmatory result reported |
+-
+-T4C converts orthogonal contamination into an exact alignment score. T4D turns that score into a necessary-and-sufficient asymptotic tolerance test in the declared commuting benchmark. T4E must still derive the physical map from matter to the source operator, with an independently justified reference and bath protocol. T5–T7 are not algebraic consequences of these results. T8 additionally requires an eligible cohort and a discriminating, preregistered protocol.
++| Emergence | T5 | Variational Emergence | Open theorem programs T5A–T5B |
++| Emergence | T6 | State–Metric Coupling | Open theorem programs T6A–T6C |
++| Emergence | T7 | Information-to-Gravity Matching | Open theorem programs T7A–T7C |
++| Validation | T8 | Empirical Validation | Open empirical gates T8A–T8D; no confirmatory result |
++
++T4C converts orthogonal contamination into an exact alignment score. T4D turns that score into a necessary-and-sufficient asymptotic tolerance test in the declared commuting benchmark. T4E must still derive the physical map from matter to the source operator, with an independently justified reference and bath protocol. T5–T7 are not algebraic consequences of these results. T8 additionally requires an eligible cohort and a discriminating, preregistered protocol. Section 19 defines the T5A–T8D programs and gates; their specification is not their completion.
+ 
+ ### 1.3. Eight evidentiary categories
+ 
+@@ -75,7 +75,7 @@
+ | Counterexample | An admissible construction refuting a quantified assertion | Scalar-zero state error under a sign-changing source |
+ | Failed claim | The precise assertion contradicted by calculation or a counterexample | Universal relative scalar dominance; source excitation from fixed diagonal rates |
+ | Open problem | A missing derivation or empirical determination, not a disproved universal possibility | Physical source selection and joint state–metric variation |
+-| Future objective | A planned theorem or test with a success criterion | Unresolved T4A/T4B/T4E and T5–T8 |
++| Theorem program / empirical gate | A declared proof or testing obligation with success and failure criteria | T3.6, unresolved T4A/T4B/T4E and T5A–T8D |
+ 
+ These categories overlap logically: an exact identity can be a proven result; a conditional theorem can have a benchmark specialization. Labels indicate the role of the claim, not a numerical evidence score. Historical verification files and local checkpoint tables retain their original A/B/C/D conventions; those letters are not the source classes defined in Chapter 11.
+ 
+@@ -396,6 +396,45 @@
+ with the absolute entropy budget fixed before evaluation. At $\phi=0$ this is $\Delta\le\varepsilon_{\mathrm{abs}}$. It is a criterion to verify, not an automatic new theorem for every source history.
+ 
+ A CPTP propagator preserving the retained Gibbs family makes $\Delta$ nonincreasing by minimization and relative-entropy contraction [R2]. Attraction needs a quantitative contraction estimate beyond preservation. In three or more levels, even reset mixing of Gibbs states usually leaves the Gibbs curve. T3 does not require that curve to be invariant and does not infer an action from observable closure.
++
++### 5.8. T3.6 — Reduction Domain Characterization
++
++**Status: open theorem program, organized around existing proofs and counterexamples.** The objective of T3.6 is not to enlarge the certificate by assertion, but to identify the maximal domain in which it remains valid. Maximality must be relative to a specified model, reference protocol, error budget and ordering of state/history classes. There need not be a single largest domain across different models or inequivalent error criteria.
++
++First distinguish the domains of the proved results:
++
++| Result | Established domain | What is not inferred |
++|---|---|---|
++| T3.1 entropy projection | Finite dimension, full-rank fixed reference and an interior retained mean; coherent states allowed | Small discarded entropy or dynamical attraction |
++| T3.2–T3.4 observable decomposition, bound and closure criterion | A prescribed, sufficiently regular trace-preserving GKSL law, fixed reference and observable; noncommuting operators allowed | Every generator closes the observable, or an exactly closing observable reconstructs the state |
++| T3.5 trajectory bound | Common prescribed input, a common existence domain, uniform scalar Lipschitz control and an integrable residual envelope | Uniform long-time state reduction or stability without these bounds |
++| Section 7.5 state-reduction certificate | Aligned, one-sided targets and initial Gibbs-segment states, with curvature/full-rank bounds, within the instantaneous-rate reset model | The same coefficient for other sources, arbitrary initial states or a delayed microscopic bath |
++
++The following property table refers specifically to extension of the **state-reconstruction certificate**, not to the already more general projection and observable theorems.
++
++| Property | Status and precise scope |
++|---|---|
++| Weak source | Proven on the declared aligned one-sided interval, for all admissible model-input histories and initial segment states |
++| Finite source | A bounded, small but finite interval is already certified; larger-amplitude domains and their tolerance-dependent coefficients remain open |
++| Sign-changing source | A counterexample exists to an unrestricted homogeneous relative bound at scalar zeros; restricted or mixed absolute/relative extensions remain open |
++| Arbitrary coherent initial states | Observable closure can already hold, but the unrestricted homogeneous relative state bound is false; useful coherent-state domains or prespecified absolute budgets require additional proofs |
++| Noncommuting generators | T3 observable bounds already apply to general specified GKSL laws; an extension of the particular state certificate is open and must check closure and transverse control separately |
++| Time-delayed bath | A derived delay/memory-aware state certificate is open; the instantaneous-rate theorem is not a microscopic bath-response derivation |
++
++The numerical coefficient $0.0010951$ in Section 7.5 is not merely a sampled trajectory result: its convex-mixture proof covers the entire declared source-history domain. That domain includes finite amplitudes $-0.001\le J(t)\le0$, not only an infinitesimal-source limit. The general estimate $B^2a^2/(4\mu c)$ supplies a starting point for testing other segments when its hypotheses are verified; it does not guarantee that a desired tolerance survives a larger segment.
++
++For a proposed domain record the initial-state set, allowed source histories, generator class, reference protocol, time interval and error budgets. Prove uniformly on that declared domain either the homogeneous bound or the prespecified mixed bound
++
++$$
++\Delta(t)\le\delta_{\mathrm{rel}}D_{\mathrm{red}}(\phi(t))+\varepsilon_{\mathrm{abs}},\qquad
++\varepsilon_{\mathrm{abs}}\ge0.
++$$
++
++With $\varepsilon_{\mathrm{abs}}=0$, any state having $\phi=0$ but $\rho\ne\sigma$ is an immediate obstruction. In the present nonconstant-$K$ model, sufficiently small off-diagonal perturbations of the full-rank reference provide such coherent initial states: they preserve the retained mean, but their discarded relative entropy is positive. The sign-changing example in Section 7.6 is a dynamical obstruction of the same relative-error type, not a failure of observable closure.
++
++**Success criterion.** Establish the quantified bound for every state/history/time in a specified class, determine how its constants change with the class, and identify sharp boundary obstructions where possible. Claim maximality only if exclusion or necessity arguments support it; otherwise report a proved sufficient subdomain.
++
++**Failure criterion for an extension.** One admissible counterexample invalidates its universal claim. A failure may instead motivate a smaller domain, an absolute entropy budget, extra retained observables or an explicit memory description. Changing the model or error criterion must be declared rather than presented as an automatic enlargement of the original certificate.
+ 
+ ## 6. Fixed-rate control: closure without source response
+ 
+@@ -1637,11 +1676,11 @@
+ 
+ The original papers and long sources retain their recorded coverage limitations. Some bibliographic/priority and source-data provenance questions are unfinished. No author declaration is supplied by this draft, and no new public deposit or DOI is created. Full code means the available research code and notebooks, not third-party installed packages or the Co-scientist hosting service. Three historical app directories contain only dependency records in the current workspace; their missing UI sources are not reconstructed or represented as recovered. The available warp numerical solver is standalone, while its front end still relies on the host components noted in the archive guide.
+ 
+-The monograph rewrite changes the organization and expands the proof presentation. It does not retroactively rerun the historical science commands. The v3.0 record `monograph_checks.json` contains 20 synthetic consistency checks. The incremental v3.1 alignment checks are recorded separately in `alignment_checks.json`; neither record is observational evidence. They do not enlarge the observational evidence base. An archive hash verifies file identity, not the truth of every claim inside the file.
++The monograph rewrite changes the organization and expands the proof presentation. It does not retroactively rerun the historical science commands. The v3.0 record `monograph_checks.json` contains 20 synthetic consistency checks. The v3.1 alignment checks are preserved in that checkpoint; v3.2 reruns the 16 focused alignment checks and adds program-structure/component checks, recorded separately in `alignment_checks.json` and `program_checks.json`. None is observational evidence or completion of an open theorem program. They do not enlarge the observational evidence base. An archive hash verifies file identity, not the truth of every claim inside the file.
+ 
+ ### 16.3. Archive and execution map
+ 
+-**Incremental-revision boundary.** No new full ZIP is produced for v3.1. The archive paths and execution map below describe the frozen v3.0 package; the current v3.1 manuscript and its focused checks are supplied separately while corrections continue.
++**Incremental-revision boundary.** No new full ZIP is produced for v3.2. The archive paths and execution map below describe the frozen v3.0 package; v3.1 and the current v3.2 manuscripts and their focused checks are supplied separately while corrections continue.
+ 
+ The archive root preserves `co-scientist-outputs/` and the available `apps/` source paths. The new manuscript is in `paper/`; the archive README explains dependencies, integrity verification and rerun groups. `MANIFEST.json` records path, byte count and SHA-256 for payload files. `reproduction_report.json` records the isolated reruns of 18 November 2026. Original per-module results are preserved as evidence, with their original dates and scientific limits.
+ 
+@@ -1659,7 +1698,7 @@
+ | Galaxy uncertainty source and all draws | `co-scientist-outputs/hillbilly-uncertainty/` |
+ | Warp solver and available UI source | `apps/refineYourWarpBubbleModel/` |
+ 
+-The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated from semantic HTML with self-contained mathematical SVG; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 3.1 monograph.
++The ZIP is the requested full available research-code bundle, not a blanket relicense. Dataset and third-party notices remain applicable. The revised manuscript is also supplied as standalone LaTeX source with an embedded bibliography. The PDF reading copy was generated from semantic HTML with self-contained mathematical SVG; the LaTeX source has not been compiler-tested in this environment. Historical drafts and records retain their original wording as frozen development records; the current authorship and narrative statement is this version 3.2 monograph.
+ 
+ The 26 reserved measurement bodies are excluded; access declarations remain unsigned. No automatic command is supplied that unblinds those bodies or runs a confirmatory forecast.
+ 
+@@ -1667,9 +1706,7 @@
+ 
+ ## 17. Results not yet established
+ 
+-The manuscript does not establish joint state–metric–reference variation, an effective scalar action for the reduced observable, derived $Z_{\mathrm{eff}}$ or $V_{\mathrm{eff}}$, a derived $F(\phi)R$ coupling, emergent gravity, warp propulsion or observational confirmation. Writing such terms in an assumed parent action is different from deriving them from the informational model.
+-
+-The immediate gap is T4: no physical mechanism currently selects the source operator and reference so that the required alignment follows. A reset generator can be mathematically consistent without being the controlled reduction of an identified microscopic bath. A nonzero scalar susceptibility is a response result within that chosen law, not a derivation of the law.
++The remaining frontier consists of three unclosed bridges: physically derived source selection and alignment (T4A/T4B/T4E); microscopic-to-variational and coupled-geometric emergence (T5A–T7C); and eligible, prespecified empirical testing (T8A–T8D). T3.6 separately characterizes the domains of state-reconstruction certificates. Chapter 19 specifies the questions, success criteria, obstructions and current status of these programs; its final Frontier Table separates proved mathematics from missing physical derivations and unperformed tests. Defining a program does not supply its solution or establish propulsion or observational confirmation.
+ 
+ Several failed claims must remain separate from these open problems. A raw scalar Hessian is not a coordinate tensor under arbitrary nonlinear maps. Fixed-rate diagonal driving does not excite the chosen population coordinate. Universal scalar entropy dominance fails in the accepted two-level dynamics. An exactly closing observable does not force its Gibbs manifold to be invariant. A convergent warp-field calculation is not evidence of propulsion. These failures narrow the admissible claims without proving that all future physical completions are impossible.
+ 
+@@ -1733,13 +1770,11 @@
+ 
+ A source-normalized weak-field result would have to establish the field equations and mass normalization independently. In particular, reproducing an exterior coefficient after inserting 1 − 2GM/(rc²) into a ratio and imposing the Schwarzschild spatial metric is a consistency calculation, not a derivation of that coefficient [W29].
+ 
+-Appendix C supplies a source-normalized branch under explicit independent-scalar assumptions; equality to the composite informational model remains unproved.
+-
+-The independent-scalar calculation in Appendix C retains the original nonminimal parent action, its bulk variations and a source-normalized conditional Yukawa branch. Those are formal results under stated branch assumptions. The Einstein–Hilbert normalization and matter metric were inputs; the calculation does not derive Newton's constant or establish equivalence to a composite informational theory.
+-
+-At a full-rank equality reference, relative entropy has no first-order trace-preserving variation. Replacing an independent first-order scalar by $D(\rho\Vert\sigma)$ therefore changes perturbation order. A signed coordinate avoids that particular scalar-coordinate obstruction but does not supply a variational equivalence, the functional metric response of the state/reference, or a conserved closed matter–probe–bath system. A bath relaxation rate is not automatically a Lorentzian mass. These are the distinctions T5–T7 must resolve.
+-
+-# Part VI. Future Theorem Programs
++Appendix C retains the original independent-scalar nonminimal parent action, its bulk variations and a source-normalized conditional Yukawa branch. The Einstein–Hilbert normalization and matter metric are inputs. This is a formal branch result, not a derivation of Newton's constant or an equivalence to the composite informational theory. The joint-variation and matching obligations are defined as T6A and T7A–T7C below.
++
++At a full-rank equality reference, relative entropy has no first-order trace-preserving variation. Replacing an independent first-order scalar by $D(\rho\Vert\sigma)$ therefore changes perturbation order. A signed coordinate avoids that particular scalar-coordinate obstruction but does not supply a variational equivalence, the functional metric response of the state/reference, or a conserved closed matter–probe–bath system. A bath relaxation rate is not automatically a Lorentzian mass. These distinctions define the T5A action question and T6A joint-variation obligations in Sections 19.2–19.3.
++
++# Part VI. Theorem Programs and Validation Gates
+ 
+ ## 19. Proof obligations and gated empirical testing
+ 
+@@ -1749,16 +1784,164 @@
+ 
+ A successful submission to the T4 program should report the source-frequency domain of bath validity, the resulting alignment and susceptibility, finite-source remainders, initial-state restrictions and any state/trajectory error bounds. An unaligned or source-blind answer is a legitimate negative result. Changing $K$ or $M$ after examining the outcome defines another model and requires a new recorded test.
+ 
+-### 19.2. T5–T8 objectives
+-
+-| Stage | Required development | Success criterion | Insufficient substitute |
+-|---|---|---|---|
+-| T5 Variational Emergence | A specified microscopic action or influence description and controlled elimination/matching | A justified reduced description, with memory/noise and derivative errors controlled where a local action is claimed | Relabeling a relaxation equation or its damping rate as an action or particle mass |
+-| T6 State–Metric Coupling | Joint state/reference/metric variations and complete matter/probe/bath stress accounting | Closed equations with the relevant conservation and reference-response terms | Holding metric-dependent information tensors fixed without declaring that restriction |
+-| T7 Information-to-Gravity Matching | Physical matter/clock metric, normalization and comparison with observable gravitational quantities | A derived matching relation in a declared regime with stability and error conditions | Importing a prescribed lapse or the independent-scalar branch without equivalence |
+-| T8 Observational Validation | An eligible cohort, frozen baseline, leakage checks and registered primary comparison | A discriminating test with a prespecified success/failure rule and reported uncertainty | Software checks, a fit to reused data, or an archive hash |
+-
+-### 19.3. Deferred QSTF empirical protocol
++### 19.2. T5 — Variational Emergence
++
++T5 is a pair of open theorem programs, not a consequence of closing one observable. An action must be derived in a stated class with a controlled relation to the microscopic dynamics. A formal rewriting of a known equation is not physical emergence.
++
++#### T5A — Action Existence
++
++**Question.** Can the reduced law $\dot\phi=f(\phi,J)$ be obtained from a microscopically justified action $S_{\mathrm{red}}[\phi;J]$, or from an explicitly specified extended/influence-functional description? The action class, source dependence, allowed auxiliary fields, boundary conditions and initial-data correspondence must be stated.
++
++**Success criterion.** Derive the proposed functional from the matter/probe/bath description and show that its stationary or physical-limit equations reproduce the reduced law on a declared domain, with quantified elimination and truncation errors. If response fields, noise, doubling or dissipation terms are required, they are part of the result rather than suppressed notation.
++
++**Obstruction and failure criterion.** A regular first-derivative, single-coordinate local Lagrangian generally has a second-order Euler–Lagrange equation. An affine-velocity ansatz $L=A(\phi,t)\dot\phi-V(\phi,t)$ instead gives $\partial_t A+\partial_\phi V=0$, not a generic first-order relaxation law for arbitrary initial data. Thus existence of an ordinary one-real-field action cannot be presumed. Adding a multiplier to impose $\dot\phi-f=0$ encodes the equation but does not derive its physical origin. Uncontrolled memory would invalidate a claimed local scalar action; failure of this particular action class alone does not prove that memory is necessary, because an extended local dissipative description may be relevant.
++
++**Current status: open.** The independent-scalar action in Appendix C is not a derivation of an action for the informational coordinate.
++
++#### T5B — Memory Elimination
++
++**Question.** Can elimination of discarded matter, probe and bath variables yield a time-local reduced description in a specified scale regime?
++
++**Success criterion.** Derive any memory kernel, initial-slip and noise terms before approximating them; establish a controlled local limit with a uniform error estimate on a declared time/source-frequency domain. State whether the claim concerns the retained mean, state reconstruction or fluctuations, since locality of one need not imply locality of the others.
++
++**Failure criterion.** A non-negligible memory or noise contribution, an invalid scale separation, or loss of the claimed accuracy over the stated interval defeats the local approximation in that regime. Retaining the kernel or enlarging the state space is a legitimate revised description, not a proof of the original one-field local claim.
++
++**Current status: open as a microscopic elimination theorem.** Exact time-local observable closure in the prescribed reset model does not by itself derive elimination of a physical bath's memory.
++
++### 19.3. T6 — State–Metric Coupling
++
++T6 is split into joint variation, consistency and reference dynamics. It is not completed by introducing a metric into a previously fixed-background formula.
++
++#### T6A — Joint Variation Program
++
++**Present content.** The proved fixed-reference reduction uses $\rho$, $\sigma$ and $K$ on a prescribed background. The wider manuscript already contains metric ansatzes, metric-response algebra and a conditional independent-scalar gravitational action involving $g_{\mu\nu}$. What is missing is a closed coupled informational state–reference–metric theory, not the symbol $g_{\mu\nu}$ itself.
++
++**Required variations.** A joint construction must account simultaneously for
++
++$$
++(\delta\rho,\ \delta\sigma,\ \delta K,\ \delta g_{\mu\nu}).
++$$
++
++These are four dependencies to account for, not four unconstrained independent variations. The adopted modular relation is
++
++$$
++\sigma=\frac{e^{-K}}{\operatorname{Tr}(e^{-K})}.
++$$
++
++Consequently, under the fixed-fiber identification of Appendix A.4,
++
++$$
++\delta\sigma=-\Omega_\sigma\left(\delta K-\operatorname{Tr}(\sigma\delta K)I\right),\qquad
++\Omega_\sigma(B)=\int_0^1\sigma^sB\sigma^{1-s}\,ds.
++$$
++
++The trace constraints, positivity domain and identity-shift freedom of $K$ must also be respected. One may eliminate dependent variables or impose their defining relations with constraints; varying $\sigma$ and $K$ freely while discarding their relation is not the required theory. If the internal Hilbert-space identification itself changes with the metric, its transport and associated response terms require specification.
++
++**Success criterion.** Produce closed coupled equations without freezing any of the four sectors by hand, with the modular, normalization and geometric constraints treated consistently. Derive the reference and metric response and include the matter/probe/bath/source-apparatus accounting needed for a closed physical system. Legitimate gauge fixing, boundary conditions and derived constitutive relations must be distinguished from dropping a response term by assumption.
++
++**Failure criterion.** A variation that omits a dependent-state/reference/metric response, violates the modular relation or conservation constraints, or leaves an externally prescribed sector while claiming complete closure does not meet T6A. A deliberately fixed-background or externally driven model may remain valid in its stated narrower scope.
++
++**Current status: open.** Appendix A.4 supplies component variation formulas, not the missing coupled dynamics.
++
++#### T6B — Consistency Conditions
++
++**Question.** Can the proposed coupled equations preserve admissible states and constraints and satisfy the conservation identities appropriate to their physical symmetries?
++
++**Success criterion.** Establish normalization, Hermiticity and positivity, and complete positivity where a reduced quantum-channel description is claimed. Show propagation of the modular/geometric constraints, a well-posed initial/boundary-value formulation in the asserted regime, and covariant total stress accounting when a closed generally covariant description is claimed. Any stability or no-ghost conclusion requires its own branch- and approximation-specific analysis.
++
++**Failure criterion.** Loss of state admissibility, an inconsistent constraint evolution, unexplained stress exchange or an instability inside the claimed operating regime invalidates that candidate or forces a smaller domain. Conservation of an isolated probe is not required when its derived exchange with the bath is explicitly included; conservation of the complete closed system is the relevant target.
++
++**Current status: open for the joint theory.** Positivity of the specified reset channel and consistency of the conditional gravity branch are component results, not a proof of T6B.
++
++#### T6C — Reference Dynamics
++
++**Question.** What physical law or protocol selects and evolves $\sigma$ and hence $K$, and how does that choice respond to matter, bath and metric changes?
++
++**Success criterion.** Derive reference evolution or an adiabatic/reference-selection law from a stated preparation or environmental model, respect the modular relation, and include all induced terms in the evolution of $\phi$ and the entropy budget. State which limiting procedure, if any, justifies a fixed reference and bound its error.
++
++**Failure criterion.** Retuning the reference after observing the desired alignment or gravity result does not establish reference dynamics. Nor does setting its derivative to zero without a physical regime. A justified fixed-reference benchmark remains useful but is not a closed evolving-reference theory.
++
++**Current status: open.** The fixed and reference-following thermal protocols are known to yield different responses; neither is universally selected by the present mathematics.
++
++### 19.4. T7 — Information-to-Gravity Matching
++
++T7 requires a physically identified metric and controlled matching, not only similarity of equations or a prescribed lapse.
++
++#### T7A — Coupling Structure
++
++**Question.** Does a completion of T5–T6 generate a curvature coupling of the candidate form
++
++$$
++\int d^4x\sqrt{-g}\,F(\phi)\mathcal R,
++$$
++
++or a different allowed operator structure? Here $F$ denotes the total coefficient of this candidate curvature term in the matched description; its physical value is not supplied by notation.
++
++**Success criterion.** Derive the operator content, coefficients, units, matter coupling and physical metric from the microscopic/effective construction, with its approximation errors and field-redefinition conventions specified. Determine whether the proposed $F$ actually occurs rather than assuming it must.
++
++**Failure criterion.** Inserting $F(\phi)\mathcal R$ by hand, identifying a bath rate with a Lorentzian mass, or importing the conditional Appendix C action without equivalence does not derive the coupling.
++
++**Current status: open.** The original nonminimal action is a retained conditional calculation and matching target.
++
++#### T7B — Einstein Limit
++
++**Question.** Is there a controlled branch or limit reproducing Einstein gravity for the physical matter/clock metric?
++
++**Success criterion.** Solve the coupled scalar/state and metric background conditions, match the gravitational normalization to physical matter sources, control any extra scalar force and reference/bath contribution, and demonstrate the claimed Einstein limit with quantified corrections. A constant scalar must satisfy its own equation as well as the metric equation; it cannot simply be held constant to remove an unwanted interaction. The coefficient of a curvature term alone need not equal the measured Newtonian coupling when additional fields mediate forces.
++
++**Failure criterion.** An inserted Einstein–Hilbert term, an assumed Schwarzschild metric or agreement obtained only after supplying the desired mass normalization does not establish emergence of the Einstein limit.
++
++**Current status: open for the informational theory.** The source-normalized conditional branch is not a solution of this matching problem.
++
++#### T7C — Observable Deviations
++
++**Question.** Which physical clock, trajectory or gravitational-response observables differ from the matched Einstein limit, in a regime where the theory is controlled?
++
++**Success criterion.** Derive observables in the physical matter metric, including nuisance parameters, uncertainty and approximation errors, and identify at least one discriminating comparison with a justified baseline. Separate effects already fixed by input calibration from actual predictions.
++
++**Failure criterion.** A coordinate-dependent feature, an adjustable background reinserted as a prediction, or a fit without a derived observable map does not identify a physical deviation. Predictive QSTF utility alone would not identify informational gravity.
++
++**Current status: open.** No new gravitational deviation or observational confirmation is asserted here.
++
++### 19.5. T8 — Observational Validation
++
++T8 is an empirical-gate program, not a collection of mathematical existence theorems. Its four stages define what would make a test eligible, prespecified, held out and independently checkable. Completing software checks is not equivalent to passing these gates.
++
++#### T8A — Cohort Eligibility
++
++**Question.** Is the proposed confirmatory cohort eligible in light of access, exposure, selection and dependence history?
++
++**Success criterion.** Obtain the required investigator declarations, assess prior exposure and outcome access, document selection and source overlap, and justify the intended holdout claim before confirmatory evaluation. If an archive cannot support a clean holdout claim, state that limitation and choose an eligible alternative or explicitly exploratory analysis.
++
++**Current status: open.** The 13-source reservation and 26 hashes are preparation/provenance records only. Declarations remain unsigned, measurement bodies remain excluded, and historical hash access is not proof of investigator ignorance. No new measurement retrieval or unblinding is authorized by this program.
++
++#### T8B — Frozen Protocol
++
++**Question.** Can the target, baseline, features, fitting/tuning rules, forecast origin/horizon, primary score and uncertainty procedure be fixed before confirmatory outcomes are inspected?
++
++**Success criterion.** Complete development and causal leakage tests on eligible development data or mocks, establish feasibility, freeze the implementation and externally register the author-approved protocol with an explicit success/failure rule. A software commit alone does not freeze all scientific choices or establish preregistration.
++
++**Current status: open.** The deferred QSTF protocol below lists decisions still needed; no missing parameter is invented here.
++
++#### T8C — Held-Out Test
++
++**Question.** Does the prespecified method outperform the identical justified baseline on eligible held-out outcomes under the registered rule?
++
++**Success criterion.** Execute the frozen comparison without confirmatory retuning, report uncertainty and every declared primary outcome, and separate protocol deviations from confirmatory results. Only meeting the prespecified statistical criterion supports the tested predictive claim. A correctly conducted negative or imprecise test is a valid scientific result, not grounds for changing the criterion after inspection.
++
++**Failure criterion for a confirmatory claim.** Leakage, post-outcome selection or tuning, ineligible holdout data, or failure to meet the registered performance rule prevents that claim. Even a positive result would establish tested predictive utility, not by itself the physical mechanism of T7.
++
++**Current status: open; no confirmatory outcome has been evaluated by this revision.**
++
++#### T8D — Replication
++
++**Question.** Does the result survive an independently specified replication using appropriately independent data and analysis?
++
++**Success criterion.** Register and execute the replication, disclose dataset/analyst overlap and dependence, reproduce the baseline and target definitions, and report agreement, disagreement and heterogeneity under a prespecified rule. Independence requirements must fit the claim; reusing the same outcomes in another software run is reproducibility, not an independent empirical replication.
++
++**Current status: open.** Neither software reruns nor repeated analysis of the reserved cohort would alone complete this gate.
++
++### 19.6. Deferred QSTF empirical protocol
+ 
+ The proposed target is the absolute timing residual at a future observation, in seconds, relative to a timing solution frozen before that observation. For the reserved archival data, “future” means later than the eventual historical forecast origin; no new observing campaign is asserted. It is not T_Q, R_Q, a future QSTF coordinate or a rank derived from the predictor itself. The question is whether the identical timing/noise baseline gains predictive accuracy when augmented with causal QSTF history features.
+ 
+@@ -1769,6 +1952,26 @@
+ After those choices and author approval, the full protocol must be externally registered before confirmatory outcome inspection. Preregistration makes the distinction between planned and exploratory analysis explicit [R4]; it does not reconstruct missing access history. The single primary comparison should then be run as prescribed, with a negative or imprecise result reported under the same rule as a positive result.
+ 
+ Even success would establish predictive utility under the tested conditions. It would not independently identify physical time dilation, informational gravity or a common mechanism across the other applications.
++
++### 19.7. Frontier Table — proved results and open bridges
++
++| Frontier | Status | Scope or remaining obligation |
++|---|---|---|
++| T1 Matter–State Excitation | Proven under assumptions | Specified thermal two-level open-system benchmark |
++| T2 Controlled Reduction | Proven under assumptions | Declared contraction/invariance and error-control hypotheses |
++| T3 Observable Reduction | Proven | Fixed-reference, finite-dimensional projection, observable closure criterion and conditional error bounds; not universal full-state reduction |
++| T3.6 Reduction Domain Characterization | Open program | Characterize and, where possible, prove sharp certificate domains; counterexamples already exclude some universal extensions |
++| T4C Alignment Stability | Proven | Exact covariance geometry at fixed reference; eta requires a nonzero aligned component |
++| T4D Reduction Threshold Theory | Proven in the weak-static setting | Exact criterion for the limiting entropy ratio; finite-source/history control remains a separate task |
++| T4A Source Construction | Open | Derive the microscopic source interaction and applicable effective law |
++| T4B Physical Alignment Emergence | Open | Derive small orthogonal/aligned variance rather than imposing it |
++| T4E Matter-to-Source Mapping | Open; dominant physical frontier | Obtain the physical source operator from matter plus a justified interaction/probe/reference construction |
++| T5 Action/Variational Emergence | Open theorem programs | T5A action existence; T5B controlled memory elimination |
++| T6 State–Metric Coupling | Open theorem programs | T6A joint constrained variation; T6B consistency; T6C reference dynamics |
++| T7 Information-to-Gravity Matching | Open theorem programs | T7A coupling structure; T7B Einstein limit; T7C observable deviations |
++| T8 Observational Validation | Open empirical gates | T8A eligibility; T8B frozen protocol; T8C held-out test; T8D replication |
++
++“Proven” refers to the stated mathematical proposition under its declared hypotheses, not to experimental establishment of the framework. Covariance geometry quantifies reduction quality for a given source; it does not supply that source from matter. An open program is a defined proof or testing obligation, not a result supplied by changing its label. The strongest separation is therefore between **proved mathematics, conditional operating domains, known counterexamples, missing physical derivations and unperformed empirical tests**.
+ 
+ ## 20. Final scientific position: the frontier is T4
+ 

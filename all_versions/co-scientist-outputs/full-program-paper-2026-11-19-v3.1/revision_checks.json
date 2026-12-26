@@ -1,0 +1,20 @@
+{
+  "revision": "3.1",
+  "base_manuscript_sha256": "23daf692e3d191f3be5b765ebdfec8b11cfcae58b4ab8b209e78d48ad3a505ab",
+  "revised_manuscript_sha256": "eb7af7756edd54194d5c6f4393afd6d9b70dbb022421e6681a4171944c17856f",
+  "full_zip_created": false,
+  "bibliography_unchanged": true,
+  "six_part_structure_retained": true,
+  "main_chapters": 20,
+  "numbered_equation_labels_unchanged": true,
+  "display_equations": 221,
+  "T4C_scope": "Exact geometric identity; covariance quotient/centered space, positive source variance, nonzero a for eta.",
+  "T4D_scope": "Exact weak-static limit threshold; not a general finite-source equality.",
+  "dominant_open_target": "T4E matter-to-source mapping",
+  "LaTeX_compiled": false,
+  "T3_chapter_unchanged": true,
+  "source_dependent_benchmark_unchanged": true,
+  "technical_appendices_unchanged": true,
+  "no_new_zip": true,
+  "no_packaging_script": true
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "Bibliographic metadata only; not deposited full-text verification or source-content/priority certification",
+  "R2": {
+    "source": "OpenAlex tool",
+    "id": "https://openalex.org/W2027561650",
+    "title": "Completely positive maps and entropy inequalities",
+    "publication_year": 1975,
+    "doi": "https://doi.org/10.1007/bf01609396",
+    "authors": ["Göran Lindblad"],
+    "volume": "40",
+    "issue": "2",
+    "first_page": "147",
+    "last_page": "151",
+    "interpretation": "Independent index verification after Crossref retrieval failed; not an invalid DOI finding"
+  },
+  "R4": {
+    "source": "OpenAlex tool",
+    "id": "https://openalex.org/W3110946289",
+    "title": "Pre‐registration: Why and How",
+    "publication_year": 2020,
+    "publication_date": "2020-12-03",
+    "doi": "https://doi.org/10.1002/jcpy.1208",
+    "authors": ["Joseph P. Simmons", "Leif D. Nelson", "Uri Simonsohn"],
+    "volume": "31",
+    "issue": "1",
+    "first_page": "151",
+    "last_page": "162",
+    "interpretation": "Manuscript explicitly uses online 2020; Crossref issue year 2021 does not establish a citation error"
+  },
+  "non_DOI_access_checks": {
+    "W14": {"url": "https://www.academia.edu/165236800", "HTTP_status_observed": 403, "verified": false},
+    "W23": {"url": "https://www.academia.edu/165954367", "HTTP_status_observed": 403, "verified": false},
+    "W28": {"url": "https://www.academia.edu/145997056/Math_2_5_", "HTTP_status_observed": 403, "verified": false}
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "commit": "2e9c3c87797fd6d3aabc2b96d618601b46935c91",
+  "seed": 19531294,
+  "n_each": 100000,
+  "source_sha256": {
+    "capacity_regime_hybrid_v3_3.py": "170243979812d0494fe421e8c1aeba213b83e8e23e09a1abb28865267df8094f",
+    "mw_rotation_data.csv": "7ab0e48eecab18c1791039e17d5d6a6dc2a545214d7d9dc5c4bdf17ca6189c3a",
+    "draco_rotation_data.csv": "95313bef123452d7c3af9f1677aac5e15be75f9ca701c8f8d920c1ff6ec304c8",
+    "README.md": "961dbdb38593caf8bbe7d6d1f718897c886d7e0f58c5c8b3c87d2b73df653dd0"
+  },
+  "source_default_baryons": "foundry",
+  "source_initial_chi2": 4762.94539105921,
+  "source_nm_chi2": 362.5438700151248,
+  "source_nm_success": true,
+  "source_nm_chi2_components": [
+    57.39487433104832,
+    305.1489956840765
+  ],
+  "bounded_search_chi2": 312.5233131787408,
+  "bounded_search_success": false,
+  "center": [
+    1.719236008844832,
+    1.4621856539015226,
+    0.500048829491841,
+    0.9258405217075318,
+    1.8716909612482762,
+    1.00000000994052,
+    0.7479819887049561,
+    14.088518671455954,
+    1.6724949472421937,
+    54.04185708099571,
+    0.3061679244429871,
+    14.853064991527901,
+    229.8971224861963,
+    2.0018072841404786
+  ],
+  "max_velocity_equivalence_error_kms": 5.684341886080802e-14,
+  "max_quadrature_512_vs_1024_error_kms_first1000_each": 0.0003886855115223242,
+  "Draco_code_analytic_min_chi2_lower_bound": 188.5746686412465,
+  "Draco_code_v_upper_each_kms": [
+    4.265172469005356,
+    4.445477272105581,
+    4.579018502754825,
+    4.688645047422815,
+    4.867003279846844,
+    5.012438164567674,
+    5.1371583737436906
+  ],
+  "interpretation": "Prior predictive/stress ensembles, not a posterior. Paper and repository formulas differ."
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "Limited synthetic verification only; not empirical replication",
+  "input_manifest_verified": true,
+  "numeric_relative_tolerance": 1e-08,
+  "numeric_absolute_tolerance": 1e-08,
+  "all_pass": true,
+  "suites": [
+    {
+      "script": "verify_theorems.py",
+      "report": "theorem_checks.json",
+      "expected_checks": 32,
+      "passed": true
+    },
+    {
+      "script": "verify_source_maps.py",
+      "report": "source_map_checks.json",
+      "expected_checks": 24,
+      "passed": true
+    },
+    {
+      "script": "verify_reconciliation.py",
+      "report": "reconciliation_checks.json",
+      "expected_checks": 61,
+      "passed": true
+    },
+    {
+      "script": "verify_restoration.py",
+      "report": "restoration_checks.json",
+      "expected_checks": 22,
+      "passed": true
+    },
+    {
+      "script": "verify_reference_coupling.py",
+      "report": "reference_coupling_checks.json",
+      "expected_checks": 38,
+      "passed": true
+    },
+    {
+      "script": "verify_precision_closures.py",
+      "report": "precision_closure_checks.json",
+      "expected_checks": 41,
+      "passed": true
+    }
+  ],
+  "publicly_deposited": false,
+  "test_environment": "Fresh temporary extraction; existing sandbox Python/NumPy/SciPy, not a clean installed OS or independent analyst",
+  "installation_from_public_package_index_tested": false
+}

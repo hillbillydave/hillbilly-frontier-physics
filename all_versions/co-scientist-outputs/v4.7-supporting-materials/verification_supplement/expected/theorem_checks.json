@@ -1,0 +1,164 @@
+{
+  "revision": "4.7",
+  "date": "2026-11-20T02:23:38.464331+00:00",
+  "scope": "Synthetic theorem/kinematic fixtures and structural checks; no microscopic source derivation, no solution of T5-T8, no observations or full-archive reruns.",
+  "checks_passed": 32,
+  "all_pass": true,
+  "seed": 202611194,
+  "checks": [
+    {
+      "name": "T1 generator derivative is nonzero on a full-rank preparation",
+      "pass": true
+    },
+    {
+      "name": "T1 derivative output is Hermitian and traceless",
+      "pass": true
+    },
+    {
+      "name": "T1 Duhamel response agrees with source finite difference",
+      "pass": true,
+      "finite_difference": 0.1936126563234497,
+      "duhamel": 0.19361265632890026
+    },
+    {
+      "name": "T1 short-time coefficient is Tr(X squared)",
+      "pass": true,
+      "ratios": [
+        0.3199908267317332,
+        0.31999990826667324,
+        0.3199999990826667
+      ],
+      "coefficient": 0.32000000000000006
+    },
+    {
+      "name": "Nonzero generator derivative does not imply response of the maximally mixed preparation",
+      "pass": true
+    },
+    {
+      "name": "Unitary T1 fixture preserves state positivity and trace",
+      "pass": true
+    },
+    {
+      "name": "T2 scalar sharp bound with relaxation rate 0.1",
+      "pass": true,
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "T2 scalar sharp bound with relaxation rate 0.5",
+      "pass": true,
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "T2 scalar sharp bound with relaxation rate 1.0",
+      "pass": true,
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "T2 scalar sharp bound with relaxation rate 3.0",
+      "pass": true,
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "Omitting inverse relaxation rate can violate the forcing bound",
+      "pass": true,
+      "exact_response": 0.7000000000000001,
+      "incorrect_forcing_budget": 0.07
+    },
+    {
+      "name": "Nonnormal counterexample has the stated propagator",
+      "pass": true
+    },
+    {
+      "name": "Fixed positive spectrum does not imply unit-prefactor contraction",
+      "pass": true,
+      "propagator_norm": 18.40132670671209
+    },
+    {
+      "name": "T2 vector propagator bound controls constant forcing",
+      "pass": true
+    },
+    {
+      "name": "T4E.2 optimizer is centered with unit covariance norm",
+      "pass": true
+    },
+    {
+      "name": "T4E.2 signed optimum equals sqrt(v)",
+      "pass": true
+    },
+    {
+      "name": "Identity shifts leave the optimizer nonunique before centering",
+      "pass": true
+    },
+    {
+      "name": "Squared alignment has both signs, signed maximum does not",
+      "pass": true
+    },
+    {
+      "name": "100 Hermitian-source fixtures obey covariance Cauchy-Schwarz",
+      "pass": true,
+      "max_violation": 0.0
+    },
+    {
+      "name": "100 Hermitian-source fixtures obey T4C orthogonal decomposition",
+      "pass": true,
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "Nonzero orthogonal contamination strictly lowers the normalized maximum",
+      "pass": true
+    },
+    {
+      "name": "Inherited source retains the recorded eta and alignment",
+      "pass": true,
+      "eta": 48.77814809803307,
+      "r_squared": 0.020089136261770932
+    },
+    {
+      "name": "T4D exact asymptotic threshold 0.01",
+      "pass": true,
+      "threshold": 0.9900990099009901
+    },
+    {
+      "name": "T4D exact asymptotic threshold 0.05",
+      "pass": true,
+      "threshold": 0.9523809523809523
+    },
+    {
+      "name": "T4D exact asymptotic threshold 0.1",
+      "pass": true,
+      "threshold": 0.9090909090909091
+    },
+    {
+      "name": "Moving-reference component formula agrees with finite differences",
+      "pass": true,
+      "formula": -0.05812711699638795,
+      "finite_difference": -0.05812711698515124
+    },
+    {
+      "name": "Modular component variation preserves normalization",
+      "pass": true
+    },
+    {
+      "name": "Closure coordinate is invariant under a modular identity shift",
+      "pass": true
+    },
+    {
+      "name": "Seven requested parts and twenty-five consecutive chapters",
+      "pass": true
+    },
+    {
+      "name": "Canonical T3A through T3E and domain program are present",
+      "pass": true
+    },
+    {
+      "name": "Maximum-alignment result is identified as T4E.2 with uniqueness conventions",
+      "pass": true
+    },
+    {
+      "name": "No full ZIP generated",
+      "pass": true
+    }
+  ],
+  "script_sha256": "cea418985725076986f8f375d337256e3eb58d3fd641d32d1b20dee487fc53f2",
+  "manuscript_sha256": "d1b3a7ea053386229f134d5c6550287221ad4a44f4cede89a70f026702933517"
+}

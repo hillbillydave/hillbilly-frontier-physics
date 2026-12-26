@@ -1,0 +1,68 @@
+{
+  "scope": "Supported NG15yr residual exports plus FORMAT 1 metadata only; no predictive or physical validation",
+  "code_commit": "4f65315751ddb766eeafb07d32cf70b532703452",
+  "code_tree": "ff657db3984c5bfd93ef85366e35d211e3087521",
+  "clean_git_checkout": true,
+  "checks": {
+    "unit": {
+      "success": true,
+      "tests": 76
+    },
+    "residuals": {
+      "averaged_rows": 20235,
+      "baseline_rows": 91,
+      "candidate_rows": 0,
+      "files": 136,
+      "full_rows": 676472,
+      "sensitivity_rows": 728,
+      "deterministic_export_and_report_files": [
+        "candidate_window_records.csv",
+        "qstf_catalog.csv",
+        "qstf_sensitivity.csv",
+        "report.md",
+        "source_inventory.csv"
+      ]
+    },
+    "wideband": {
+      "active_toas": 24057,
+      "commented_toas": 6336,
+      "ntoa_matches": 76,
+      "tim_files": 76,
+      "deterministic_export_and_report_files": [
+        "report.md",
+        "wideband_input_inventory.csv",
+        "wideband_metadata_rows.csv"
+      ]
+    }
+  },
+  "catalog_comparison": {
+    "compared": 728,
+    "maximum_relative_difference": 1.8705076748045743e-14,
+    "tolerance": 1e-11,
+    "reference_csv_sha256": "af6382047f5db55187f1d934f12fda7ca3e58dfead1426677157243d106184fa"
+  },
+  "input_file_records_rehashed_after_run": 288,
+  "legacy_sources_unchanged_sha256": {
+    "co-scientist-outputs/qstf-real-data/analyze_residuals.py": "f3572e1b8f232d4ace931f03dc3b8c90ac7a1dd6b3882acb2013e11debcff8f1",
+    "co-scientist-outputs/qstf-testing/run_synthetic_tests.py": "25c21a8437441227c4ba610c01e6c41d83f58b0cd41c51185ac5692f8f02c1cf",
+    "co-scientist-outputs/qstf-wideband/inspect_wideband.py": "d7f425a0bc0d957f453235b35325accf6cbc2c1e5796388dfe06f5d06d62a6c9"
+  },
+  "environment": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "deferred": [
+    "Full wideband timing engine/model evaluation",
+    "Causal forecasting feature extraction and leakage tests",
+    "Untouched held-out dataset and finalized externally registered protocol",
+    "Predictive baseline comparison",
+    "Original ODIM-U joint action variation"
+  ],
+  "portable_bundle_validation": {
+    "bundle_sha256": "465952c814a50d5f0840820f487970e3449ff46fb56d6bb6832d5f0093a1a347",
+    "restored_commit": "4f65315751ddb766eeafb07d32cf70b532703452",
+    "offline_synthetic_tests": 76,
+    "success": true
+  }
+}

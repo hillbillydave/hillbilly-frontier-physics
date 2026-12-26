@@ -1,0 +1,21 @@
+{
+  "revision": "3.1",
+  "words_including_references": 24884,
+  "markdown_display_math_blocks": 221,
+  "native_Word_math_objects": 447,
+  "PDF_pages": 71,
+  "Word_schema_validation_pass": true,
+  "pandoc_math_warnings": "",
+  "LaTeX_standalone": true,
+  "LaTeX_Pandoc_parse_pass": true,
+  "LaTeX_roundtrip_display_math_count": 221,
+  "LaTeX_compiled": false,
+  "LaTeX_engine_recommended": "LuaLaTeX",
+  "LaTeX_bibliography": "Embedded in full_paper.tex; no separate BibTeX database needed.",
+  "PDF_production": "Pandoc HTML + MathJax SVG + WeasyPrint, not a compiled LaTeX PDF.",
+  "layout_limit": "Schema, structure and SVG conversion checks; not a full page-by-page layout certification.",
+  "LaTeX_roundtrip_total_math_count": 448,
+  "Word_explanatory_prose_callouts": 1,
+  "native_Word_display_math_objects": 220,
+  "native_inline_math_objects": 227
+}

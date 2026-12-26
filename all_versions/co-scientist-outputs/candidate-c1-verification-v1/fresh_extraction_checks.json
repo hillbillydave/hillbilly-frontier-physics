@@ -1,0 +1,15 @@
+{
+  "archive": "candidate_c1_reproducibility_v1.zip",
+  "archive_SHA256": "42160742a005b0270faf58506bdd37c6e5100a108ee72a5ce6a894a5a1da4840",
+  "fresh_extraction_manifest_pass": true,
+  "fresh_extraction_execution_pass": true,
+  "all_185_checks_pass": true,
+  "numerical_results_match_local_expected": true,
+  "existing_dependencies_used": true,
+  "clean_install_tested": false,
+  "external_registration": false,
+  "base_monograph_MD_unchanged": true,
+  "base_monograph_PDF_unchanged": true,
+  "UTC_input_lock": "2026-11-20T05:00:34+00:00",
+  "replay_recorded_at_UTC": "2026-11-20T05:08:46+00:00"
+}

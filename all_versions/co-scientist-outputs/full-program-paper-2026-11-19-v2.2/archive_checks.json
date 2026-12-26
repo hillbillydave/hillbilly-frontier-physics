@@ -1,0 +1,18 @@
+{
+  "revision": "2.2",
+  "created_at": "2026-11-19T05:20:01.215951+00:00",
+  "archive_bytes": 79446301,
+  "archive_sha256": "24688c25a7cea47df85d15d40b0e26370e969a86ee00f0bd30fa5871233bf475",
+  "payload_files": 297,
+  "CRC_pass": true,
+  "all_payload_hashes_match": true,
+  "extracted_integrity_check": {
+    "files_checked": 297,
+    "all_match": true,
+    "mismatches": []
+  },
+  "inherited_scientific_payload_files_byte_preserved": 244,
+  "reserved_measurement_bodies_included": false,
+  "LaTeX_included": true,
+  "LaTeX_compiled": false
+}

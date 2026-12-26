@@ -1,0 +1,141 @@
+{
+  "created_at": "2026-11-18T04:42:01.376271+00:00",
+  "scope": "Exact algebra and synthetic two-level states; conditional toy excitation theorem, no physical gravity validation",
+  "check_count": 40,
+  "checks": {
+    "centered_modular_observable": true,
+    "modular_variance": true,
+    "tangent_trace_zero": true,
+    "population_BKM_unit_norm": true,
+    "closure_exact_population_coordinate": true,
+    "entropy_value_at_reference": true,
+    "entropy_linear_term_zero": true,
+    "entropy_quadratic_coefficient": true,
+    "entropy_cubic_coefficient": true,
+    "entropy_quartic_coefficient": true,
+    "exact_population_Fisher_pullback": true,
+    "population_arclength_metric": true,
+    "closure_reference_parameter_derivative": true,
+    "entropy_reference_parameter_derivative": true,
+    "thermal_target_linear_response": true,
+    "population_exact_solution": true,
+    "coherence_exact_solution": true,
+    "transverse_norm_decay": true,
+    "retarded_frequency_susceptibility": true,
+    "instantaneous_reference_driven_by_source_derivative": true,
+    "fixture_entropy_cubic": true,
+    "fixture_entropy_quartic": true,
+    "exact_coherent_relative_entropy": true,
+    "full_reference_BKM_metric": true,
+    "thermal_free_energy_identity": true,
+    "joint_unitary_invariance_of_closure": true,
+    "noncommuting_modular_Gibbs_response": true,
+    "general_closure_first_variation": true,
+    "coherent_entropy_Hessian_is_BKM": true,
+    "channel_Choi_block_determinant": true,
+    "GKSL_generator_matches_population_and_coherence_equations": true,
+    "exact_channel_matches_matrix_exponential": true,
+    "channel_preserves_trace_on_matrix_basis": true,
+    "sampled_quantum_channels_completely_positive": true,
+    "sampled_evolved_states_positive": true,
+    "transverse_coherence_decay_matches_exact_law": true,
+    "diagonal_state_submanifold_is_invariant": true,
+    "fixed_reference_static_source_has_nonzero_response": true,
+    "instantaneous_reference_static_equilibrium_response_zero": true,
+    "static_source_linear_susceptibility": true
+  },
+  "numerical_errors": {
+    "exact_coherent_relative_entropy": {
+      "maximum_absolute_error": 8.881784197001252e-16,
+      "tolerance": 2e-12
+    },
+    "full_reference_BKM_metric": {
+      "maximum_absolute_error": 9.094947017729282e-13,
+      "tolerance": 2e-09
+    },
+    "thermal_free_energy_identity": {
+      "maximum_absolute_error": 8.881784197001252e-16,
+      "tolerance": 2e-12
+    },
+    "joint_unitary_invariance_of_closure": {
+      "maximum_absolute_error": 5.6274984672199935e-12,
+      "tolerance": 5e-11
+    },
+    "noncommuting_modular_Gibbs_response": {
+      "maximum_absolute_error": 2.2335438391616122e-10,
+      "tolerance": 2e-08
+    },
+    "general_closure_first_variation": {
+      "maximum_absolute_error": 3.9081849401156887e-07,
+      "tolerance": 3e-06
+    },
+    "coherent_entropy_Hessian_is_BKM": {
+      "maximum_absolute_error": 6.319085474023114e-08,
+      "tolerance": 2e-07
+    },
+    "GKSL_generator_matches_population_and_coherence_equations": {
+      "maximum_absolute_error": 1.1102230246251565e-16,
+      "tolerance": 2e-13
+    },
+    "exact_channel_matches_matrix_exponential": {
+      "maximum_absolute_error": 1.1102230246251565e-16,
+      "tolerance": 2e-13
+    },
+    "channel_preserves_trace_on_matrix_basis": {
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-13
+    },
+    "sampled_evolved_states_positive": {
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-13
+    },
+    "transverse_coherence_decay_matches_exact_law": {
+      "maximum_absolute_error": 1.3877787807814457e-17,
+      "tolerance": 2e-13
+    },
+    "diagonal_state_submanifold_is_invariant": {
+      "maximum_absolute_error": 0.0,
+      "tolerance": 2e-13
+    },
+    "instantaneous_reference_static_equilibrium_response_zero": {
+      "maximum_absolute_error": 0.0,
+      "tolerance": 1e-12
+    },
+    "static_source_linear_susceptibility": {
+      "maximum_absolute_error": 5.695249827297744e-12,
+      "tolerance": 1e-10
+    }
+  },
+  "minimum_sampled_Choi_eigenvalue": 5.976049928135296e-06,
+  "seed": 20261118,
+  "versions": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "sources": [
+    {
+      "path": "/home/sprite/workspace/co-scientist-outputs/thermal-closure-c1-v1/benchmark_spec.json",
+      "sha256": "06d030e8d051af1daffff1195bff30c613d599b0916e06c547bcfc0aec11ebc5"
+    },
+    {
+      "path": "co-scientist-outputs/gravity-derivation-v1/gravity_derivation.md",
+      "sha256": "52a3ccf5e3db79b4c69b4f4f6523de5245fbfb0c97edbc974bb773e43e26dc2e"
+    },
+    {
+      "path": "/home/sprite/workspace/co-scientist-outputs/thermal-closure-c1-v1/thermal_closure.md",
+      "sha256": "47a19bb8a3e4a27315f6cce0b29400dd304c46169dcc717096140574c7026c57"
+    }
+  ],
+  "verification_script_sha256": "5ee69e6fc008abd761e276696e9aeaec8a4002a743dc2e647436cff6d6c124e0",
+  "physical_status": {
+    "thermal_benchmark_selected_by_user": true,
+    "source_coupling_is_derived": false,
+    "dynamics_D1_are_declared_toy_assumptions": true,
+    "full_metric_response_closed": false,
+    "induced_FR_coupling_derived": false,
+    "gravity_action_derived_from_Lindblad_dynamics": false,
+    "weak_field_Yukawa_branch_inherited_without_new_derivation": false,
+    "observational_inputs_accessed": false
+  }
+}

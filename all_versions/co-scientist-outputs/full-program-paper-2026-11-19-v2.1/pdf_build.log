@@ -1,0 +1,1 @@
+convert /home/sprite/workspace/co-scientist-outputs/full-program-paper-2026-11-19-v2.1/full_paper.docx as a Writer document -> /tmp/frontier-v21-docs-g4x7pixi/full_paper.pdf using filter : writer_pdf_Export

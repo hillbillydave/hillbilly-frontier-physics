@@ -1,0 +1,71 @@
+{
+  "checks": 30,
+  "all_pass": true,
+  "weak_source_geometry": {
+    "inherited_unaligned": {
+      "Cov_K_M": 0.0138676885189266,
+      "Var_M": 0.022556248290918728,
+      "correlation_squared": 0.020089136261770925,
+      "weak_static_entropy_ratio_limit": 48.77814809803309,
+      "static_phi_derivative": -0.021286980656509365
+    },
+    "energy_aligned": {
+      "Cov_K_M": 0.4244045446892545,
+      "Var_M": 0.4244045446892545,
+      "correlation_squared": 1.0,
+      "weak_static_entropy_ratio_limit": 0.0,
+      "static_phi_derivative": -0.6514633870673429
+    }
+  },
+  "certificate": {
+    "initial_domain": "Gibbs lambda_i in [0,.001]",
+    "source_domain": "arbitrary prescribed measurable J(t) in [-.001,0], M=H",
+    "mu": 0.09003057317038048,
+    "B": 19.84993952140059,
+    "c": 0.4244045446892545,
+    "phi_max": 0.000651730089846458,
+    "relative_entropy_bound": 0.0010950246320575823,
+    "illustrative_tolerance": 0.01,
+    "scope": "All times on the declared model/domain; ratio only where Dred>0, inequality Delta<=bound*Dred includes equilibrium"
+  },
+  "profile_diagnostics": {
+    "step": {
+      "max_sampled_relative_entropy_error": 7.820887285412719e-08,
+      "max_sampled_Delta": 1.0796369225619724e-15,
+      "final_phi": 0.0006517260854783647,
+      "source_range": [
+        -0.001,
+        -0.001
+      ]
+    },
+    "biased_periodic": {
+      "max_sampled_relative_entropy_error": 1.9825427004511216e-08,
+      "max_sampled_Delta": 2.5434297099062255e-16,
+      "final_phi": 0.0005922501817517369,
+      "source_range": [
+        -0.0009999999999156723,
+        -7.870864630610263e-09
+      ]
+    },
+    "pulses": {
+      "max_sampled_relative_entropy_error": 8.104731558641775e-08,
+      "max_sampled_Delta": 1.079663142706071e-15,
+      "final_phi": 1.422430423226471e-06,
+      "source_range": [
+        -0.001,
+        0.0
+      ]
+    }
+  },
+  "scalar_zero": {
+    "source": ".01*cos(.7*t)",
+    "time": 65.9467446861057,
+    "phi": 9.373092573822804e-16,
+    "Delta": 8.312742317836002e-12,
+    "relative_error": "undefined/infinite at exact scalar zero"
+  },
+  "susceptibility_errors": {
+    "inherited_unaligned": 1.6166167281961754e-07,
+    "energy_aligned": 8.81973930965677e-08
+  }
+}

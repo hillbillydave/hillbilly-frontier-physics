@@ -1,0 +1,124 @@
+{
+  "revision": "3.2",
+  "date": "2026-11-19T20:20:59.376039+00:00",
+  "scope": "Editorial/structural checks and component sanity fixtures only. T3.6 and T5A-T8D remain open; no new physical source, joint theory or empirical validation.",
+  "checks_passed": 26,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "All twelve named subprogram headings appear once",
+      "pass": true
+    },
+    {
+      "name": "T5A has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T5B has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T6A has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T6B has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T6C has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T7A has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T7B has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T7C has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T8A has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T8B has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T8C has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "T8D has question or present-content framing, success criterion and open status",
+      "pass": true
+    },
+    {
+      "name": "Frontier table is the last section before Chapter 20",
+      "pass": true
+    },
+    {
+      "name": "T3.6 distinguishes finite weak amplitudes from larger open domains",
+      "pass": true
+    },
+    {
+      "name": "Coherent-state obstruction is not mislabeled as merely open",
+      "pass": true
+    },
+    {
+      "name": "Noncommuting observable theory is separated from the state certificate",
+      "pass": true
+    },
+    {
+      "name": "T6A retains all four dependencies and the modular constraint",
+      "pass": true
+    },
+    {
+      "name": "T8 retains no-unblinding and unsigned-exposure limitations",
+      "pass": true
+    },
+    {
+      "name": "Coherent witness is a positive normalized state",
+      "pass": true
+    },
+    {
+      "name": "Coherent witness has phi=0 and strictly positive discarded entropy",
+      "pass": true,
+      "phi": 0.0,
+      "discarded_entropy": 2.378053035585406e-06
+    },
+    {
+      "name": "Constrained modular variation matches a noncommuting finite difference",
+      "pass": true,
+      "max_abs_error": 5.267446201440151e-12
+    },
+    {
+      "name": "Constrained modular variation preserves the trace",
+      "pass": true
+    },
+    {
+      "name": "Modular identity-shift gauge gives zero reference variation",
+      "pass": true
+    },
+    {
+      "name": "Affine-velocity Euler-Lagrange fixture has no retained velocity dependence",
+      "pass": true,
+      "euler_lagrange_values": [
+        0.4870000000000001,
+        0.4870000000000001,
+        0.487,
+        0.4870000000000001,
+        0.4870000000000001
+      ]
+    },
+    {
+      "name": "No full ZIP or packaging entry point was generated",
+      "pass": true
+    }
+  ],
+  "script_sha256": "bdef02581ca8f0383272bbec59e062acf64ba44f1918c936b08f85bdfc2ac70d"
+}

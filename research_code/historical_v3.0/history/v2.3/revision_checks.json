@@ -1,0 +1,23 @@
+{
+  "revision": "2.3",
+  "date": "2026-11-19",
+  "author_and_framework_developer": "David E. Blackwell",
+  "display_equations_unchanged": true,
+  "display_equation_count": 187,
+  "bibliography_unchanged": true,
+  "instantaneous_rate_scope_inside_certificate_statement": true,
+  "absolute_error_convention": "Delta <= delta_rel D_red + epsilon_abs; budget prespecified; not a proved certificate outside the original domain.",
+  "physical_alignment_derivation_target_added": true,
+  "source_operator_input_status_row_added": true,
+  "sections_13_to_15_separated_in_checkpoint_provenance_part": true,
+  "section_numbering_preserved": true,
+  "negative_exponents_retypeset_as_native_math": true,
+  "existing_v22_source_already_had_correct_negative_exponents": true,
+  "existing_v22_source_had_no_duplicate_there_fragment": true,
+  "no_new_microscopic_or_observational_result_claimed": true,
+  "base_manuscript_sha256": "2e2865e38a117a49770e2a69cf13448333b0a20d59b64b8cf45927d99251f945",
+  "revised_manuscript_sha256": "0fbae0fa37b604c1dcdaf8ccbfa3df60c24ec7101076c8491b3a7757daf7c9ad",
+  "research_rerun_record_date": "2026-11-18",
+  "LaTeX_compiled": false,
+  "inherited_scientific_payload_files_byte_preserved": 248
+}

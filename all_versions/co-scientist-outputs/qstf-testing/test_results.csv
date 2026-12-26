@@ -1,0 +1,27 @@
+test,status,detail
+hann_k_1,PASS,"Nonnegative, symmetric, normalized; center maximum; endpoints zero"
+hann_k_2,PASS,"Nonnegative, symmetric, normalized; center maximum; endpoints zero"
+hann_k_8,PASS,"Nonnegative, symmetric, normalized; center maximum; endpoints zero"
+hann_k_32,PASS,"Nonnegative, symmetric, normalized; center maximum; endpoints zero"
+hann_known_k2,PASS,"[0.0, 0.25, 0.5, 0.25, 0.0]"
+smoothing_constant,PASS,Valid-window convolution preserves a constant residual magnitude
+smoothing_sign_symmetry,PASS,R and -R give identical quiet statistics
+constant_analytic_baseline,PASS,T_Q=500 s; ratio=0.5; exact 500 s and 0.5
+constant_analytic_boost,PASS,Computed ratio=0.530117829159; analytic=0.530117829159
+weight_decreases_with_S,PASS,"Strictly decreasing across 1000 positive S values at a=0,1,9"
+weight_increases_with_added_boost,PASS,Nondecrease over full range and strict increase at the threshold; far-tail sigmoid can round to zero in floating-point arithmetic
+unamplified_is_inverse_residual,PASS,a=0 retains S_ref/S; it does not remove residual dependence
+reference_scaling,PASS,Tripling S_ref triples the weight
+boost_numerical_extremes,PASS,Stable sigmoid avoids exponential overflow for extreme arguments
+zero_without_floor_rejected,PASS,Zero S is rejected rather than silently integrated
+zero_with_declared_floor,PASS,"S=0, epsilon=1e-9 s, a=0 gives weight 1000"
+floor_plateau,PASS,All values below a declared floor share the same weight
+negative_S_rejected,PASS,Negative S remains an error even with a floor
+invalid_parameters_rejected,PASS,"Reject zero reference, negative a, zero width, and zero floor"
+nonfinite_input_rejected,PASS,NaN S and infinite times rejected
+invalid_times_rejected,PASS,Duplicate/zero-span and decreasing times rejected
+quadrature_second_order,PASS,"Trapezoid observed orders: 1.999473, 1.999868, 1.999967"
+irregular_time_quadrature,PASS,Integration uses actual spacings; T_Q=4.125 s
+coordinate_identity,PASS,"T_Q = ratio × span is an integrity identity, not independent validation"
+consistent_time_unit_conversion,PASS,"Convert integration time, residuals, reference, quiet threshold, width, and floor together"
+paired_noise_scale_control,PASS,"At a=0 with inactive floor, scaling identical residuals inversely scales every ratio"
